@@ -1,0 +1,72 @@
+LineageBox dates each photo from its camera date, else its folder's name, else its file name, else the file's time.
+**Status → Where dates come from** lists the photos dated by file time, which may be in the wrong year.
+
+To fix a wrong date (a scan dated by its folder, a camera with its clock wrong), set it under **Taken** on the photo's
+page, as exactly as you know it:
+
+- `1987-08-14`, `June 1987`, `summer 1987`;
+- `the 1980s`, `about 1987`;
+- `between summer 1987 and summer 1988`.
+
+The photo is placed in the middle of that span, and searches find it under every year it may be from. **Use the
+automatic date** goes back. To date many photos at once (a roll of film), use **Select photos**.
+
+A photo dated only by its file's time or its folder may show **Probably …** under Taken: `June 2012` when the photos
+beside it in its folder were all taken that month, `about 2012` when within a couple of years, or the years who is in
+it allows (nobody is in a photo from before they were born, or after they died). **Why?** says how it was worked out, and **Use it** dates
+the photo that way, as if you had typed it. Otherwise it may say **Not before 2014**, from who is in it.
+
+An edited, resized or scanned copy that lost its camera date takes the date of the photo it is a copy of (its
+near-duplicate), shown as "camera date of a copy". A date set by hand always stays.
+
+**A camera with its clock wrong:** **Cleanup → Camera clocks** (for admins) lists the cameras, those whose photos show
+people before they were born first, the usual sign. Pick one to see its photos in the order it took them, a month at a
+time, with the time its clock gave each; ⚠ marks a photo with someone named in it before they were born. Then:
+
+1. Click the first photo it dated wrong and press **Its dates are wrong from this photo**.
+2. Click the last one it dated wrong (in a later month if need be), or say **every photo after it**.
+3. Click one of those you know the date of (a birthday, a holiday) and type when it was really taken: the day, and the
+   time if you know it (left as it is, the camera's time of day stays). **Move the photos** moves them all as much as
+   that one.
+4. If its clock gained or lost time as it went, click another of those photos further on and date it too: the photos
+   between the two move in step, a little more or less each, and those after the last one dated move as much as it.
+   A clock that was right at first and drifted later: date its first photo as it is (leave its day and time as they
+   are) and a later one as it really was.
+
+The panel of a photo put right also starts or ends the wrong dates at it, forgets a date you gave, or puts them all
+back. Photos of that camera read later are moved the same way, dates set by hand stay, and **Recent changes** can undo
+each change (photos of the camera read since go back too).
+
+**Scans:** a scanner, or a phone's scanning app, dates what it scans by the day it was scanned, so a letter from 1952
+scanned this year is dated this year. **Cleanup → Suggested dates** (for admins) lists them in three tabs:
+
+- **Documents:** photos marked as a document on their page, or that the AI describes as one, that were scanned, plus
+  documents with no date at all but their file's time. A document dated by its folder is left alone: someone named
+  that folder.
+- **Scanned photos:** old prints scanned the same way.
+- **Looks too young:** other photos where someone named looks as they did as a child while the photo's date makes
+  them 18 or older: an old print photographed with a phone, a copy dated the day it was made. A face looks like their
+  childhood when it looks like a young child's, or looks most like their own photos from when they were 12 or younger
+  (photos with a camera's date, or dated by hand). Each face is shown with **Not them**, for a name that is wrong. It
+  finds more as you name and date their childhood photos.
+
+A scan is known by its scanner (its camera name, such as an HP ScanJet or Epson Perfection) or by "scan" in the name
+of its folder or file (ScannedPhotos, CamScanner, Scan_0001). Under each, what can tell its real date, best first:
+
+- a date written on it: the AI reads each scan on the list once, in the hours it describes photos (documents first),
+  and **Read the date on it** asks now;
+- a date the AI's description saw on it;
+- the family tree: a document cited for someone's life event takes its date, and a marriage certificate, birth or
+  death certificate, obituary or diploma of someone takes the date of that event;
+- the scans just before and after it in its folder that you dated by hand (an album is scanned in its order);
+  for a document that isn't a scan, the camera-dated photos beside it;
+- who is in it: not before anyone in it was born, nor after anyone in it died; and for someone who looks as they did
+  as a child in it, about when their childhood photos it looks most like were taken, or else their childhood (birth
+  to 12).
+
+**Date it** gives it that date, as if you had typed it on its page; or type the date as you know it. Either can be
+undone on Recent changes, and the scan leaves the list. **Its date is right** leaves it as it is and takes it off.
+
+---
+
+[← Other photo programs](Other-photo-programs) · [User guide](User-guide) · [Working on many photos at once →](Working-on-many-photos-at-once)

@@ -1,0 +1,64 @@
+The **Cleanup** page lists what could go. Nothing is removed until you pick it, and removed files go to a Removed folder
+next to their watched folder, keeping their folder path. **Removed** restores a whole cleanup step at once, or a single
+photo from its page. **Empty the Removed folder** is the only thing in LineageBox that deletes files.
+
+- **Duplicate copies:** folders holding byte-identical copies of the same photos. You remove the copies on one side,
+  and the photo stays on the other. A photo's last copy is never removed this way.
+- **Similar shots:** burst shots and copies of the same picture, with a filter for each kind:
+  - **Smaller copies:** the same picture at a lower resolution.
+  - **Same-size copies:** saved twice, re-saved or renamed.
+  - **RAW + JPEG:** choose whether to keep the raw file or the JPEG.
+  - **Copies without the camera date.**
+  - **Burst shots**, and groups of **4 or more photos**.
+
+  Copy kinds have a button to move the ticked photos from every group at once, as one step you can restore. The
+  suggested keeper is the largest, then the one with the camera date, then the sharpest. Each photo shows its folder,
+  because the small copy is often the one in a named album.
+- **Damaged files:** files a disk spoilt: cut short, with a blank stretch where a block couldn't be read, or with
+  different bytes than when they were catalogued. The worker reads every file whole once, a while each pass. Move them
+  to Removed, or copy a good one from a backup over the damaged file.
+- **Blank and blurry:** ranked by a sharpness score measured from the pixels, worst first. Black frames and lens caps
+  come first, and soft keepers further down. The cut-off is under **Settings → Cleanup**.
+- **Papers, screens, wiring and repairs:** photos without people whose description mentions things like "receipt",
+  "computer screen" or "wiring". These lists grow as descriptions finish.
+- **Turned photos:** photos that are probably on their side, judged from the faces in them, with the AI as a second
+  opinion when it is on. Confirming writes the rotation into the file too, where the format allows (JPEG, TIFF and NEF,
+  with ExifTool), without re-compressing it.
+- **Family tree:** checks, with nothing to remove:
+  - someone with only one parent entered;
+  - siblings with no parents;
+  - dates that can't be right (born before a parent, or after a parent died);
+  - photos that don't fit the dates: someone named in photos taken before they were born, or more than a year after
+    they died, or in a photo from before a parent was born. The name may be wrong, or the photo's date (a scan of an
+    old photo often has the day it was scanned); **see the photos** opens them. Marked fine, one comes back if more
+    such photos are named;
+  - two names that may be one person ("Jenny" and "Jenny Smith");
+  - parents with no sex set;
+  - a child's parents not entered as partners.
+
+  **Fine as it is** stops listing one that is right.
+- **Same person?:** people who may be in the catalog twice: added by a family member under a name already here, or
+  two people anyone added whose faces look like one person's, though they were never named in one photo together
+  and aren't linked in the family tree. **Same person: merge** makes them one (Recent changes can undo it);
+  **Different people** stops listing them.
+- **Camera clocks:** cameras whose photos show people before they were born, to put their dates right at once (see
+  [Dates](Dates)).
+- **Suggested dates:** scanned documents and photos dated by the day they were scanned, and photos where someone looks
+  too young for the date, each with what can tell its real date (see [Dates](Dates)).
+- **No faces found:** photos where the AI sees people and no face was found, to look at again or set aside.
+- **Keep** takes photos off the lists for good. Tick them and press **Keep**, press **Keep all** on a group of similar
+  shots, or **Keep both** on a pair of folders. **Kept** lists them all and can put any back.
+- **Recent changes:** what was changed on the site (names given, people merged or removed, tags, dates, the family
+  tree, folders' meanings), newest first, with **Undo** for each, whether or not family accounts are on. An undo never
+  overwrites a change made over it since; it says so instead.
+
+Any search result has **Select photos to remove**.
+
+A family member's Cleanup page has **Confirm faces** and **Family tree** for their part of the family, and **Blank and
+blurry** and **Similar shots** for the photos they uploaded themselves (those with no copy anywhere else). They tick
+and move those to Removed as they can their uploads anywhere; an admin can put them back. Keep, and moving the ticked
+photos of every group at once, are admins' only.
+
+---
+
+[← Albums and favourites](Albums-and-favourites) · [User guide](User-guide) · [Status page →](Status-page)

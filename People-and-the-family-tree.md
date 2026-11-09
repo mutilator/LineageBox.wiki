@@ -1,0 +1,211 @@
+**On this page:** [Naming faces](#naming-faces) · [The family tree](#the-family-tree) · [A person's page](#a-persons-page) · [Sharing with the family](#sharing-with-the-family) · [New for you](#new-for-you) · [LineageBox on your phone](#lineagebox-on-your-phone) · [Photo frames and TVs](#photo-frames-and-tvs)
+
+## Naming faces
+
+The **People** page lists everyone named, and **Name faces** at its top asks about the faces still to name, one at a
+time: the face large, with the whole photo beside it (above it on a phone) and the face outlined. Recognition learns
+from every face you name, so each answer helps it find the rest.
+
+- **Is this …?** shows who the face most likely is. **Yes** names it as them; **Not them** says it isn't them, and the
+  same face comes back with who else it may be, or a box to type who it is; **Skip** leaves it for later. The keys are
+  `y`, `n` and `s` (or `→`), and every button is big enough to tap on a phone.
+- The answers about a face have the same words everywhere: **Not them** (it isn't the person it is named, suggested
+  or grouped as; on a small face picture it is the **×**), **Don't know** (nobody you know: stop asking; for a group,
+  **Don't know them** sets it aside for everyone), **Not a face**, and **Ask the family**. On a group, `d` is Don't
+  know them, as it is Don't know on one face.
+- A face nobody looks enough like has a box to type who it is, with the names suggested as you type. **Don't know**
+  stops asking you about it; **Ask the family** puts it on everyone's Home under **Who is this?**.
+- The faces come in this order: those someone in the family asked about; those in photos with people already named
+  that look like someone else (nobody is in a photo twice, so each face is matched to the closest person not yet
+  named in that photo); those recognised automatically that nobody has checked, the least certain first; and last,
+  groups of faces that look like one person, down to groups of two or three, to name all at once. When a group's
+  faces together look like someone already named, it asks **Are these …?** and **Yes** names them all; otherwise the
+  folders the photos are in may suggest the name. The buttons at the top go through one kind only. Family members are
+  asked only about photos and people they can see.
+- **Cleanup → Confirm faces** has the same faces as lists, for going through many at once: **Seen together** (untick
+  the faces that aren't them, then confirm; unticked faces are never suggested or recognised as that person again),
+  **Photos to finish** (**don't know** sets aside someone nobody knows) and **Unnamed groups** (the **×**, not them,
+  on a face takes out one that doesn't belong; **Don't know them** sets aside a group nobody knows; who a group looks
+  like is filled in). Two more lists check what was found:
+  - **Ages to check:** faces named as someone who can't be them by their age: the photo is dated before they were
+    born, or the face looks like a young child's while they were grown up then and the photo's date was set by hand
+    or said to be right (otherwise it is under **Suggested dates → Looks too young**). Usually the name is right and
+    the photo's date is wrong (see [Dates](Dates)); **Not them** takes the name off, and an admin's **Right as it
+    is** stops listing one.
+  - **Faces missed:** group photos where some faces were found and the AI's description counts more people, family
+    photos first. **Look for faces again** looks more closely; the photo then leaves the list (**All found**, for an
+    admin, takes it off as it is).
+- **Cleanup → No faces found** (admins) lists the photos where the AI's description sees people but no face was found
+  at all, the newest first (hover over one for the description). Tick those with faces to find and press **Look
+  again**: the worker looks at them more closely in the background, a few a minute, and recognises the faces it
+  finds. Tick those whose people face away or are too far off and press **No faces to find**: they aren't listed
+  again (Undo, or Recent changes, lists them again).
+
+  Admins' **Find more photos of these people**, on People, names the faces elsewhere that clearly match.
+- A face's look can't tell anyone's age (it takes children for adults), so ages are never used to recognise anyone.
+  On the page of someone with no birth date, **Born** may say between which years the photos say they were born, when
+  their face looks like a young child's in some of them.
+- On a photo, **Fix** next to a wrong name lets you type who the face really is, or pick **not them** to take
+  the name off so the face waits to be named. It is never suggested or recognised as the wrong person again. An
+  unnamed face that looks like someone not yet in the photo offers their name to click.
+- **Check faces** on a person's page lists their named faces, the least alike first, for spotting mistakes, and the
+  faces recognised as them: **✓** says one is them (it then counts as named by you), **×** that it isn't, and
+  **Yes, the ticked are …** confirms every face left ticked.
+
+Names you give by hand always win: recognition never overwrites them.
+
+## The family tree
+
+Enter only facts on each person's page: parents, children, siblings, partners (current or former), sex, and other
+relationships such as friends, teachers or pets. LineageBox works out the rest (grandparents, nieces, in-laws,
+step-family) relative to the person marked **This is me**. Those words work in search, too.
+
+- The **Family** page shows the family around one person, starting with you; click anyone to put them in the middle.
+  Below it, folded away, are everyone by relationship (point at a group to see who is in it, or click it to keep it
+  open), friends and pets, groups, and the people not placed yet. Each person's page lists their whole family from
+  their own point of view.
+- **View in classic family tree style** opens the whole line down from one ancestor on a page of its own: drag to
+  move around the tree, scroll or pinch to zoom, and **Save as a picture** downloads the whole tree as one large PNG.
+- **Life events** (births, weddings, moves, graduations, adoption, bar and bat mitzvahs, censuses, probate and more,
+  as GEDCOM 7 has them) are on each person's page, with dates as exact as you know them ("about 1950"). For a job, a
+  religion, a title and the like, **What** says which.
+- **Adopted or fostered:** add someone as an adopted son, a foster daughter, an adoptive mother and so on, or change
+  **by birth** beside a parent or child on their page. Relationships say so ("adoptive mother", "birth mother",
+  "adopted son", "foster brother"), and search finds those words. Adoption makes family as birth does (an adoptive
+  mother's mother is a grandmother, an adopted son is among the sons); a foster family is family through the foster
+  link only ("foster grandmother"). A child can have two birth parents and two adoptive ones, and foster parents
+  besides; the tree marks adopted and foster children.
+- **Groups** hold people who aren't family: the kids' friends, family friends, a band from a concert. Groups are
+  filters on the People page, and searchable.
+- **Documents:** mark a photo of a certificate, an obituary or a letter as a document, and link it to the person or
+  event it records.
+- **Sources** (on a person's page): a book, a website, a census page or a register that bears out what is there, for
+  the person or one of their life events, with where in it ("page 12, line 4", or the record's web address). One
+  typed again by the same title is the same source. Family tree programs get documents and sources alike.
+- **Stories** on a person's page are recordings of the family telling about them: how they met, the farm, the war.
+  **Record a story** records with the microphone, or (on a phone) opens its recorder; pick **About** to make it a
+  story of one of their life events (a wedding's story shows on both partners' pages). Anyone who can see the person
+  can record one, up to 30 minutes. Whisper, when it is set up, writes down what is said; whoever recorded a story,
+  or an admin, can **correct** its words and title or **take it away** (Undo brings it back for a month). Someone
+  with stories can't be removed by mistake: take them away first, or merge the person into whoever it really is.
+- **A family book**: **A book of …** on a person's page, or **A book of this family** beside View in classic family
+  tree style, makes pages to print or keep as a PDF, a gift for a reunion or a memorial. A person's book has their
+  portrait, life story, life events, family, the documents that record them, and their best photos year by year
+  (favourites first) with the family's captions; a family's book has everyone descended from that person, a few pages
+  each, with a list of contents. **Print or save as a PDF** opens the browser's print window: choose **Save as PDF**
+  as the printer. It is made from what you see, as the tree and photos are now.
+- **Export** (folded away at the bottom of the Family page, under **Family tree programs**) writes the tree as GEDCOM, for Ancestry, FamilySearch, MyHeritage,
+  Gramps and the like: GEDCOM 7.0, or 5.5.1 for older programs. You can include each person's portrait, cropped to
+  their face (a GEDZIP), and leave out living people's details for sharing. Life stories go as notes, adoptions as
+  adopted, sources with where in them, and the places you put on the map with their coordinates.
+- **Import** brings in a family tree: it reads a GEDCOM file and matches its people with yours, by ID, names, birth
+  years and relatives, with the AI's opinion on the unsure ones. You check every match before anything is added, and
+  nothing you entered is overwritten. A file saved as UTF-8 or as Unicode (UTF-16) reads as it was written; one in
+  the old ANSEL characters of some 5.5 programs loses its accents, so save it again as UTF-8 if you can. A date in a
+  year no calendar has (0000, or 9999 for "not known") is kept as the file wrote it, but gives no ages. Its sources come in cited where the tree cited them, and its places' coordinates
+  put them on the map. Its photos are looked for in your photo folders by file name: one found has the person added
+  to it (or, for a record, cites them); one not found is listed on the person's page, under **Files another family
+  tree names**, so you can copy it in.
+- **Read into the family tree** (at the top of the Family page, or a document photo's page) takes an obituary, a
+  wedding or birth announcement, a letter or notes, pasted in or as photos, and the AI lists what it would add: new
+  people, other names, life events, parents, partners. Each change is a box to tick. People already in the tree are
+  found through their relatives ("his wife Kathy" is the wife the tree has, whatever her first name there), and you
+  can pick someone else, add them as new or leave them out. Where the text and the tree disagree, the change is
+  offered unticked, with what the tree has. Relatives the text doesn't place (grandchildren whose parents it doesn't
+  name) are listed, not added. Your ticks are kept as you click them. Once you make the ticked changes, the page shows
+  only what changed, and someone added by mistake can be removed from the tree right there; reading it again lists
+  what you left unticked once more. It needs the AI (Ollama) on; it takes a minute or two (the page shows an
+  hourglass meanwhile), and a long obituary is read in two halves.
+- **Remove** (at the bottom of a person's page, for admins) takes someone out of the catalog: added by mistake, or a
+  name you don't want any more. Every face named as them loses the name and goes back to the unnamed faces
+  (Cleanup → Confirm faces), where it can be grouped, recognised or named as whoever it is; their family links, life
+  events and other names go with them. Someone with an account stays until the account is removed. For a few faces
+  named wrongly, use **Check faces**; for someone here twice under two names, **Merge**.
+
+## A person's page
+
+Each person's page tells their life:
+
+- **Their portrait**, at the top: click it (or **Choose the portrait**) to pick, from the faces named as them, the one
+  People, the Family page, the tree and exports show: their clearest faces, or a year's. On any photo of them, **☆
+  portrait** beside their name makes that face it. Until you choose one, it is their clearest named face.
+- **Life story**: what the family knows of their life, in your own words. Anyone in the family who can see them can
+  write or change it, and an admin can undo it on Cleanup → Recent changes. **Notes**, under it, hold where things
+  came from: what reading an obituary added, notes from another family tree.
+- **Family and relationships**, **Life events**, **Sources** and **Documents**, as above.
+- **Life, by age**: their life events (with the documents and sources that bear each out) and their photos, grouped
+  by how old they were, from their first year on, with photos from before they were born or after they died, and
+  those with no date, apart. Open a group to see its photos; someone with only a few photos has them all open.
+  Without a birth date, the groups are years.
+
+Keys on a person's page: `b` birth date, `e` add a life event, `1`–`9` change one, `r` add a relative, `l` write the
+life story, `u` add a source.
+
+## Sharing with the family
+
+With [family accounts](Family-accounts), relatives sign in with Google or a passkey (the lock of their own phone or
+computer, from a link an admin sends them) and see their own branch of the tree and the photos
+its people are in. They name faces, add relatives and events, fix dates and upload their own photos. **Who is this?**
+on a face asks everyone who can see the photo, and those faces lead their Home page. Admins see every change under
+**Cleanup → Recent changes**, with undo.
+
+Members also share: a folder of their uploads, one photo they uploaded, or a tour or album they made, with one relative's
+account or with everyone who has one. Whoever it is shared with sees those photos, including those from outside their
+own branch, and a shared folder keeps sharing what is added to it later. **Folders** lists a member's uploads, what is
+shared with them and what they share; admins find everything anyone shares there too, and can share any folder or tour.
+
+## New for you
+
+The bell at the top of every page counts what happened since you last looked, and opens **New for you**:
+
+- something shared with you (or with everyone);
+- **Who is this?** asked about a face in a photo you can see (not your own questions, and not once the face is named
+  or you said you don't know them);
+- new photos of your family, once the worker has looked for the faces in them (with a few of them; the line opens
+  all of them). A member is told only of photos they can see; their own uploads aren't news to them;
+- words someone wrote under a photo you uploaded, are in, or wrote on before.
+
+Admins also see **alerts**, which are on the Status page too: files the check found damaged, a disk nearly full
+(again each week while it stays so), a service with a problem (the AI's model missing, describing or transcribing
+failing, videos that can't be converted, a backup that failed), Ollama not answering for three days, and a newer
+version of LineageBox.
+
+What each person sees is checked when the page is shown, against what they may see then: a share that was stopped, a
+photo an admin hid or a comment taken away no longer shows. Opening the page marks everything on it as seen; each
+account has its own. Without family accounts the house has one list, as an admin. Nothing is emailed or sent to
+phones: it is all on this page. Lines older than 90 days are deleted.
+
+## LineageBox on your phone
+
+Over HTTPS ([remote access](Remote-access-and-HTTPS)), a phone can put LineageBox on its home screen like an app, with no app
+store: in Chrome on Android, the menu → **Install app** (or **Add to Home screen**); on an iPhone, Safari's Share →
+**Add to Home Screen**. It then opens without the browser's bars, and starts faster: the site's own script, styles
+and icons are kept on the phone. Pages and photos are always fetched from LineageBox, so signing out, or an account
+switched off, works as it always has; with no connection, a page says LineageBox can't be reached.
+
+On Android, once installed, LineageBox is in the gallery's **Share** menu: pick photos or videos, share them to
+LineageBox, and Upload opens and sends them into your uploads folder. Over plain http at home nothing of this is
+offered, and every page works as before.
+
+## Photo frames and TVs
+
+An old tablet, a smart TV's browser or a Home Assistant dashboard can show memories, a tour or an album full screen,
+one photo
+at a time with a slow fade, its date and caption small at the foot, and videos playing silently. It asks for its
+photos again every half hour and keeps going while LineageBox restarts; where the browser allows it (over HTTPS) it
+keeps the screen on, and elsewhere set the device's screen never to turn off. A tap or click anywhere on it (or → on a
+keyboard) shows the next photo at once, to look through them all before you share its link.
+
+- **On a device someone signs in on**, open `/photo-frame` for your own memories (this week in earlier years, then
+  the best of other years), or **As a photo frame** on a tour's page.
+- **On a device nobody signs in on**, an admin makes a link under **Settings → Photo frames**: a name, what it shows
+  (memories as one account sees them, or the whole library's; a tour, as whoever made it sees it; or an album, in its
+  order and with its captions), how long each
+  photo stays, and whether it works only on the home network (ticked unless it's for another house). The link is shown
+  once, with a QR code a tablet's camera can open; in Home Assistant, put it in a **Webpage** card. A link opens its
+  frame and the photos on it, nothing else of the site, and never shows a photo hidden from family members. **Turn
+  off** stops it at once; the list says when each was last used and from where.
+
+---
+
+[← Getting around](Getting-around) · [User guide](User-guide) · [Finding photos →](Finding-photos)
