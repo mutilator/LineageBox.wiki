@@ -28,11 +28,26 @@ its own, so the updater service doesn't swap it for the published image).
 
 The version is `__version__` in `lineagebox/__init__.py`, the only place it is written. To release:
 
-1. Set `__version__` to the new version (`1.3.0`) and commit it.
-2. Tag that commit `v1.3.0` and push the tag. A pre-release is `v1.3.0-rc.1`.
-3. CI runs the tests and refuses a tag that doesn't match `__version__`. It publishes both images as `1.3.0`, `1.3` and
-   `latest` (a pre-release only as itself), and then makes the GitHub Release, with notes from the pull requests.
+1. Set `__version__` to the new version (`1.3.0`). In [Changelog](Changelog), head the notes gathered under
+   `## Unreleased` (if any) `## 1.3.0 (date)`, or write that section at the top: under **New**, **Updated** and
+   **Fixed**, what people will notice, not every detail. Say **Catalog update** when it adds a migration. Commit both.
+   The tests fail while `__version__` has no section.
+2. Tag that commit `v1.3.0` and push the tag. A pre-release is `v1.3.0-rc.1`, with the notes of `1.3.0` unless it has a
+   section of its own.
+3. CI runs the tests and refuses a tag that doesn't match `__version__` or has no notes. It publishes both images as
+   `1.3.0`, `1.3` and `latest` (a pre-release only as itself), and then makes the GitHub Release, with that section of
+   the changelog as its notes (`.github/release_notes.py`) and a link to the commits since the release before.
    Installs find it within a day and offer the update.
+4. Then it writes the [GitHub wiki](https://github.com/mutilator/LineageBox/wiki) over with these docs as they are in
+   the release (`.github/wiki.py`; not for a pre-release): Home is README.md with this folder's index, the user guide
+   a page per section, and the changelog a page of its own. Edit the docs here, never the wiki.
+
+To change a published release's notes, edit its section and paste what `python .github/release_notes.py 1.3.0 --repo
+mutilator/LineageBox` prints into the release on GitHub.
+
+The wiki is checked on every change: `tests/test_wiki.py` fails on a link from one page to another, or to a heading,
+that the wiki wouldn't have, and on a new document or user guide section the wiki doesn't know where to put
+(`PAGES`, `GUIDE_ABOUT` in `.github/wiki.py`). To see the pages, `python .github/wiki.py <folder>` writes them there.
 
 Pushes to `main` publish `main` and `sha-<commit>` images, never `latest`. A change to the catalog's tables is a new
 `lineagebox/migrations/NNN_*.sql` or `.py`; never change one that has been released. Installs copy the catalog before
@@ -179,8 +194,9 @@ page to its list when it shows something the others don't.
    it with `page(request, "x.html", ...)`. A new module goes in `MODULES` in `routes/__init__.py`.
 2. Give the route a class in that module's `ACCESS` (`public`, `member` or `admin`). Without one it answers 500.
 3. Add the template's help to `PAGES` in `lineagebox/web/help.py`. `tests/test_help.py` enforces it. A page with a
-   link in the menu (`base.html`: up front, or under More) also gets a line in `MENU`, in the menu's order, which the
-   help's "Every page" list shows; `test_every_page_list_matches_the_menu` checks an admin's and a member's.
+   link in the menu (`_side_menu.html`, in one of its sections) also gets a line in `MENU`, in the menu's order,
+   which the help's "Every page" list shows; `test_every_page_list_matches_the_menu` checks an admin's and a
+   member's.
 4. For a member route, read with `c=Depends(con)`, the viewer's filtered connection. Check ids with
    `_people_or_404`, `_images_or_404` or `_face_to_change`.
 5. Run `tests/test_access_web.py`. It requests every GET route with every id, as each kind of member, looking for

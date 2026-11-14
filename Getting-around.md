@@ -20,20 +20,36 @@ the list goes once all of them are done. **Put this list away** hides it for goo
 
 ## The menu
 
-The pages used most are up front: **Home**, **People**, **Family**, **Upload** (with a family account) and
-**Folders**, with the search box beside them. **More** opens the rest: **Timeline**, **Map**, **Tours**, **Albums**
-and **Favourites**, then **Name faces**, **Tags** and **Cleanup**. Admins also have **Status** and **Settings** up
-front. The bell is **New for you**. The LineageBox logo always goes to Home.
+Every page is in the menu at the side, in sections:
 
-When the links don't fit (always on a phone) they fold into **☰**, More's after the others, and on a phone only the
-logo's picture shows. The menu works from the keyboard: Tab to **More**, Enter opens it, Esc closes it.
+- **Add photos** (with a family account), the button at the top: photos and videos from this computer or phone.
+- **Home**.
+- **Library:** **Folders**, **Timeline**, **Map** and **Tags**, the ways to look through the photos.
+- **Collections:** **Favourites**, **Albums** and **Tours**.
+- **People:** **People** and **Family**.
+- **Tidy up:** **Name faces** and **Cleanup**.
+- **Admin** (admins only): **Status** and **Settings**.
+
+**Show icons only**, at its foot, makes it a narrow strip of icons (point at one for its name), kept in each browser;
+press it again for the words. On a phone the menu is hidden: **☰** opens it over the page, and only the logo's picture
+shows. At the top are the search box, the bell (**New for you**), **?** for help, and the round button: who is signed
+in, with Sign out, and how the site looks (below). The LineageBox logo always goes to Home.
 
 ## Light or dark
 
-**Colours**, at the foot of More: **Automatic** follows the computer or phone (light, or dark when it is set to dark),
+**Colours**, under the round button at the top right: **Automatic** follows the computer or phone (light, or dark when it is set to dark),
 **Light** and **Dark** keep that one. The choice is kept in each browser, so a phone and a computer can differ, and the
 page never flashes the other colours first. The map's popups and boxes follow it too; a picture of the family tree is
 always drawn on white.
+
+**Photo tiles**, under Colours, sets how lists of photos look, Home's photos by the day too, in each browser the
+same way:
+
+- **Squares** (as it was): every photo in a square, cropped around the faces in it, so heads in a tall photo and the
+  people at the ends of a wide one stay in sight.
+- **Whole photos**: every photo in its own shape, in rows.
+- **Small**, **Medium** and **Large**: how big the tiles are. On a phone or tablet, pinch two fingers apart over the
+  photos to make them larger, or together to make them smaller.
 
 **Language**, below Colours, is there only once a translation has been added ([translating](Translating)):
 **Automatic** shows the site in the first language your browser asks for that LineageBox has, and picking one keeps it

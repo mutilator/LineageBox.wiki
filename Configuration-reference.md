@@ -22,9 +22,9 @@ Some settings are deliberately not on the page: the photo folders, the catalog f
 mistake there could lock everyone out.
 
 A few choices belong to each browser, not to the install, and are kept only there (its `localStorage`): light or dark
-(More → Colours), the map's ticked layers, and whether keys of one letter work. The catalog's `settings` table also
-keeps what LineageBox notes for itself, never set by hand; one of them, `first_run_hidden`, is set once the first steps
-on an admin's Home are all done or put away.
+(the round button → Colours), photo tiles, the menu as icons only, the map's ticked layers, and whether keys of one
+letter work. The catalog's `settings` table also keeps what LineageBox notes for itself, never set by hand; one of
+them, `first_run_hidden`, is set once the first steps on an admin's Home are all done or put away.
 
 Value formats in environment variables: lists are separated by commas (`LINEAGEBOX_SCAN_IGNORE_DIRS=Thumbs,@eaDir`), and
 pairs are written `folder=path,folder=path` (`LINEAGEBOX_WEB_NETWORK_PATHS=local=\\nas\photo`). Booleans are `true` or
@@ -42,8 +42,8 @@ it differs.
 | `media_root` | required (Docker: `/photos`) | | The folder every photo source is in. Every catalog path starts here. |
 | `data_dir` | required (Docker: `/data`) | | The catalog: database, thumbnails, previews. Must be on a local disk. |
 | `[scan] folders` | none | Page | Watched folders inside `media_root`, `/`-separated (`local/Pictures`). |
-| `[scan] image_extensions` | `.jpg .jpeg .png .tif .tiff .heic .heif .hif` and cameras' raw files (`.nef .nrw .cr2 .cr3 .crw .arw .srf .sr2 .dng .raf .orf .rw2 .rwl .pef .srw .3fr .iiq .mos .mef .mrw .erf .kdc .dcr`) | | Photo file types to catalogue: every kind LineageBox reads. Leave a kind out to skip those files. |
-| `[scan] video_extensions` | `.mts .m2ts .mp4 .m4v .mov .3gp .3g2 .avi .wmv .mpg .mpeg .mkv` | | Video file types. A video file with sound and no picture (a phone's voice note) is catalogued as a sound recording. |
+| `[scan] image_extensions` | `.jpg .jpeg .jpe .jfif .png .tif .tiff .heic .heif .hif` and cameras' raw files (`.nef .nrw .cr2 .cr3 .crw .arw .srf .sr2 .dng .raf .orf .rw2 .rwl .pef .srw .3fr .iiq .mos .mef .mrw .erf .kdc .dcr`) | | Photo file types to catalogue: every kind LineageBox reads. Leave a kind out to skip those files. |
+| `[scan] video_extensions` | `.mts .m2ts .mp4 .m4v .mov .3gp .3g2 .avi .wmv .mpg .mpeg .mkv` | | Video file types. A video file with sound and no picture (a phone's voice note) is catalogued as a sound recording. Whatever a file is named, it is read only as one of the usual kinds of video or sound file (MP4 and QuickTime, MPEG-TS and AVCHD, MPEG, AVI, Windows Media, Matroska and WebM, FLV, DV, MP3, AAC, WAV, Ogg, FLAC, AMR, AIFF); another kind is listed as a file that can't be read. |
 | `[scan] audio_extensions` | `.mp3 .m4a .aac .wav .wma .ogg .oga .opus .flac .amr .aif .aiff` | | Sound recordings to catalogue: digitised cassettes, voice memos. A file tagged as a song from an album (artist, album and track number) is left out as music. Set it to an empty list (`[]`) to catalogue no sound files. |
 | `[scan] ignore_dirs` | `Thumbs Previews .thumbnails` (Docker adds NAS recycle bins and thumbnail folders) | Page | Folder names (case-insensitive patterns) whose files are listed but never read. |
 
@@ -73,13 +73,14 @@ it differs.
 | `[whisper] url` | none | Page | The speech-to-text service's address, e.g. `http://pc:9300`. |
 | `[whisper] language` | `auto` | Page | The language spoken: `auto` lets Whisper tell from the speech, video by video; or a code such as `en` or `de` when it guesses wrong. |
 | `[faces] enabled` | true | Page | Finding and recognizing faces. |
+| `[faces] again_every` | 6 | Page | Months between looking closely at every photo again: 6, 12, or 0 for only when an admin asks. Every photo is looked at closely once anyway. |
 | `[faces] models_dir` | `~/.insightface` (Docker: `/data/insightface`) | | Where the face models are downloaded. |
 | `[library] about` | none | Page | Whose photos these are ("a family in Oregon, USA"). Helps the AI read places in folder names. |
 | `[places] lookup` | false | Page | Find place names on the map with OpenStreetMap's Nominatim. This sends the names (nothing else) to `[places] url`, at most 4 a minute from the worker. |
 | `[places] url` | `https://nominatim.openstreetmap.org/search` | | The Nominatim search address. Point it at your own Nominatim, or another provider that answers the same way, if OpenStreetMap asks or you look up a lot. |
 | `[places] contact` | none | | An email address sent with each lookup (Nominatim's `email` parameter), so OpenStreetMap can reach you about this install's lookups rather than block it. |
 | `[map] tiles` | `https://tile.openstreetmap.org/{z}/{x}/{y}.png` | | The map's background tiles. The visitor's browser loads them from this server. |
-| `[map] attribution` | © OpenStreetMap contributors, linked to openstreetmap.org/copyright | | The credit shown on the map. Keep OpenStreetMap's when the tiles are drawn from its data. |
+| `[map] attribution` | © OpenStreetMap contributors, linked to openstreetmap.org/copyright | | The credit shown on the map. Keep OpenStreetMap's when the tiles are drawn from its data. It is HTML, of which only the words and links to `http://` or `https://` addresses are shown: other tags are left out. |
 
 The describing schedule (any time, certain hours and days, or paused) is set only on the Settings page. So is
 **South of the equator**, which moves the seasons six months on (summer is December to February) for dates typed
@@ -105,7 +106,7 @@ is then 5 June, and a folder named "Party 5.6.98" is from 5 June 1998 (unticked,
 | `[web] trusted_proxies` | none | Page | Reverse proxies whose `X-Forwarded-For` and `X-Forwarded-Proto` are believed. |
 | `[web] tls_cert`, `[web] tls_key` | none | Page | HTTPS without a proxy: certificate (full chain) and key, PEM. Both or neither. |
 | `[web] hover_preview_ms` | 500 | Page | Milliseconds of pointing at a photo before it shows larger; 0 never. |
-| `[web] language` | none (English) | | Once a translation is installed ([translating](Translating)): the pages' language for a browser that asks for none LineageBox has (`de`, `pt_BR`). A browser's own choice (More → Language) and its languages come first. |
+| `[web] language` | none (English) | | Once a translation is installed ([translating](Translating)): the pages' language for a browser that asks for none LineageBox has (`de`, `pt_BR`). A browser's own choice (the round button → Language) and its languages come first. |
 
 ### Family accounts
 

@@ -1,9 +1,14 @@
 The **Status** page shows:
 
-- what the worker is doing now, and its recent activity;
-- how far the descriptions are, with the pace and the time left;
-- what is waiting at each stage;
-- downloads (face models, Ollama models, Whisper models);
+- what the worker is doing now (and when the AI last described a photo), and its recent activity;
+- **Work in progress**: each kind of work (reading new files, finding faces, looking closely at every photo for
+  faces, sharpness, the damage check, the search, descriptions, transcripts, chapters, video copies), with a bar of
+  how far it is, how many of how many, and the time left at the pace of the last day. The worker notes what is left
+  as each pass starts and ends, so the pace counts the hours between passes too; a pass or two after a start it can
+  tell. **Not moving lately** means it is waiting for its turn after other steps. The AI's work and transcripts say
+  what they wait for instead: the describing hours (with the next start), Ollama or Whisper not answering, a model
+  that can't look at pictures, or that they are paused or off. A line above the rows says when they run;
+- downloads (face models, Ollama models, Whisper models), while there are any;
 - red notes when something needs attention, such as Ollama not answering or a model that can't look at pictures;
 - **Storage**: how full each disk is that holds the watched folders or LineageBox's data folder, and how much of it
   is photos and videos, removed files waiting in the Removed folders (emptying them gives that back), LineageBox's

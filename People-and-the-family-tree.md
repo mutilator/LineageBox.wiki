@@ -17,11 +17,21 @@ from every face you name, so each answer helps it find the rest.
   stops asking you about it; **Ask the family** puts it on everyone's Home under **Who is this?**.
 - The faces come in this order: those someone in the family asked about; those in photos with people already named
   that look like someone else (nobody is in a photo twice, so each face is matched to the closest person not yet
-  named in that photo); those recognised automatically that nobody has checked, the least certain first; and last,
+  named in that photo); those recognised automatically that nobody has checked, the least sure first; and last,
   groups of faces that look like one person, down to groups of two or three, to name all at once. When a group's
   faces together look like someone already named, it asks **Are these …?** and **Yes** names them all; otherwise the
   folders the photos are in may suggest the name. The buttons at the top go through one kind only. Family members are
   asked only about photos and people they can see.
+- **How sure a name is.** A face recognised, or one that looks like someone, says how sure it is: of faces that sure,
+  how many are them. It comes from how alike the face is to the person's faces named by hand and how far ahead of the
+  next likeliest person they are, measured on faces named by hand, and it never says more than 98%: even of the
+  surest, about 1 in 50 is someone else, often a brother or sister. A recognised face that, after more faces are
+  named, looks more like someone else is the least sure of its name, so it comes first, and asks about the one it
+  looks more like: **Is this …?** says what it was recognised as, **Yes** names it as the one it looks like,
+  **No, it's …** keeps the name it was given, and **Neither** says it is neither. The name stays until you answer.
+  **Looks like someone** and **Recognised, to check** can say yes to every face at least 98%, 95% or 90% sure at once:
+  each then counts as named by you, and recognition learns from it, so pick a bar you trust. **Undo**, in the message
+  after, puts them all back.
 - **Cleanup → Confirm faces** has the same faces as lists, for going through many at once: **Seen together** (untick
   the faces that aren't them, then confirm; unticked faces are never suggested or recognised as that person again),
   **Photos to finish** (**don't know** sets aside someone nobody knows) and **Unnamed groups** (the **×**, not them,
@@ -32,14 +42,30 @@ from every face you name, so each answer helps it find the rest.
     or said to be right (otherwise it is under **Suggested dates → Looks too young**). Usually the name is right and
     the photo's date is wrong (see [Dates](Dates)); **Not them** takes the name off, and an admin's **Right as it
     is** stops listing one.
-  - **Faces missed:** group photos where some faces were found and the AI's description counts more people, family
-    photos first. **Look for faces again** looks more closely; the photo then leaves the list (**All found**, for an
-    admin, takes it off as it is).
-- **Cleanup → No faces found** (admins) lists the photos where the AI's description sees people but no face was found
-  at all, the newest first (hover over one for the description). Tick those with faces to find and press **Look
+  - **Faces missed:** group photos where some faces were found and the AI is sure it sees more people, family photos
+    first. **Look for faces again** looks more closely; the photo then leaves the list (**All found**, for an admin,
+    takes it off as it is).
+- **Cleanup → No faces found** (admins) lists the photos where the AI is sure it sees someone but no face was found at
+  all, the newest first (hover over one for the description). Tick those with faces to find and press **Look
   again**: the worker looks at them more closely in the background, a few a minute, and recognises the faces it
   finds. Tick those whose people face away or are too far off and press **No faces to find**: they aren't listed
   again (Undo, or Recent changes, lists them again).
+- **How sure the AI is.** A description's count of the people in a photo can be far off (a hundred people at a concert
+  with eight in sight), so for these two lists the AI counts again, on its own: how many people, and how many show
+  their face. How sure it is comes from the chances it gave each digit of its answer, and a photo is listed only when
+  it is at least 80% sure of its count, and not as sure that every face it sees was found (a hand holding something,
+  people seen from behind). Each shows its count and how sure, as does the photo's page. It counts only the photos
+  whose faces don't add up to their description's count, about a second each on a graphics card, in the describing
+  hours (Status shows how many are left), so a list fills as it goes. It is rarely that sure of a group of more than
+  three, so Faces missed lists few photos.
+- **Every photo is looked at closely** by the worker on its own, in the background, some each pass: the same closer
+  look as **Look for faces again**, at twice the size, which finds the small faces the first look misses in group
+  photos. A photo where the AI sees people but no face is found is also looked at turned each way: a scan or an old
+  photo on its side has its faces found that way, and then shows on **Turned photos**. New faces are recognised where
+  they clearly match; a face marked as not a face stays so. A photo looked at closely leaves **Faces missed** and **No
+  faces found**. New photos get it a little after they arrive, and **Settings → Faces** says how many are left and
+  when to look at every photo again: every 6 months, every year, or only when you ask (**Look again at every photo
+  now**). Looking again finds faces in photos turned since, or after an update that looks better.
 
   Admins' **Find more photos of these people**, on People, names the faces elsewhere that clearly match.
 - A face's look can't tell anyone's age (it takes children for adults), so ages are never used to recognise anyone.
@@ -49,8 +75,8 @@ from every face you name, so each answer helps it find the rest.
   the name off so the face waits to be named. It is never suggested or recognised as the wrong person again. An
   unnamed face that looks like someone not yet in the photo offers their name to click.
 - **Check faces** on a person's page lists their named faces, the least alike first, for spotting mistakes, and the
-  faces recognised as them: **✓** says one is them (it then counts as named by you), **×** that it isn't, and
-  **Yes, the ticked are …** confirms every face left ticked.
+  faces recognised as them, the least sure first, each with how sure: **✓** says one is them (it then counts as named
+  by you), **×** that it isn't, and **Yes, the ticked are …** confirms every face left ticked.
 
 Names you give by hand always win: recognition never overwrites them.
 
@@ -76,7 +102,10 @@ step-family) relative to the person marked **This is me**. Those words work in s
   link only ("foster grandmother"). A child can have two birth parents and two adoptive ones, and foster parents
   besides; the tree marks adopted and foster children.
 - **Groups** hold people who aren't family: the kids' friends, family friends, a band from a concert. Groups are
-  filters on the People page, and searchable.
+  filters on the People page, and searchable. Putting someone in a group asks first whether their own family goes in
+  it too: a family friend's wife, children, parents, brothers and sisters, grandchildren and in-laws, those not in it
+  yet, each ticked, to untick any who don't belong (**Only …** leaves them all out). Your own family is never on the
+  list, not even someone who married into it from theirs. With nobody to ask about, it is done at once.
 - **Documents:** mark a photo of a certificate, an obituary or a letter as a document, and link it to the person or
   event it records.
 - **Sources** (on a person's page): a book, a website, a census page or a register that bears out what is there, for
@@ -129,6 +158,14 @@ Each person's page tells their life:
 - **Their portrait**, at the top: click it (or **Choose the portrait**) to pick, from the faces named as them, the one
   People, the Family page, the tree and exports show: their clearest faces, or a year's. On any photo of them, **☆
   portrait** beside their name makes that face it. Until you choose one, it is their clearest named face.
+- **Through the years**, beside the portrait: their face a year at a time, each photo lined up on the eyes and fading
+  into the next. Press **Play** (or `p`), step with ‹ › or the arrow keys (or swipe the face on a phone), or pick a
+  year in the strip under it; **Speed** sets how long each year shows, and with a birth date each year says how old
+  they were. **Every photo** takes their clearest face each year from any photo (large, facing the camera, sharp,
+  named by hand before recognised). **Portraits** takes only photos the AI described as a portrait or a selfie, or
+  tagged portrait, selfie or headshot, with nobody else as near the camera: fewer years, but one follows on from the
+  next more smoothly. **Another from this year** shows that year's next clearest face, and the browser remembers it.
+  Photos with no date of their own, or dated across more than two years, are left out.
 - **Life story**: what the family knows of their life, in your own words. Anyone in the family who can see them can
   write or change it, and an admin can undo it on Cleanup → Recent changes. **Notes**, under it, hold where things
   came from: what reading an obituary added, notes from another family tree.

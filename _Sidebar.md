@@ -51,6 +51,7 @@
 
 **The project**
 
+- [Changelog](Changelog)
 - [Security](Security)
 - [The LineageBox name](Trademarks)
 - [Third-party notices](Third-party-notices)

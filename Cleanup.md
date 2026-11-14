@@ -2,6 +2,25 @@ The **Cleanup** page lists what could go. Nothing is removed until you pick it, 
 next to their watched folder, keeping their folder path. **Removed** restores a whole cleanup step at once, or a single
 photo from its page. **Empty the Removed folder** is the only thing in LineageBox that deletes files.
 
+**Private papers** comes first, on its own: photos that look like identity cards (a driver's license, a
+passport, a Social Security card), bank and credit cards, checks, tax forms, insurance cards, health records, or the
+birth and marriage certificates of people still living. Family members shouldn't see these, but a family member sees
+any photo with someone they see named in it, so a driver's license whose face is recognised is seen by that person's
+whole family. The card turns red while there are some, and admins are told on **New for you** when new ones are found.
+An admin sees the whole library's; a family member sees the photos they uploaded themselves, to hide or keep as they
+choose.
+
+- Tick them and press **Hide from family members**: no family member sees them again, whoever is in them, on any page,
+  share or photo frame. Whoever uploaded one still sees it, and admins do. **Fine to show** stops listing those that
+  aren't private. **Undo**, or Recent changes, puts either back; a hidden photo's page has **Show to family members
+  again**.
+- They are found in the AI's descriptions: a phrase such as "driver's license" or "tax form" in a description of a
+  document or an object (not one of people, where "identification" is a badge at the zoo), or something in the text
+  it read off the photo that looks like a Social Security number or a card number. That text is never shown on the
+  list, only what it looked like. Photos not described yet aren't found, and some found are something else.
+- Certificates of people who have all died (by their death, or born over 110 years ago) are family history and aren't
+  listed.
+
 - **Duplicate copies:** folders holding byte-identical copies of the same photos. You remove the copies on one side,
   and the photo stays on the other. A photo's last copy is never removed this way.
 - **Similar shots:** burst shots and copies of the same picture, with a filter for each kind:
@@ -20,7 +39,8 @@ photo from its page. **Empty the Removed folder** is the only thing in LineageBo
 - **Blank and blurry:** ranked by a sharpness score measured from the pixels, worst first. Black frames and lens caps
   come first, and soft keepers further down. The cut-off is under **Settings → Cleanup**.
 - **Papers, screens, wiring and repairs:** photos without people whose description mentions things like "receipt",
-  "computer screen" or "wiring". These lists grow as descriptions finish.
+  "computer screen" or "wiring", to remove if they were only taken to remember something. These lists grow as
+  descriptions finish. Papers that are private are under **Private papers**, to hide, whether or not they go.
 - **Turned photos:** photos that are probably on their side, judged from the faces in them, with the AI as a second
   opinion when it is on. Confirming writes the rotation into the file too, where the format allows (JPEG, TIFF and NEF,
   with ExifTool), without re-compressing it.
@@ -50,7 +70,7 @@ photo from its page. **Empty the Removed folder** is the only thing in LineageBo
   shots, or **Keep both** on a pair of folders. **Kept** lists them all and can put any back.
 - **Recent changes:** what was changed on the site (names given, people merged or removed, tags, dates, the family
   tree, folders' meanings), newest first, with **Undo** for each, whether or not family accounts are on. An undo never
-  overwrites a change made over it since; it says so instead.
+  overwrites a change made over it since; it says so instead. Changes are kept for 90 days, then forgotten.
 
 Any search result has **Select photos to remove**.
 

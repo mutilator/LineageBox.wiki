@@ -268,6 +268,7 @@ docker compose pull && docker compose up -d
 ```
 
 [Updating and backups](Installation-guide#updating-and-backups) has the details, and how to stay on one version.
+[Changelog](Changelog) says what is new in each version.
 
 ## Contributing
 

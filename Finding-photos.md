@@ -51,7 +51,8 @@ else, finds only the photos they can see, and suggests only the people, places a
   themselves and their closest family (parents, partner, brothers and sisters, children) first, however long ago they
   were taken, with **Show older photos of your family** to go further back, and then the rest. A row of buttons
   above them opens the memories and newest photos of one person: the first is their own, with only photos of them,
-  then one for each of their closest family. Anyone who is someone in the tree has these buttons, admins too
+  then one for each of their closest family. There, under the memories, **Through the years** plays their face a year
+  at a time; click it to watch the whole of it (see A person's page). Anyone who is someone in the tree has these buttons, admins too
   (without family accounts, the person marked with **This is me**), though an admin's Home doesn't put their
   family's photos first. Their memories start
   with their family's biggest days of photos and the latest, each named by a life event on those days, the event
