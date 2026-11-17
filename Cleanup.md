@@ -83,4 +83,4 @@ photos of every group at once, are admins' only.
 
 ---
 
-[← Albums and favorites](Albums-and-favorites) · [User guide](User-guide) · [Status page →](Status-page)
+[← Journeys](Journeys) · [User guide](User-guide) · [Status page →](Status-page)

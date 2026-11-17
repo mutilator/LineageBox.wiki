@@ -12,8 +12,13 @@ it. They are listed on **Albums** (under Tours).
   album.
 - An album's caption for a photo is the album's own ("Grandma, who flew in from Ohio"). Where it has none, the photo's
   own caption shows, in gray, so nothing has to be written twice.
+- **Put in date order**, in your own album, puts its photos in the order they were taken, the earliest first — the
+  order a trip was travelled, without dragging a few hundred photos. Photos with no date at all stay at the end.
+  **Undo** in the message puts the order back.
 - **Play** shows it as a slideshow in its order, after a title card; **Save as a video** and **Download all** work as
   for a tour. Opening a photo from an album, **← →** go through the album in its order.
+- **🗺 See the journey**, on an album whose photos were taken in two or more places, follows the album on the
+  map, stop by stop: see [journeys](Journeys).
 - With family accounts, each member has their own albums, and shares one as a tour is shared: they see its photos
   in its order, including those of your family they couldn't see before, but not photos others shared with you.
   Others may look at an album shared with them; only its maker, or an admin, changes it.
@@ -23,4 +28,4 @@ it. They are listed on **Albums** (under Tours).
 
 ---
 
-[← Tours](Tours) · [User guide](User-guide) · [Cleanup →](Cleanup)
+[← Tours](Tours) · [User guide](User-guide) · [Journeys →](Journeys)

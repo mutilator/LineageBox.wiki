@@ -202,6 +202,10 @@ account or with everyone who has one. Whoever it is shared with sees those photo
 own branch, and a shared folder keeps sharing what is added to it later. **Folders** lists a member's uploads, what is
 shared with them and what they share; admins find everything anyone shares there too, and can share any folder or tour.
 
+A couple need not share with each other at all: unless an admin turns **Partners see what each other adds** off
+(Settings → Family accounts → Couples), two people marked as current partners in the family tree see each other's
+albums, tours, journeys and uploads as soon as either adds one.
+
 ## New for you
 
 The bell at the top of every page counts what happened since you last looked, and opens **New for you**:

@@ -29,6 +29,7 @@
 - [Working on many photos at once](Working-on-many-photos-at-once)
 - [Tours](Tours)
 - [Albums and favorites](Albums-and-favorites)
+- [Journeys](Journeys)
 - [Cleanup](Cleanup)
 - [Status page](Status-page)
 - [Settings page](Settings-page)

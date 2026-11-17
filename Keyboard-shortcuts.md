@@ -5,6 +5,8 @@
 - On a tour, an album or Your favorites, `p` plays the slideshow. The slideshow holds the keyboard while it plays:
   space pauses, `←` `→` step, `Esc` closes it and puts you back on **Play**; a screen reader stays in it.
 - On someone's Through the years, `p` plays or pauses and `←` `→` step a year.
+- On a journey, `p` follows it along the line, and stops it again. Tab reaches each numbered pin; Enter or Space
+  opens it.
 - The keys of one letter or sign (`?`, `/`, `g` and the letters on buttons) can be turned off at the foot of the help
   (**Keys of one letter or sign**), in each browser: for a screen reader or speech software of your own, or if they get
   pressed by mistake. The arrow keys, `Esc`, Tab and Enter still work, and the help opens from **?** at the top.

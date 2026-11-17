@@ -9,6 +9,7 @@ right) for what the page does and its keyboard shortcuts.
 - **[Working on many photos at once](Working-on-many-photos-at-once)**: ticking photos to tag, date, describe, file or download them together
 - **[Tours](Tours)**: slideshows picked by rules, played with captions or saved as a video
 - **[Albums and favorites](Albums-and-favorites)**: photos picked by hand and put in order, and the photos you love
+- **[Journeys](Journeys)**: [making one](Journeys#making-one), [reading it](Journeys#reading-it), [if it doesn't look right](Journeys#if-it-doesnt-look-right)
 - **[Cleanup](Cleanup)**: copies, similar shots, damaged, blurry and turned photos, checks of the tree, and Recent changes
 - **[Status page](Status-page)**: what the worker is doing, what is waiting, storage, backups and alerts
 - **[Settings page](Settings-page)**: each part of the Settings page

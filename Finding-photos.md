@@ -180,6 +180,18 @@ on the map** at the top of the folder's page: its photos, and those of the folde
 own, are then shown there. From the keyboard, move the map with the arrow keys (+ and − zoom) and press **Pin the
 middle of the map**.
 
+A trip from place to place is a **journey**: put its photos in an album, in the order you travelled, and the album
+draws the way you went on a map of its own, stop by stop ([journeys](Journeys)). **Journeys**, in the box at the
+map's top right, draws them on this map as well, each leg with an arrow showing which way it went; click a line for
+its stops and a way into it. Picking a year leaves the journeys with a photo from that year.
+
+**Many photos at once.** Most photos have no GPS, so places are usually given by hand. Tick photos on any page of
+photos — a folder, a year, a search, a tag, a person — and press **Put N on the map** in the bar at the foot:
+the map opens and asks for one place for all of them. **Select all** first places a whole folder's or a whole
+search's photos in one go. An album of your own has **Put them on the map** at the top, which does the same for every
+photo in it. One **Undo** in the message takes the lot back. A place given this way wins over the photos' own GPS and
+over a place one of them was given before, so it is also the way to put a batch right.
+
 Which place a photo shows: one put there by hand wins (a phone's GPS can be wrong), then the camera's GPS, then the
 nearest folder, up from its own, that is placed by hand or whose name gives a place. Places put there by hand go into
 the photo's XMP sidecar, when those are on ([other photo programs](Other-photo-programs)), and into the file itself
