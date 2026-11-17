@@ -120,7 +120,7 @@ opens the photo, and ↗ still opens it in a new tab. On a phone or tablet, hold
 - **The caption** is the family's own words for the photo: who, where, the occasion. Anyone who can see the photo can
   write it or change it, and it shows above the AI's description, in search and on the photo's slide in a tour.
   **Comments** go under it ("I remember this day"); whoever wrote one, or an admin, can change it or take it away.
-- **♡** at the top (or **h**) makes the photo one of your favourites: tours pick it before others like it, and
+- **♡** at the top (or **h**) makes the photo one of your favorites: tours pick it before others like it, and
   memories show it. **Albums**, near the foot, lists the albums it is in and adds it to one.
 - The side panel lists every copy of the file, with download and **Copy network path** (paste it into File
   Explorer's address bar; set the paths under **Settings → On the network**). When the family has given the photo

@@ -2,7 +2,7 @@
 - `/` searches.
 - `g` then a letter goes to a page (the help lists them).
 - On a photo, `←` `→` step through photos and `Esc` goes back; `h` gives it your heart, or takes it off.
-- On a tour, an album or Your favourites, `p` plays the slideshow. The slideshow holds the keyboard while it plays:
+- On a tour, an album or Your favorites, `p` plays the slideshow. The slideshow holds the keyboard while it plays:
   space pauses, `←` `→` step, `Esc` closes it and puts you back on **Play**; a screen reader stays in it.
 - On someone's Through the years, `p` plays or pauses and `←` `→` step a year.
 - The keys of one letter or sign (`?`, `/`, `g` and the letters on buttons) can be turned off at the foot of the help

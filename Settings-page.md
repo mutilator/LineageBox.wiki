@@ -1,7 +1,7 @@
 Changes here apply without a restart. They are kept in the catalog, so the web UI and the worker both see them, and
 they win over `.env` and config files. On a new LineageBox, [the first steps](Getting-around#the-first-steps) on Home point to the
 parts to set first (the watched folder, the AI). Light or dark is not here: each browser chooses its own, under
-the round button at the top → Colours.
+the round button at the top → Colors.
 
 The menu at the side shows one part at a time (on a phone, it is above the settings):
 

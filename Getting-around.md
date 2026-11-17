@@ -25,7 +25,7 @@ Every page is in the menu at the side, in sections:
 - **Add photos** (with a family account), the button at the top: photos and videos from this computer or phone.
 - **Home**.
 - **Library:** **Folders**, **Timeline**, **Map** and **Tags**, the ways to look through the photos.
-- **Collections:** **Favourites**, **Albums** and **Tours**.
+- **Collections:** **Favorites**, **Albums** and **Tours**.
 - **People:** **People** and **Family**.
 - **Tidy up:** **Name faces** and **Cleanup**.
 - **Admin** (admins only): **Status** and **Settings**.
@@ -37,12 +37,12 @@ in, with Sign out, and how the site looks (below). The LineageBox logo always go
 
 ## Light or dark
 
-**Colours**, under the round button at the top right: **Automatic** follows the computer or phone (light, or dark when it is set to dark),
+**Colors**, under the round button at the top right: **Automatic** follows the computer or phone (light, or dark when it is set to dark),
 **Light** and **Dark** keep that one. The choice is kept in each browser, so a phone and a computer can differ, and the
-page never flashes the other colours first. The map's popups and boxes follow it too; a picture of the family tree is
+page never flashes the other colors first. The map's popups and boxes follow it too; a picture of the family tree is
 always drawn on white.
 
-**Photo tiles**, under Colours, sets how lists of photos look, Home's photos by the day too, in each browser the
+**Photo tiles**, under Colors, sets how lists of photos look, Home's photos by the day too, in each browser the
 same way:
 
 - **Squares** (as it was): every photo in a square, cropped around the faces in it, so heads in a tall photo and the
@@ -51,7 +51,7 @@ same way:
 - **Small**, **Medium** and **Large**: how big the tiles are. On a phone or tablet, pinch two fingers apart over the
   photos to make them larger, or together to make them smaller.
 
-**Language**, below Colours, is there only once a translation has been added ([translating](Translating)):
+**Language**, below Colors, is there only once a translation has been added ([translating](Translating)):
 **Automatic** shows the site in the first language your browser asks for that LineageBox has, and picking one keeps it
 in this browser. Names, captions and what the family wrote stay as they were written.
 

@@ -8,7 +8,7 @@ right) for what the page does and its keyboard shortcuts.
 - **[Dates](Dates)**: where dates come from, dating photos by hand, cameras whose clock was wrong, and dating scans
 - **[Working on many photos at once](Working-on-many-photos-at-once)**: ticking photos to tag, date, describe, file or download them together
 - **[Tours](Tours)**: slideshows picked by rules, played with captions or saved as a video
-- **[Albums and favourites](Albums-and-favourites)**: photos picked by hand and put in order, and the photos you love
+- **[Albums and favorites](Albums-and-favorites)**: photos picked by hand and put in order, and the photos you love
 - **[Cleanup](Cleanup)**: copies, similar shots, damaged, blurry and turned photos, checks of the tree, and Recent changes
 - **[Status page](Status-page)**: what the worker is doing, what is waiting, storage, backups and alerts
 - **[Settings page](Settings-page)**: each part of the Settings page

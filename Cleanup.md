@@ -1,11 +1,13 @@
 The **Cleanup** page lists what could go. Nothing is removed until you pick it, and removed files go to a Removed folder
 next to their watched folder, keeping their folder path. **Removed** restores a whole cleanup step at once, or a single
-photo from its page. **Empty the Removed folder** is the only thing in LineageBox that deletes files.
+photo from its page. **Empty the Removed folder** is the only thing in LineageBox that deletes files. You can also
+delete files from a Removed folder yourself, over the share: the worker notices on its next check and forgets them, so
+the storage on Status stops counting the room they took and they are no longer offered to be put back.
 
 **Private papers** comes first, on its own: photos that look like identity cards (a driver's license, a
 passport, a Social Security card), bank and credit cards, checks, tax forms, insurance cards, health records, or the
 birth and marriage certificates of people still living. Family members shouldn't see these, but a family member sees
-any photo with someone they see named in it, so a driver's license whose face is recognised is seen by that person's
+any photo with someone they see named in it, so a driver's license whose face is recognized is seen by that person's
 whole family. The card turns red while there are some, and admins are told on **New for you** when new ones are found.
 An admin sees the whole library's; a family member sees the photos they uploaded themselves, to hide or keep as they
 choose.
@@ -34,7 +36,7 @@ choose.
   suggested keeper is the largest, then the one with the camera date, then the sharpest. Each photo shows its folder,
   because the small copy is often the one in a named album.
 - **Damaged files:** files a disk spoilt: cut short, with a blank stretch where a block couldn't be read, or with
-  different bytes than when they were catalogued. The worker reads every file whole once, a while each pass. Move them
+  different bytes than when they were cataloged. The worker reads every file whole once, a while each pass. Move them
   to Removed, or copy a good one from a backup over the damaged file.
 - **Blank and blurry:** ranked by a sharpness score measured from the pixels, worst first. Black frames and lens caps
   come first, and soft keepers further down. The cut-off is under **Settings → Cleanup**.
@@ -81,4 +83,4 @@ photos of every group at once, are admins' only.
 
 ---
 
-[← Albums and favourites](Albums-and-favourites) · [User guide](User-guide) · [Status page →](Status-page)
+[← Albums and favorites](Albums-and-favorites) · [User guide](User-guide) · [Status page →](Status-page)

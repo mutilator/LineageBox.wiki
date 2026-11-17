@@ -5,7 +5,7 @@
 - Photos are picked afresh each time a tour opens: one per group of similar shots, never blurry, with the clearest
   faces, from different days.
 - **Suggested tours** come from what the library holds, such as days that come back year after year.
-- Your **favourites** (♡ on a photo's page) come first: of similar shots, in a year or a month, a photo with a heart
+- Your **favorites** (♡ on a photo's page) come first: of similar shots, in a year or a month, a photo with a heart
   is picked before the others. On an admin's tour everyone's hearts count, so a photo the family loves wins.
 - **Play** starts with a title card (the tour's name and the time its photos span), then shows each photo with its
   caption, who is in it and when it was taken, as exactly as that is known: "Summer 1987" for a date typed as a
@@ -19,4 +19,4 @@
 
 ---
 
-[← Working on many photos at once](Working-on-many-photos-at-once) · [User guide](User-guide) · [Albums and favourites →](Albums-and-favourites)
+[← Working on many photos at once](Working-on-many-photos-at-once) · [User guide](User-guide) · [Albums and favorites →](Albums-and-favorites)

@@ -11,15 +11,15 @@ it. They are listed on **Albums** (under Tours).
   to take a photo out (it stays in your photos; **Undo** puts it back). **Rename** also takes a few words about the
   album.
 - An album's caption for a photo is the album's own ("Grandma, who flew in from Ohio"). Where it has none, the photo's
-  own caption shows, in grey, so nothing has to be written twice.
+  own caption shows, in gray, so nothing has to be written twice.
 - **Play** shows it as a slideshow in its order, after a title card; **Save as a video** and **Download all** work as
   for a tour. Opening a photo from an album, **← →** go through the album in its order.
 - With family accounts, each member has their own albums, and shares one as a tour is shared: they see its photos
   in its order, including those of your family they couldn't see before, but not photos others shared with you.
   Others may look at an album shared with them; only its maker, or an admin, changes it.
-- **Favourites**: **♡** on a photo's page (or **h**) gives it your heart. Each account has its own. **Your
-  favourites**, on Albums, lists them, the latest first, to play or to make into an album. Tours and Home's memories
-  show favourites first.
+- **Favorites**: **♡** on a photo's page (or **h**) gives it your heart. Each account has its own. **Your
+  favorites**, on Albums, lists them, the latest first, to play or to make into an album. Tours and Home's memories
+  show favorites first.
 
 ---
 

@@ -4,7 +4,40 @@ copies it there when the version is tagged ([releases](Development#releases)).
 A **catalog update** adds to the catalog's tables. LineageBox copies the catalog before it updates it, and earlier
 versions can't open the updated one.
 
-**On this page:** [1.8.0 (2026-11-16)](#180-2026-11-16) · [1.7.2 (2026-11-14)](#172-2026-11-14) · [1.7.1 (2026-11-12)](#171-2026-11-12) · [1.7.0 (2026-11-12)](#170-2026-11-12) · [1.6.1 (2026-11-11)](#161-2026-11-11) · [1.6.0 (2026-11-11)](#160-2026-11-11) · [1.5.1 (2026-11-09)](#151-2026-11-09) · [1.5.0 (2026-11-08)](#150-2026-11-08) · [1.4.0 (2026-11-08)](#140-2026-11-08) · [1.3.0 (2026-11-06)](#130-2026-11-06) · [1.2.0 (2026-11-05)](#120-2026-11-05) · [1.1.0 (2026-11-04)](#110-2026-11-04) · [1.0.0 (2026-11-04)](#100-2026-11-04)
+**On this page:** [1.9.0 (2026-11-17)](#190-2026-11-17) · [1.8.0 (2026-11-16)](#180-2026-11-16) · [1.7.2 (2026-11-14)](#172-2026-11-14) · [1.7.1 (2026-11-12)](#171-2026-11-12) · [1.7.0 (2026-11-12)](#170-2026-11-12) · [1.6.1 (2026-11-11)](#161-2026-11-11) · [1.6.0 (2026-11-11)](#160-2026-11-11) · [1.5.1 (2026-11-09)](#151-2026-11-09) · [1.5.0 (2026-11-08)](#150-2026-11-08) · [1.4.0 (2026-11-08)](#140-2026-11-08) · [1.3.0 (2026-11-06)](#130-2026-11-06) · [1.2.0 (2026-11-05)](#120-2026-11-05) · [1.1.0 (2026-11-04)](#110-2026-11-04) · [1.0.0 (2026-11-04)](#100-2026-11-04)
+
+## 1.9.0 (2026-11-17)
+
+### New
+
+- **Everyone named is on the People page, photos or not.** Someone no photo in the library shows — a person in the
+  family tree whose photos aren't here, someone a reading or an import added, a name typed by mistake — was left off
+  the People page altogether, so there was no way to open them, change their name, place them in the family or take
+  them out again. They are now at the end of the list, and **No photos** beside the groups picks them out.
+- **Not placed yet tidies up as well.** The section at the foot of the Family page now lists people with no photos
+  too, first, since nothing else in the library shows them. For an admin, a person with no photos who is in no part
+  of the family tree and no group has a **×** on their card that takes them out of the catalog, with **Undo** in the
+  message that follows.
+
+### Fixed
+
+- **A change to the ticked photos now says plainly that it was made.** Tagging the ticked photos, adding someone to
+  them, dating them or putting them in an album left the page exactly as it was, with what you typed still in the
+  box, and said what it had done in small grey words in the bar at the foot: it looked as though nothing had
+  happened. The message now comes up over the bar with a ✓, and **Undo** beside it, the box you typed in is emptied,
+  and the photos the change was made to light up for a moment in the list.
+- **Files deleted from a Removed folder by hand are noticed.** The scan never looks inside the Removed folders, so
+  photos deleted there over the share (rather than with **Empty the Removed folder**) went on counting towards
+  **Removed files** in the storage on Home and Status — on one library, 341 GB of room that had been given back
+  weeks before — and were still offered to be put back, although the files were gone. The worker now checks after
+  each scan, forgets those files, and deletes the previews and thumbnails it had kept for them.
+
+- **A person's Home keeps the photos whose date isn't certain.** It shows photos by the day they were taken, and a
+  date taken from when the file was copied, or from a folder's or file's name, isn't a day to put a photo under, so
+  those were left out of it altogether, as were photos with no date at all: a page could show 3 photos of someone
+  who is in 32, and someone whose photos are all film scans had an empty one. They are now under the days, as
+  **More photos of …**, newest first by whatever date they have, each with the ≈ mark that says the date is a guess.
+  (Cleanup → Suggested dates can put real dates on them.)
 
 ## 1.8.0 (2026-11-16)
 
@@ -37,6 +70,7 @@ versions can't open the updated one.
   family only when they had children together, so an ex-wife of many years, in hundreds of photos, was missing from
   People and her photos were not shown. Other people's former partners are unchanged: those still need a child in
   the family.
+- **American spelling throughout**, in what the site says and in the code: Favorites (was Favourites), colors,     recognized, catalog, license, center, gray, labeled, neighbor. `/favourites` still opens Favorites, and the  heart's old address still works, so bookmarks, shared links and a phone that cached the old page keep working.  An export's `photos.json` now writes `favorites` and `favorite_of`.
 - **WebM videos** are read like any other, and play without a 720p copy when the browser can show them (VP8 or VP9
   with Opus or Vorbis sound).
 
@@ -54,10 +88,10 @@ versions can't open the updated one.
 
 ### Updated
 
-- **Name faces** asks about the likelier person. A recognised face that, after more faces were named, looks more
+- **Name faces** asks about the likelier person. A recognized face that, after more faces were named, looks more
   like someone else (often a brother or sister) came first as "Is this … ? About 0% sure", asking about its less
-  likely name. It now asks whether it is the person it looks like, says what it was recognised as, and answers
-  **Yes**, **No, it's …** (keeps the name) or **Neither**. People born after a photo no longer make a recognised
+  likely name. It now asks whether it is the person it looks like, says what it was recognized as, and answers
+  **Yes**, **No, it's …** (keeps the name) or **Neither**. People born after a photo no longer make a recognized
   face in it look less sure.
 
 ## 1.7.0 (2026-11-12)
@@ -66,7 +100,7 @@ versions can't open the updated one.
 
 ### New
 
-- **How sure a face's name is:** People → Name faces says how sure it is of each face it recognised, or thinks looks
+- **How sure a face's name is:** People → Name faces says how sure it is of each face it recognized, or thinks looks
   like someone (at most 98%: even of the surest, about 1 in 50 is someone else), and asks about the least sure first.
   **Yes to the surest at once** names every face of a step at least 98%, 95% or 90% sure, with Undo. Check faces
   shows it under each face.
@@ -93,10 +127,10 @@ versions can't open the updated one.
 ### Updated
 
 - **The menu is at the side**, with every page in sight in sections: Library (Folders, Timeline, Map, Tags),
-  Collections (Favourites, Albums, Tours), People, Tidy up (Name faces, Cleanup) and, for admins, Admin. **Add
+  Collections (Favorites, Albums, Tours), People, Tidy up (Name faces, Cleanup) and, for admins, Admin. **Add
   photos** is a button above them. It can shrink to its icons, and on a phone ☰ opens it. Nothing is under More any
   more.
-- Colours, Photo tiles and Language moved to the round button at the top right.
+- Colors, Photo tiles and Language moved to the round button at the top right.
 - **Photo tiles** now apply to Home's photos by the day too: squares aimed at the faces, or whole photos, in three
   sizes.
 
@@ -113,7 +147,7 @@ versions can't open the updated one.
 
 - **Through the years:** a person's face a year at a time, lined up on the eyes, from their page or their Home. Play
   it, step through it or pick a year, with faces from every photo or from portraits only.
-- **Photo tiles** (Settings → Colours): squares cropped around the faces in them, so heads stay in sight, or whole
+- **Photo tiles** (Settings → Colors): squares cropped around the faces in them, so heads stay in sight, or whole
   photos in rows, in three sizes. On a phone, pinch to make them larger or smaller.
 - **A closer look at every photo:** the worker looks at each photo again more closely, and turned each way where the
   AI sees people but no face was found, to find the small and sideways faces the first look missed. It looks again
@@ -174,12 +208,12 @@ versions can't open the updated one.
   filters (people together, years, a place, photos or videos, faces to name).
 - **Name faces:** one face at a time with Yes, No and Skip, easy on a phone.
 - **A new photo viewer** with zoom, swipe and face boxes.
-- **iPhone photos (HEIC), most cameras' raw files, TIFF and Live Photos.** Cassettes and voice memos are catalogued
+- **iPhone photos (HEIC), most cameras' raw files, TIFF and Live Photos.** Cassettes and voice memos are cataloged
   as sound recordings, played and transcribed; long videos list their chapters.
 - **Recorded stories** about a photo, a person or a life event, written down by Whisper.
 - **Life stories** on each person's page, by age, with **sources** (a book, a website, a census page) and **adoption
   and fostering**.
-- **Albums, favourites, slideshow videos** to save and send, and **the family book** to print: a person's stories,
+- **Albums, favorites, slideshow videos** to save and send, and **the family book** to print: a person's stories,
   life events, family, documents and best photos year by year.
 - **New for you:** new photos of your family and faces someone asked about; for admins, also damaged files, a disk
   nearly full, a service with a problem and a new version.
