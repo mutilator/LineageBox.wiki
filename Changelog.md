@@ -4,7 +4,13 @@ copies it there when the version is tagged ([releases](Development#releases)).
 A **catalog update** adds to the catalog's tables. LineageBox copies the catalog before it updates it, and earlier
 versions can't open the updated one.
 
-**On this page:** [1.10.1 (2026-11-17)](#1101-2026-11-17) · [1.10.0 (2026-11-17)](#1100-2026-11-17) · [1.9.0 (2026-11-17)](#190-2026-11-17) · [1.8.0 (2026-11-16)](#180-2026-11-16) · [1.7.2 (2026-11-14)](#172-2026-11-14) · [1.7.1 (2026-11-12)](#171-2026-11-12) · [1.7.0 (2026-11-12)](#170-2026-11-12) · [1.6.1 (2026-11-11)](#161-2026-11-11) · [1.6.0 (2026-11-11)](#160-2026-11-11) · [1.5.1 (2026-11-09)](#151-2026-11-09) · [1.5.0 (2026-11-08)](#150-2026-11-08) · [1.4.0 (2026-11-08)](#140-2026-11-08) · [1.3.0 (2026-11-06)](#130-2026-11-06) · [1.2.0 (2026-11-05)](#120-2026-11-05) · [1.1.0 (2026-11-04)](#110-2026-11-04) · [1.0.0 (2026-11-04)](#100-2026-11-04)
+**On this page:** [1.10.2 (2026-11-17)](#1102-2026-11-17) · [1.10.1 (2026-11-17)](#1101-2026-11-17) · [1.10.0 (2026-11-17)](#1100-2026-11-17) · [1.9.0 (2026-11-17)](#190-2026-11-17) · [1.8.0 (2026-11-16)](#180-2026-11-16) · [1.7.2 (2026-11-14)](#172-2026-11-14) · [1.7.1 (2026-11-12)](#171-2026-11-12) · [1.7.0 (2026-11-12)](#170-2026-11-12) · [1.6.1 (2026-11-11)](#161-2026-11-11) · [1.6.0 (2026-11-11)](#160-2026-11-11) · [1.5.1 (2026-11-09)](#151-2026-11-09) · [1.5.0 (2026-11-08)](#150-2026-11-08) · [1.4.0 (2026-11-08)](#140-2026-11-08) · [1.3.0 (2026-11-06)](#130-2026-11-06) · [1.2.0 (2026-11-05)](#120-2026-11-05) · [1.1.0 (2026-11-04)](#110-2026-11-04) · [1.0.0 (2026-11-04)](#100-2026-11-04)
+
+## 1.10.2 (2026-11-17)
+
+### Updated
+
+- **Home is quick again for family members.** On a large library, the memories on a member's Home could take minutes  to appear, and a year's events on the Timeline several seconds: each question about a few photos was answered by  going through every photo the member sees. Those now take a few seconds at most, and search, Family and most other  pages are faster for members too.
 
 ## 1.10.1 (2026-11-17)
 
@@ -29,6 +35,8 @@ versions can't open the updated one.
   their father too, either way round, or linked through a brother or sister in some other way that made them their
   own ancestor. The person page now says why it can't, and **Read into the family tree** and a family tree import
   leave such a link out and list it with what they skipped.
+- **A couple's anniversaries are of their marriage.** Since 1.8.0, an anniversaries tour also took in the photos of
+  someone's boyfriends and girlfriends, past ones included; it is again of the people they married.
 - **Two people in one video frame are never both named as the same person.** When a face is named in a video, the
   same person is looked for on its other frames, and two faces side by side could both be given that name; now only
   the closer match is.
