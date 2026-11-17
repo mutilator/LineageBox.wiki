@@ -4,7 +4,21 @@ copies it there when the version is tagged ([releases](Development#releases)).
 A **catalog update** adds to the catalog's tables. LineageBox copies the catalog before it updates it, and earlier
 versions can't open the updated one.
 
-**On this page:** [1.10.2 (2026-11-17)](#1102-2026-11-17) · [1.10.1 (2026-11-17)](#1101-2026-11-17) · [1.10.0 (2026-11-17)](#1100-2026-11-17) · [1.9.0 (2026-11-17)](#190-2026-11-17) · [1.8.0 (2026-11-16)](#180-2026-11-16) · [1.7.2 (2026-11-14)](#172-2026-11-14) · [1.7.1 (2026-11-12)](#171-2026-11-12) · [1.7.0 (2026-11-12)](#170-2026-11-12) · [1.6.1 (2026-11-11)](#161-2026-11-11) · [1.6.0 (2026-11-11)](#160-2026-11-11) · [1.5.1 (2026-11-09)](#151-2026-11-09) · [1.5.0 (2026-11-08)](#150-2026-11-08) · [1.4.0 (2026-11-08)](#140-2026-11-08) · [1.3.0 (2026-11-06)](#130-2026-11-06) · [1.2.0 (2026-11-05)](#120-2026-11-05) · [1.1.0 (2026-11-04)](#110-2026-11-04) · [1.0.0 (2026-11-04)](#100-2026-11-04)
+**On this page:** [1.10.3 (2026-11-17)](#1103-2026-11-17) · [1.10.2 (2026-11-17)](#1102-2026-11-17) · [1.10.1 (2026-11-17)](#1101-2026-11-17) · [1.10.0 (2026-11-17)](#1100-2026-11-17) · [1.9.0 (2026-11-17)](#190-2026-11-17) · [1.8.0 (2026-11-16)](#180-2026-11-16) · [1.7.2 (2026-11-14)](#172-2026-11-14) · [1.7.1 (2026-11-12)](#171-2026-11-12) · [1.7.0 (2026-11-12)](#170-2026-11-12) · [1.6.1 (2026-11-11)](#161-2026-11-11) · [1.6.0 (2026-11-11)](#160-2026-11-11) · [1.5.1 (2026-11-09)](#151-2026-11-09) · [1.5.0 (2026-11-08)](#150-2026-11-08) · [1.4.0 (2026-11-08)](#140-2026-11-08) · [1.3.0 (2026-11-06)](#130-2026-11-06) · [1.2.0 (2026-11-05)](#120-2026-11-05) · [1.1.0 (2026-11-04)](#110-2026-11-04) · [1.0.0 (2026-11-04)](#100-2026-11-04)
+
+## 1.10.3 (2026-11-17)
+
+**Catalog update** (migration 041).
+
+### Updated
+
+- **Memories on Home show at once.** Each person's memories are now kept for them, so Home shows them straight
+  away instead of picking them again every few minutes, which took several seconds on a large library and was
+  thrown away whenever anyone changed anything. New ones come once a day, and when that person has new photos to
+  see (at most once an hour); they are made in the background and are there the next time Home is opened. An admin
+  can keep them for minutes, hours, days or weeks on **Settings → Browsing**.
+- **Admins' memories are their own.** An admin who is someone in the family tree gets memories that start with
+  their own family's biggest days, as family members do, and their own tours rather than everyone's.
 
 ## 1.10.2 (2026-11-17)
 
