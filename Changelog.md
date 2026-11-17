@@ -4,7 +4,41 @@ copies it there when the version is tagged ([releases](Development#releases)).
 A **catalog update** adds to the catalog's tables. LineageBox copies the catalog before it updates it, and earlier
 versions can't open the updated one.
 
-**On this page:** [1.7.2 (2026-11-14)](#172-2026-11-14) · [1.7.1 (2026-11-12)](#171-2026-11-12) · [1.7.0 (2026-11-12)](#170-2026-11-12) · [1.6.1 (2026-11-11)](#161-2026-11-11) · [1.6.0 (2026-11-11)](#160-2026-11-11) · [1.5.1 (2026-11-09)](#151-2026-11-09) · [1.5.0 (2026-11-08)](#150-2026-11-08) · [1.4.0 (2026-11-08)](#140-2026-11-08) · [1.3.0 (2026-11-06)](#130-2026-11-06) · [1.2.0 (2026-11-05)](#120-2026-11-05) · [1.1.0 (2026-11-04)](#110-2026-11-04) · [1.0.0 (2026-11-04)](#100-2026-11-04)
+**On this page:** [1.8.0 (2026-11-16)](#180-2026-11-16) · [1.7.2 (2026-11-14)](#172-2026-11-14) · [1.7.1 (2026-11-12)](#171-2026-11-12) · [1.7.0 (2026-11-12)](#170-2026-11-12) · [1.6.1 (2026-11-11)](#161-2026-11-11) · [1.6.0 (2026-11-11)](#160-2026-11-11) · [1.5.1 (2026-11-09)](#151-2026-11-09) · [1.5.0 (2026-11-08)](#150-2026-11-08) · [1.4.0 (2026-11-08)](#140-2026-11-08) · [1.3.0 (2026-11-06)](#130-2026-11-06) · [1.2.0 (2026-11-05)](#120-2026-11-05) · [1.1.0 (2026-11-04)](#110-2026-11-04) · [1.0.0 (2026-11-04)](#100-2026-11-04)
+
+## 1.8.0 (2026-11-16)
+
+**Catalog update** (migrations 036 to 038).
+
+### New
+
+- **Settings → Reorganize folders:** moves every photo, video and recording in the watched folders into a folder for
+  its year and month (`2016/2016-07`), by the date LineageBox has for it, keeping its name; ticked, **Folders by
+  kind** puts `Photos`, `Scans`, `Videos` and `Recordings` at the top, each with its years and months. **See where
+  everything goes** shows the new layout and moves nothing. A photo's own files go with it, everything else goes to
+  `Other files`, and empty folders and other programs' leftovers (`Thumbs.db`, `.DS_Store`) can go with them. Names,
+  tags, dates, captions, what the old folder names said, and hiding or sharing a folder all stay as they were, and
+  **Put back** undoes the latest run.
+- **Boyfriends and girlfriends** in the family tree: a couple can now be a husband and wife, partners who share a
+  life without marrying, or a boyfriend and girlfriend, each of them current or former ("ex-wife",
+  "ex-girlfriend"). Say which when you add them on a person's page, and the page says it beside them. Many families
+  have people who never married, some with children together: their children belong to both parents and are family
+  on both sides, as any other couple's are. Nobody marries in, so there are no in-laws and no step-family from going
+  out together: a girlfriend's mother reads "girlfriend's mother", a sister's boyfriend "sister's boyfriend". Anyone
+  entered as a boyfriend or girlfriend before, when it could only be typed as another relationship, becomes such a
+  couple when the catalog updates.
+
+### Updated
+
+- **Former partners are family on Home:** the row of buttons holds the partners someone once had, last, so their
+  photos and the years together are a click away like anyone else's. The last button, **Hide former partners**,
+  leaves them out, and this browser remembers that choice.
+- **A family member sees their own former partner.** Until now someone's former wife or girlfriend was part of their
+  family only when they had children together, so an ex-wife of many years, in hundreds of photos, was missing from
+  People and her photos were not shown. Other people's former partners are unchanged: those still need a child in
+  the family.
+- **WebM videos** are read like any other, and play without a 720p copy when the browser can show them (VP8 or VP9
+  with Opus or Vorbis sound).
 
 ## 1.7.2 (2026-11-14)
 

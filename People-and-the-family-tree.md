@@ -82,8 +82,11 @@ Names you give by hand always win: recognition never overwrites them.
 
 ## The family tree
 
-Enter only facts on each person's page: parents, children, siblings, partners (current or former), sex, and other
-relationships such as friends, teachers or pets. LineageBox works out the rest (grandparents, nieces, in-laws,
+Enter only facts on each person's page: parents, children, siblings, partners, sex, and other
+relationships such as friends, teachers or pets. A couple can be a husband and wife, partners who share a life
+without marrying, or a boyfriend and girlfriend, and each of those can be current or former ("ex-wife",
+"ex-girlfriend"): say which when you add them, and the page shows it. Only one of them is current at a time; **mark
+former** beside a partner says they no longer are. Children belong to both of a couple whether they married or not. LineageBox works out the rest (grandparents, nieces, in-laws,
 step-family) relative to the person marked **This is me**. Those words work in search, too.
 
 - The **Family** page shows the family around one person, starting with you; click anyone to put them in the middle.
