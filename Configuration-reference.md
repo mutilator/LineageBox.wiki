@@ -12,8 +12,9 @@ Each layer overrides the one before:
 3. **`config.toml` in the catalog folder** (`data_dir`), if there is one. It's handy on a NAS, where you don't want to
    touch the container. It can't move `data_dir` itself.
 4. **Environment variables** `LINEAGEBOX_<SECTION>_<KEY>`, e.g. `LINEAGEBOX_OLLAMA_URL` for `url` under `[ollama]`, or
-   `LINEAGEBOX_MEDIA_ROOT` for the top-level `media_root`. `compose.yaml` passes the common ones from `.env` under short
-   names ([below](#env-names-for-docker)). Empty values are ignored.
+   `LINEAGEBOX_MEDIA_ROOT` for the top-level `media_root`. The [setup wizard](Installation-guide#the-setup-wizard)'s compose
+   file has the common ones written in, and `compose.manual.yaml` passes them from `.env` under short names
+   ([below](#env-names-for-docker)). Empty values are ignored.
 5. **The Settings page**, for the settings it shows. They are saved in the catalog's `settings` table, so the web UI and
    the worker both see them, and they win over everything above. **Once a setting has been saved on the page, changing
    it in `.env` or a config file has no effect.** Change it on the page.
@@ -44,7 +45,7 @@ it differs.
 | `[scan] folders` | none | Page | Watched folders inside `media_root`, `/`-separated (`local/Pictures`). |
 | `[scan] image_extensions` | `.jpg .jpeg .jpe .jfif .png .tif .tiff .heic .heif .hif` and cameras' raw files (`.nef .nrw .cr2 .cr3 .crw .arw .srf .sr2 .dng .raf .orf .rw2 .rwl .pef .srw .3fr .iiq .mos .mef .mrw .erf .kdc .dcr`) | | Photo file types to catalog: every kind LineageBox reads. Leave a kind out to skip those files. |
 | `[scan] video_extensions` | `.mts .m2ts .mp4 .m4v .mov .3gp .3g2 .avi .wmv .mpg .mpeg .mkv .webm` | | Video file types. A video file with sound and no picture (a phone's voice note) is cataloged as a sound recording. Whatever a file is named, it is read only as one of the usual kinds of video or sound file (MP4 and QuickTime, MPEG-TS and AVCHD, MPEG, AVI, Windows Media, Matroska and WebM, FLV, DV, MP3, AAC, WAV, Ogg, FLAC, AMR, AIFF); another kind is listed as a file that can't be read. |
-| `[scan] audio_extensions` | `.mp3 .m4a .aac .wav .wma .ogg .oga .opus .flac .amr .aif .aiff` | | Sound recordings to catalog: digitised cassettes, voice memos. A file tagged as a song from an album (artist, album and track number) is left out as music. Set it to an empty list (`[]`) to catalog no sound files. |
+| `[scan] audio_extensions` | `.mp3 .m4a .aac .wav .wma .ogg .oga .opus .flac .amr .aif .aiff` | | Sound recordings to catalog: digitized cassettes, voice memos. A file tagged as a song from an album (artist, album and track number) is left out as music. Set it to an empty list (`[]`) to catalog no sound files. |
 | `[scan] ignore_dirs` | `Thumbs Previews .thumbnails` (Docker adds NAS recycle bins and thumbnail folders) | Page | Folder names (case-insensitive patterns) whose files are listed but never read. |
 
 ### Reading photos
@@ -171,10 +172,12 @@ Environment variables: `LINEAGEBOX_DEMO_ENABLED`, `LINEAGEBOX_DEMO_PERSON`, `LIN
 | `LINEAGEBOX_CONFIG` | The config file to read instead of the project root's `config.toml`. |
 | `LINEAGEBOX_FFMPEG` | The folder holding `ffmpeg` and `ffprobe`, when they aren't on the `PATH`. |
 | `LINEAGEBOX_HOST`, `LINEAGEBOX_PORT` | Defaults for `lineagebox serve --host` and `--port`. |
+| `LINEAGEBOX_SETUP` | `done` in a compose file, as the setup wizard's and `compose.manual.yaml` have it: LineageBox's image then starts LineageBox. Without it, the image starts its [setup wizard](Installation-guide#the-setup-wizard) instead, until a catalog folder is mounted at `/data`. |
 
 ## `.env` names for Docker
 
-`compose.yaml` maps these `.env` names onto the settings above, and also uses some itself:
+When LineageBox is set up by hand, `compose.manual.yaml` maps these `.env` names onto the settings above, and also
+uses some itself:
 
 | `.env` | Setting | What it is |
 |---|---|---|
@@ -184,7 +187,7 @@ Environment variables: `LINEAGEBOX_DEMO_ENABLED`, `LINEAGEBOX_DEMO_PERSON`, `LIN
 | `BIND` | | The address of this machine to answer on (default all its IPv4 addresses). |
 | `TZ` | | Time zone, for dates and the describing hours (default `UTC`). |
 | `PUID`, `PGID` | | User and group the containers run as: whoever owns the photos and the catalog folder (default 1000). |
-| `COMPOSE_FILE` | | Extra compose files: Ollama, Whisper or a network share in Docker. |
+| `COMPOSE_FILE` | | The compose files: `compose.manual.yaml`, then any of Ollama, Whisper or a network share in Docker. |
 | `LINEAGEBOX_VERSION` | | One release to run (`1.2.3`), instead of the newest (`latest`). |
 | `LINEAGEBOX_IMAGE`, `LINEAGEBOX_WHISPER_IMAGE` | | Another image to run, such as a fork's: its name without the version. |
 | `DOCKER_SOCKET` | | Docker's socket, for the updater service (default `/var/run/docker.sock`). |

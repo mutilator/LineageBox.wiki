@@ -1,1 +1,1 @@
-LineageBox is free software under the [GNU AGPL, version 3](https://github.com/mutilator/LineageBox/blob/main/LICENSE). · [Source code](https://github.com/mutilator/LineageBox) · [Live demo](https://linbox.g-tech.dev) · [Report a problem](https://github.com/mutilator/LineageBox/issues)
+LineageBox is free software under the [GNU AGPL, version 3](https://github.com/mutilator/LineageBox/blob/main/LICENSE). · [Source code](https://github.com/mutilator/LineageBox) · [Live demo](https://demo.lineagebox.com) · [Report a problem](https://github.com/mutilator/LineageBox/issues)

@@ -1,4 +1,4 @@
-LineageBox takes the sound out of each video and sound recording (a digitised cassette, a voice memo), and of each story the family records on a photo or a person's page, and sends it to its speech-to-text service (`whisper_service/`, built on [whisper.cpp](https://github.com/ggml-org/whisper.cpp)). What was said becomes searchable ("happy birthday", a name) and shows on the page, with each line linked to its moment in the video or recording. Wind, music and the usual Whisper inventions ("Thank you.", "you") are filtered out. Recorded stories go first: they are short, and the family's own words.
+LineageBox takes the sound out of each video and sound recording (a digitized cassette, a voice memo), and of each story the family records on a photo or a person's page, and sends it to its speech-to-text service (`whisper_service/`, built on [whisper.cpp](https://github.com/ggml-org/whisper.cpp)). What was said becomes searchable ("happy birthday", a name) and shows on the page, with each line linked to its moment in the video or recording. Wind, music and the usual Whisper inventions ("Thank you.", "you") are filtered out. Recorded stories go first: they are short, and the family's own words.
 
 A line Whisper misheard can be put right on the page ("fix"), and a story's words by whoever recorded it. Corrections are kept as the family's: hearing the video again, or filtering it under better rules, never writes over them.
 
@@ -44,10 +44,12 @@ On **Linux with an NVIDIA card**, build whisper.cpp with CUDA (`cmake -B build -
 
 ## In Docker, next to LineageBox
 
-1. In `.env`, add the Whisper file to the compose files. On Windows, separate them with `;` instead of `:`. With Ollama in Docker too, list both: `compose.yaml:compose.ollama.yaml:compose.whisper.yaml`.
+The [setup wizard](Installation-guide#the-setup-wizard) writes Whisper into its compose file when you choose **Here, in Docker**, with the model you pick. Set up by hand, with `.env`:
+
+1. In `.env`, add the Whisper file to the compose files. On Windows, separate them with `;` instead of `:`. With Ollama in Docker too, list both: `compose.manual.yaml:compose.ollama.yaml:compose.whisper.yaml`.
 
    ```sh
-   COMPOSE_FILE=compose.yaml:compose.whisper.yaml
+   COMPOSE_FILE=compose.manual.yaml:compose.whisper.yaml
    ```
 2. `docker compose up -d`. The first time, this builds whisper.cpp for this machine's processor, which takes several minutes. Then the service downloads its models; the Status page's **Downloads** shows how far it is. Videos are transcribed once the downloads have finished.
 3. LineageBox uses it at `http://whisper:9300`, unless an address was already saved on the Settings page. If one was, change it there.

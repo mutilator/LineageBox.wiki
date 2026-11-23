@@ -4,7 +4,34 @@ copies it there when the version is tagged ([releases](Development#releases)).
 A **catalog update** adds to the catalog's tables. LineageBox copies the catalog before it updates it, and earlier
 versions can't open the updated one.
 
-**On this page:** [1.10.3 (2026-11-17)](#1103-2026-11-17) · [1.10.2 (2026-11-17)](#1102-2026-11-17) · [1.10.1 (2026-11-17)](#1101-2026-11-17) · [1.10.0 (2026-11-17)](#1100-2026-11-17) · [1.9.0 (2026-11-17)](#190-2026-11-17) · [1.8.0 (2026-11-16)](#180-2026-11-16) · [1.7.2 (2026-11-14)](#172-2026-11-14) · [1.7.1 (2026-11-12)](#171-2026-11-12) · [1.7.0 (2026-11-12)](#170-2026-11-12) · [1.6.1 (2026-11-11)](#161-2026-11-11) · [1.6.0 (2026-11-11)](#160-2026-11-11) · [1.5.1 (2026-11-09)](#151-2026-11-09) · [1.5.0 (2026-11-08)](#150-2026-11-08) · [1.4.0 (2026-11-08)](#140-2026-11-08) · [1.3.0 (2026-11-06)](#130-2026-11-06) · [1.2.0 (2026-11-05)](#120-2026-11-05) · [1.1.0 (2026-11-04)](#110-2026-11-04) · [1.0.0 (2026-11-04)](#100-2026-11-04)
+**On this page:** [1.11.0 (2026-11-23)](#1110-2026-11-23) · [1.10.3 (2026-11-17)](#1103-2026-11-17) · [1.10.2 (2026-11-17)](#1102-2026-11-17) · [1.10.1 (2026-11-17)](#1101-2026-11-17) · [1.10.0 (2026-11-17)](#1100-2026-11-17) · [1.9.0 (2026-11-17)](#190-2026-11-17) · [1.8.0 (2026-11-16)](#180-2026-11-16) · [1.7.2 (2026-11-14)](#172-2026-11-14) · [1.7.1 (2026-11-12)](#171-2026-11-12) · [1.7.0 (2026-11-12)](#170-2026-11-12) · [1.6.1 (2026-11-11)](#161-2026-11-11) · [1.6.0 (2026-11-11)](#160-2026-11-11) · [1.5.1 (2026-11-09)](#151-2026-11-09) · [1.5.0 (2026-11-08)](#150-2026-11-08) · [1.4.0 (2026-11-08)](#140-2026-11-08) · [1.3.0 (2026-11-06)](#130-2026-11-06) · [1.2.0 (2026-11-05)](#120-2026-11-05) · [1.1.0 (2026-11-04)](#110-2026-11-04) · [1.0.0 (2026-11-04)](#100-2026-11-04)
+
+## 1.11.0 (2026-11-23)
+
+### New
+
+- **A setup wizard writes your compose file.** LineageBox's `compose.yaml` now starts it, in place of LineageBox. It
+  asks:
+  - where the photos are: folders of the machine, shares on another computer or NAS, or a new shared folder it helps
+    you make;
+  - where the catalog goes and who owns the files;
+  - where Ollama and Whisper run.
+
+  It then writes the `compose.yaml` that runs LineageBox there, with the steps for your NAS's own Docker app. It knows
+  the usual users, folders and steps of Synology, QNAP, Unraid, TrueNAS, OpenMediaVault, UGREEN, ASUSTOR, TerraMaster
+  and ZimaOS NASes, and of Linux, Raspberry Pi, Windows and Mac machines. On the machine itself it finds your folders,
+  who owns them and your users, and saves the new file in place of its own: start that the same way, and LineageBox
+  takes the wizard's place. It is also online, at [demo.lineagebox.com/setup](https://demo.lineagebox.com/setup/),
+  where you type the paths and download the file ([the setup wizard](Installation-guide#the-setup-wizard)).
+
+### Updated
+
+- **Set up by hand, with `.env`? That compose file is now `compose.manual.yaml`.** `compose.yaml` is the setup
+  wizard's now. An install that updates from the Status page or with `docker compose pull` keeps the compose file it
+  has, so nothing changes for it. If you download the repository's files again (with `git pull`, say), first put
+  `COMPOSE_FILE=compose.manual.yaml` in `.env`, or `compose.manual.yaml` in place of `compose.yaml` where
+  `COMPOSE_FILE` lists it already. If the wizard comes up in LineageBox's place, do that and run
+  `docker compose up -d` again: nothing is lost.
 
 ## 1.10.3 (2026-11-17)
 
@@ -81,7 +108,7 @@ versions can't open the updated one.
 
 - **A trip on the map: an album's journey.** An album is already a list of photos in the order you want them, and a
   trip is just that — New York, Colorado, Yellowstone, Mount Rushmore, the Mall of America, home again. Put a
-  trip's photos in an album, in the order you travelled, and **🗺 See the journey** at the top of the album
+  trip's photos in an album, in the order you traveled, and **🗺 See the journey** at the top of the album
   draws it on a map of its own: each place in turn, numbered, with the way from one to the next, arrows pointing
   which way it went, and dots running along the line. **Follow the journey** sends a light along it, waiting at each
   place and lighting that stop up in the list below. Photos taken near one another, one after another in the album,
@@ -102,7 +129,7 @@ versions can't open the updated one.
   Click a line for its stops, how far it went and a way into it. Picking a year leaves the journeys with a photo
   from that year.
 - **Put in date order**, in your own album, puts its photos in the order they were taken, the earliest first: the
-  order a trip was travelled, without dragging a few hundred photos. Photos with no date at all stay at the end, and
+  order a trip was traveled, without dragging a few hundred photos. Photos with no date at all stay at the end, and
   **Undo** in the message puts the order back.
 
 ### Fixed
@@ -129,7 +156,7 @@ versions can't open the updated one.
 
 - **A change to the ticked photos now says plainly that it was made.** Tagging the ticked photos, adding someone to
   them, dating them or putting them in an album left the page exactly as it was, with what you typed still in the
-  box, and said what it had done in small grey words in the bar at the foot: it looked as though nothing had
+  box, and said what it had done in small gray words in the bar at the foot: it looked as though nothing had
   happened. The message now comes up over the bar with a ✓, and **Undo** beside it, the box you typed in is emptied,
   and the photos the change was made to light up for a moment in the list.
 - **Files deleted from a Removed folder by hand are noticed.** The scan never looks inside the Removed folders, so
@@ -291,7 +318,7 @@ versions can't open the updated one.
 
 - **Demo mode**, for a public demo of LineageBox: one-click sign-in as a family member or an admin, small upload
   limits, the server's settings locked, and a reset to the saved demo on a schedule ([demo](Public-demo)). Try it
-  at https://linbox.g-tech.dev.
+  at https://demo.lineagebox.com.
 - **Cleanup → No faces found:** photos where no face was found at all. Tick those to look at again more closely, or
   those with no faces to find.
 - **Suggested dates → Looks too young:** photos where a grown-up's face looks like their childhood, with a date

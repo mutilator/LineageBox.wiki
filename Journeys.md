@@ -1,5 +1,5 @@
 A trip — Michigan to Colorado, on to Yellowstone, Mount Rushmore and the Mall of America, then home again — is
-an album whose photos are in the order you travelled. **🗺 See the journey**, at the top of such an album,
+an album whose photos are in the order you traveled. **🗺 See the journey**, at the top of such an album,
 draws it on a map of its own. It draws itself when the page opens, the way a travel film does: the first place, then
 a dashed arc out to the next, a place again, and on to the end. Each leg keeps an arrow showing which way it went,
 and once the whole way is there, dots run along it.
@@ -13,7 +13,7 @@ its photos in another order, or on the map, changes it at once.
    album's name under **Add to an album** in the bar at the foot — a name you have no album of makes a new one.
    The same photos can be in as many albums as you like, so an album for the trip takes nothing away from the albums
    of each place you may already have.
-2. **Put them in the order you travelled.** The album's own order is the order of the journey. **Put in date order**
+2. **Put them in the order you traveled.** The album's own order is the order of the journey. **Put in date order**
    on the album's page is usually all it takes; otherwise drag the photos into place (on a phone or tablet, rest a
    finger on one a moment first).
 3. **Make sure they have places.** A photo from a phone or a camera that recorded where it was is already on the map.

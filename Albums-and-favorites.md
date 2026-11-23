@@ -13,7 +13,7 @@ it. They are listed on **Albums** (under Tours).
 - An album's caption for a photo is the album's own ("Grandma, who flew in from Ohio"). Where it has none, the photo's
   own caption shows, in gray, so nothing has to be written twice.
 - **Put in date order**, in your own album, puts its photos in the order they were taken, the earliest first — the
-  order a trip was travelled, without dragging a few hundred photos. Photos with no date at all stay at the end.
+  order a trip was traveled, without dragging a few hundred photos. Photos with no date at all stay at the end.
   **Undo** in the message puts the order back.
 - **Play** shows it as a slideshow in its order, after a title card; **Save as a video** and **Download all** work as
   for a tour. Opening a photo from an album, **← →** go through the album in its order.

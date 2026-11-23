@@ -1,6 +1,6 @@
 **[LineageBox](Home)**
 
-[▶ Try the live demo](https://linbox.g-tech.dev)
+[▶ Try the live demo](https://demo.lineagebox.com)
 
 **Getting started**
 
