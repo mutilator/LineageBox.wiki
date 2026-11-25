@@ -4,7 +4,31 @@ copies it there when the version is tagged ([releases](Development#releases)).
 A **catalog update** adds to the catalog's tables. LineageBox copies the catalog before it updates it, and earlier
 versions can't open the updated one.
 
-**On this page:** [1.11.2 (2026-11-24)](#1112-2026-11-24) · [1.11.1 (2026-11-23)](#1111-2026-11-23) · [1.11.0 (2026-11-23)](#1110-2026-11-23) · [1.10.3 (2026-11-17)](#1103-2026-11-17) · [1.10.2 (2026-11-17)](#1102-2026-11-17) · [1.10.1 (2026-11-17)](#1101-2026-11-17) · [1.10.0 (2026-11-17)](#1100-2026-11-17) · [1.9.0 (2026-11-17)](#190-2026-11-17) · [1.8.0 (2026-11-16)](#180-2026-11-16) · [1.7.2 (2026-11-14)](#172-2026-11-14) · [1.7.1 (2026-11-12)](#171-2026-11-12) · [1.7.0 (2026-11-12)](#170-2026-11-12) · [1.6.1 (2026-11-11)](#161-2026-11-11) · [1.6.0 (2026-11-11)](#160-2026-11-11) · [1.5.1 (2026-11-09)](#151-2026-11-09) · [1.5.0 (2026-11-08)](#150-2026-11-08) · [1.4.0 (2026-11-08)](#140-2026-11-08) · [1.3.0 (2026-11-06)](#130-2026-11-06) · [1.2.0 (2026-11-05)](#120-2026-11-05) · [1.1.0 (2026-11-04)](#110-2026-11-04) · [1.0.0 (2026-11-04)](#100-2026-11-04)
+**On this page:** [1.12.0 (2026-11-24)](#1120-2026-11-24) · [1.11.2 (2026-11-24)](#1112-2026-11-24) · [1.11.1 (2026-11-23)](#1111-2026-11-23) · [1.11.0 (2026-11-23)](#1110-2026-11-23) · [1.10.3 (2026-11-17)](#1103-2026-11-17) · [1.10.2 (2026-11-17)](#1102-2026-11-17) · [1.10.1 (2026-11-17)](#1101-2026-11-17) · [1.10.0 (2026-11-17)](#1100-2026-11-17) · [1.9.0 (2026-11-17)](#190-2026-11-17) · [1.8.0 (2026-11-16)](#180-2026-11-16) · [1.7.2 (2026-11-14)](#172-2026-11-14) · [1.7.1 (2026-11-12)](#171-2026-11-12) · [1.7.0 (2026-11-12)](#170-2026-11-12) · [1.6.1 (2026-11-11)](#161-2026-11-11) · [1.6.0 (2026-11-11)](#160-2026-11-11) · [1.5.1 (2026-11-09)](#151-2026-11-09) · [1.5.0 (2026-11-08)](#150-2026-11-08) · [1.4.0 (2026-11-08)](#140-2026-11-08) · [1.3.0 (2026-11-06)](#130-2026-11-06) · [1.2.0 (2026-11-05)](#120-2026-11-05) · [1.1.0 (2026-11-04)](#110-2026-11-04) · [1.0.0 (2026-11-04)](#100-2026-11-04)
+
+## 1.12.0 (2026-11-24)
+
+### New
+
+- **A free address, with its certificate.** **Settings → Address and HTTPS → Get a free address** gives LineageBox a
+  name of its own, such as `maple-river.ourplace.here`, and a certificate from Let's Encrypt, with no account to
+  make: passkeys, Sign in with Google and the phone app then work without a domain of your own. It can lead to the
+  house from outside (with family accounts on) or to this machine on the home network only. LineageBox keeps it
+  pointed at the house and renews the certificate by itself. A name from your own domain still works as before.
+  ([Remote access](Remote-access-and-HTTPS#a-free-address-and-its-certificate))
+- **Sign in with Google, with nothing to set up at Google.** A server with a free address can let the family sign in
+  with Google through ourplace.here: **Family accounts → Sign in with Google → Through ourplace.here → Turn it on**.
+  Your server checks Google's own signature on each sign-in, and ourplace.here keeps nothing about who signs in.
+  ([Family accounts](Family-accounts#setting-it-up))
+
+### Updated
+
+- **Your own Google client is set up step by step.** Family accounts lists what to do at Google, with a link to each
+  page and the address to copy, and **Test** says whether Google knows the client. Passkeys come first: they need
+  nothing set up.
+- **Sign-in cookies are kept to their own site.** Over HTTPS they are `__Host-` cookies, which no other name under the
+  same domain can set or hide, and pages and photos tell browsers no other site may load them. Nobody is signed out
+  by the change.
 
 ## 1.11.2 (2026-11-24)
 
