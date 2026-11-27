@@ -4,6 +4,8 @@ draws it on a map of its own. It draws itself when the page opens, the way a tra
 a dashed arc out to the next, a place again, and on to the end. Each leg keeps an arrow showing which way it went,
 and once the whole way is there, dots run along it.
 
+![An album's journey drawing itself on the map, then Follow the journey running along it](https://raw.githubusercontent.com/mutilator/LineageBox/main/docs/screenshots/journey.webp)
+
 Nothing new has to be made or kept up to date. The journey is read from the album every time it is shown, so putting
 its photos in another order, or on the map, changes it at once.
 

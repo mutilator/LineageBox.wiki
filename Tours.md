@@ -2,6 +2,9 @@
 
 - Kinds of tour are set up on **Settings → Photo tours**: who, when, which words, how many photos, photos or videos.
 - Whatever a kind leaves open, a wizard asks for. Tours are saved with a name made from the answers.
+
+  ![A new tour: Birthdays asks whose, the name fills itself in, Make the tour, then Play: the title card, and each photo with who is in it](https://raw.githubusercontent.com/mutilator/LineageBox/main/docs/screenshots/tour-new.webp)
+
 - Photos are picked afresh each time a tour opens: one per group of similar shots, never blurry, with the clearest
   faces, from different days.
 - **Suggested tours** come from what the library holds, such as days that come back year after year.

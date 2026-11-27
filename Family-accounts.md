@@ -29,6 +29,12 @@ Of the photos and videos, they see:
 A photo with nobody in it is seen only by whoever uploaded it, and by the admins. Everything already in the library
 belongs to the admins. Admins can also hide a photo, or a whole folder, from every member.
 
+An admin sets an account's exceptions on **Settings → Family accounts**: open the account, pick **Also show** (someone
+from outside their part of the family) or **Don't show** (someone in it), type who, tick **with their family** for
+that person's whole side, and press **Add**. Each exception shows above, with × to take it off.
+
+![An account's exceptions: one person taken out of what the member sees, and the line to add another](https://raw.githubusercontent.com/mutilator/LineageBox/main/docs/screenshots/account-exceptions.png)
+
 On a photo, faces of people outside the member's tree show a name with no link. Paths on the share and network paths
 are never shown to members. They get a **Download** button instead. What thumbnails say to a screen reader (who is in
 each photo) names only the people the member sees.
@@ -95,6 +101,11 @@ Sign-in pages follow the browser. What the family wrote (names, captions, commen
    - set **Address from outside** to `https://<your name for LineageBox>`;
    - add your relatives' email addresses, each tied to their person in the tree, as members (or admins);
    - tick **Family accounts on** and save.
+
+   ![Settings, Family accounts](https://raw.githubusercontent.com/mutilator/LineageBox/main/docs/screenshots/accounts-sign-in.png)
+
+   *1. The address from outside. 2. Sign in with Google, either way, if you want it. 3. Your relatives' accounts.
+   4. Family accounts on.*
 
 4. **Check before you tell anyone:** **See as** on the same page shows the site exactly as a member will see it,
    read-only, until you stop.
@@ -188,6 +199,8 @@ Anyone who sees a video or a recording can also correct a line of what Whisper w
 A member shares what is theirs: a folder of their uploads, one photo they uploaded, or a tour or album they made. An
 admin can share any folder, photo, tour or album. Each is shared with one member's account (a member picks among the people in their
 part of the family) or with everyone who has an account.
+
+![A folder's Sharing and removing panel: share it with one relative's account, or with everyone who has one](https://raw.githubusercontent.com/mutilator/LineageBox/main/docs/screenshots/sharing.png)
 
 - **A folder:** they see every photo in it and in the folders below it, including those added later. They can open the
   folder on their own **Folders** page.

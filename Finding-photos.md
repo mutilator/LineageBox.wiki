@@ -26,6 +26,8 @@ As you type, a list under the box offers the people, family words ("cousins"), p
 one with a click or a tap (or ↓ ↑ and Enter): a tag or a family word goes into the search, and a person, a place or a
 year is added as a filter. Pick two people to find the photos they are in together, with no words at all.
 
+![Typing a name in the search box, picking the person from the list, then a second person: the photos of the two together](https://raw.githubusercontent.com/mutilator/LineageBox/main/docs/screenshots/search-suggest.webp)
+
 On the results:
 
 - each filter on the search shows at the top; click it to take it off;
@@ -69,6 +71,9 @@ else, finds only the photos they can see, and suggests only the people, places a
   its name was read as (a place, an occasion, a date, names) and corrects it: every photo in it and below takes that
   on, so one misread folder name can be put right for all of them at once. A correction is never read again by the AI
   (**Read the name again** gives it back), and Recent changes can undo it.
+
+  ![What this folder means, open on a folder's page: its place, occasion, date and names as its name was read, each a box to put right](https://raw.githubusercontent.com/mutilator/LineageBox/main/docs/screenshots/folder-meaning.png)
+
 - **Timeline** shows every year with photos, each with its events: its biggest days of photos, named by what they
   were (a wedding, a birthday, the event a folder is named for) or by their dates. The two latest years show theirs;
   point at another, or press **Events** beside it, to see its events, and click one to see its photos. Its bars show January to December, so busy
@@ -111,6 +116,8 @@ People pages without opening each photo. Once one shows, the next photo you poin
 opens the photo, and ↗ still opens it in a new tab. On a phone or tablet, hold a finger on a face instead.
 
 ## A photo's page
+
+![A photo's page: Back, the faces named on the photo, Faces, the heart, only the photo, and ‹ › to the photos before and after it](https://raw.githubusercontent.com/mutilator/LineageBox/main/docs/screenshots/photo-page.webp)
 
 - **← and →** (or ‹ › on the photo) step through the folder, year, search or list you opened it from, and **Back**
   or **Esc** goes back to that list, where you were on it.
@@ -182,6 +189,8 @@ on the map** at the top of the folder's page: its photos, and those of the folde
 own, are then shown there. From the keyboard, move the map with the arrow keys (+ and − zoom) and press **Pin the
 middle of the map**.
 
+![Putting a photo on the map: finding a town, dragging the pin to the spot, and Save this place](https://raw.githubusercontent.com/mutilator/LineageBox/main/docs/screenshots/put-on-map.webp)
+
 A trip from place to place is a **journey**: put its photos in an album, in the order you traveled, and the album
 draws the way you went on a map of its own, stop by stop ([journeys](Journeys)). **Journeys**, in the box at the
 map's top right, draws them on this map as well, each leg with an arrow showing which way it went; click a line for
@@ -201,4 +210,4 @@ only when an admin asks on its page; a folder's, only for its photos the camera 
 
 ---
 
-[← People and the family tree](People-and-the-family-tree) · [User guide](User-guide) · [Other photo programs →](Other-photo-programs)
+[← People and the family tree](People-and-the-family-tree) · [User guide](User-guide) · [Historical papers →](Historical-papers)

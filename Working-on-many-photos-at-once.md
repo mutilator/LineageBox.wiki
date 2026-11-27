@@ -12,6 +12,8 @@ ticks the whole list, also the photos further down. Then, all at once:
 - move them to Removed. On a folder's page that takes only their files in that folder; copies elsewhere stay;
 - download their originals as one zip (**Download**).
 
+![Select photos: a click ticks one, Shift and a click ticks those between, and the bar at the foot dates them all at once](https://raw.githubusercontent.com/mutilator/LineageBox/main/docs/screenshots/select-photos.webp)
+
 At most 5,000 photos are changed in one go, an album holds up to 2,000 photos, and one download holds at most 2,000
 photos: with more ticked, the bar says so, and nothing is done to only some of them.
 

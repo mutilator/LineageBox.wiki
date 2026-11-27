@@ -1,5 +1,7 @@
 - `?` shows the page's help and keys.
 - `/` searches.
+- In a box for a name, `↓` `↑` go through the people suggested and Enter uses the one picked; Enter with none picked
+  adds the name as typed.
 - `g` then a letter goes to a page (the help lists them).
 - On a photo, `←` `→` step through photos and `Esc` goes back; `h` gives it your heart, or takes it off.
 - On a tour, an album or Your favorites, `p` plays the slideshow. The slideshow holds the keyboard while it plays:

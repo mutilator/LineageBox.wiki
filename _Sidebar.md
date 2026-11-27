@@ -24,6 +24,7 @@
 - [Getting around](Getting-around)
 - [People and the family tree](People-and-the-family-tree)
 - [Finding photos](Finding-photos)
+- [Historical papers](Historical-papers)
 - [Other photo programs](Other-photo-programs)
 - [Dates](Dates)
 - [Working on many photos at once](Working-on-many-photos-at-once)

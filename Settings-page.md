@@ -31,6 +31,9 @@ The menu at the side shows one part at a time (on a phone, it is above the setti
   page shows how far it is, and the worker doesn't look through the folders meanwhile. **Put back** undoes the latest
   one that moved files, but for files moved or removed since (junk deleted stays deleted). Other programs and backups that know the photos by where they
   are will find them moved.
+
+  ![Reorganize folders: 1 See where everything goes, 2 the new layout, with how many files move and a few examples, 3 Reorganize now](https://raw.githubusercontent.com/mutilator/LineageBox/main/docs/screenshots/reorganize-folders.png)
+
 - **Schedule:** how often to look for new photos, and when the AI may describe: any time, certain hours and days, or
   paused.
 - **AI, speech and faces:** **AI (Ollama)** and **Speech in videos, recordings and stories (Whisper)**: on or off, the

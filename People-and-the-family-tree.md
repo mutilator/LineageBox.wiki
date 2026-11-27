@@ -8,6 +8,8 @@ and names typed by mistake. They can be opened and edited like anyone else. **Na
 faces still to name, one at a time: the face large, with the whole photo beside it (above it on a phone) and the face outlined. Recognition learns
 from every face you name, so each answer helps it find the rest.
 
+![Name faces: a face recognized as someone, asking whether it is them, with Yes, Not them and Skip, and the face outlined on its photo](https://raw.githubusercontent.com/mutilator/LineageBox/main/docs/screenshots/name-faces.webp)
+
 - **Is this …?** shows who the face most likely is. **Yes** names it as them; **Not them** says it isn't them, and the
   same face comes back with who else it may be, or a box to type who it is; **Skip** leaves it for later. The keys are
   `y`, `n` and `s` (or `→`), and every button is big enough to tap on a phone.
@@ -17,6 +19,11 @@ from every face you name, so each answer helps it find the rest.
   know them, as it is Don't know on one face.
 - A face nobody looks enough like has a box to type who it is, with the names suggested as you type. **Don't know**
   stops asking you about it; **Ask the family** puts it on everyone's Home under **Who is this?**.
+- **Every box for a name works the same way.** As you type, the people whose names fit are listed under it (over it,
+  when a phone's keyboard leaves no room below). Click or tap the right one and it is used at once: the face is named,
+  or the person added. Where there is more to fill in (adding a relative: what they are to them), it moves on to that.
+  Pressing Enter without picking anyone, or **Or someone new** at the foot of the list, adds the name as you typed it:
+  someone new, unless it is exactly the name of someone here. So when the person is in the list, pick them from it.
 - The faces come in this order: those someone in the family asked about; those in photos with people already named
   that look like someone else (nobody is in a photo twice, so each face is matched to the closest person not yet
   named in that photo); those recognized automatically that nobody has checked, the least sure first; and last,
@@ -95,6 +102,9 @@ step-family) relative to the person marked **This is me**. Those words work in s
   Below it, folded away, are everyone by relationship (point at a group to see who is in it, or click it to keep it
   open), friends and pets, groups, and the people not placed yet. Each person's page lists their whole family from
   their own point of view.
+
+  ![The Family page: 1 Read into the family tree, 2 click anyone to put them in the middle, 3 the classic tree, 4 a book of this family, 5 everyone by relationship, 6 family tree programs, to export or bring in a tree](https://raw.githubusercontent.com/mutilator/LineageBox/main/docs/screenshots/family-page.webp)
+
 - **Not placed yet**, at the foot of the Family page, is everyone with no relationship and no group entered, those
   with no photos first. Open one to say how they're related or to put them in a group. An admin tidying up can take
   someone out of the catalog for good with the **×** on their card; it is offered only for those with no photos at
@@ -105,6 +115,15 @@ step-family) relative to the person marked **This is me**. Those words work in s
   move around the tree, scroll or pinch to zoom, and **Save as a picture** downloads the whole tree as one large PNG.
   Click someone to put them in the middle; click someone who married in, and the tree changes to the family they come
   from (Back returns to the one before). Double-click someone, or click the one marked, to open their page.
+  **Everyone connected**, beside **One line** at its top, shows instead every family linked to this one by parents,
+  children and partners on one chart, each person once: those who married in with their own parents and lines, a row
+  for each generation. Your own family by blood has the bold frame, and the lines of the families others married in
+  from are lighter. A large family makes a wide chart: zoom out, or save it as a picture. **Bloodline**, between the
+  two, shows only one person's blood relatives: their ancestors and everyone descended from those, with their
+  partners, but not the partners' own parents and families. An aunt's husband is there; his parents aren't. It starts
+  with you; click someone to see their bloodline instead.
+
+  ![The classic tree: a click on a grandfather who married in brings his own family's tree, and a click on a grandson brings him to the middle](https://raw.githubusercontent.com/mutilator/LineageBox/main/docs/screenshots/family-tree-clicks.webp)
 - **Life events** (births, weddings, moves, graduations, adoption, bar and bat mitzvahs, censuses, probate and more,
   as GEDCOM 7 has them) are on each person's page, with dates as exact as you know them ("about 1950"). For a job, a
   religion, a title and the like, **What** says which.
@@ -142,7 +161,25 @@ step-family) relative to the person marked **This is me**. Those words work in s
   adopted, sources with where in them, and the places you put on the map with their coordinates.
 - **Import** brings in a family tree: it reads a GEDCOM file and matches its people with yours, by ID, names, birth
   years and relatives, with the AI's opinion on the unsure ones. You check every match before anything is added, and
-  nothing you entered is overwritten. A file saved as UTF-8 or as Unicode (UTF-16) reads as it was written; one in
+  nothing you entered is overwritten unless you choose the file's.
+  **To check**, at the top of the import page, lists what may be wrong, with what you can do about each:
+
+  ![To check on the import page: a match to confirm or add as new, one found through the family, and a parent the file and the catalog disagree on](https://raw.githubusercontent.com/mutilator/LineageBox/main/docs/screenshots/import-checks.png)
+
+  - A match that may be someone else: only a first name is the same; their parents, or their children's parents,
+    are other people here; the ages can't be (born after their own child, for one); they are in photos named by hand
+    from after the file says they died; the import would make someone their own ancestor, or a couple of a brother
+    and sister; or one person here is chosen for two in the file. Such a match isn't made by itself. One that is made
+    (by you, or found through the family) is marked ⚠ and comes in only once you press **The same person**;
+    **Not the same: add as new** undoes it, and that person isn't suggested again. Two in the file who fit one person
+    here equally well are both left for you to pick.
+  - People the names missed but their families point to: a mother under her married name, a husband known by his
+    middle name, matched "through the family" for you to confirm; and the only father someone has here, under
+    another name, suggested with **The same person as …**.
+  - Where the file and the catalog disagree about someone matched: a birth, death, burial or cremation, a wedding or
+    divorce, their sex or their name. Keep what is here, or use the file's (a name changed this way keeps the old one
+    as another name). A child who would get another mother or father: keep the one here, put the file's in their
+    place, say the two are the same person, or add the file's as an adoptive or foster parent. A file saved as UTF-8 or as Unicode (UTF-16) reads as it was written; one in
   the old ANSEL characters of some 5.5 programs loses its accents, so save it again as UTF-8 if you can. A date in a
   year no calendar has (0000, or 9999 for "not known") is kept as the file wrote it, but gives no ages. Its sources come in cited where the tree cited them, and its places' coordinates
   put them on the map. Its photos are looked for in your photo folders by file name: one found has the person added
@@ -158,6 +195,9 @@ step-family) relative to the person marked **This is me**. Those words work in s
   only what changed, and someone added by mistake can be removed from the tree right there; reading it again lists
   what you left unticked once more. It needs the AI (Ollama) on; it takes a minute or two (the page shows an
   hourglass meanwhile), and a long obituary is read in two halves.
+
+  ![An obituary read into the tree: 1 who each person named is in the tree, 2 the changes for them, ticked, to untick any that are wrong, 3 Make the ticked changes](https://raw.githubusercontent.com/mutilator/LineageBox/main/docs/screenshots/read-into-tree.png)
+
 - **Remove** (at the bottom of a person's page, for admins) takes someone out of the catalog: added by mistake, or a
   name you don't want any more. Every face named as them loses the name and goes back to the unnamed faces
   (Cleanup → Confirm faces), where it can be grouped, recognized or named as whoever it is; their family links, life
@@ -238,8 +278,8 @@ and icons are kept on the phone. Pages and photos are always fetched from Lineag
 switched off, works as it always has; with no connection, a page says LineageBox can't be reached.
 
 On Android, once installed, LineageBox is in the gallery's **Share** menu: pick photos or videos, share them to
-LineageBox, and Upload opens and sends them into your uploads folder. Over plain http at home nothing of this is
-offered, and every page works as before.
+LineageBox, and Upload opens and sends them into your uploads folder. A photo shared again is kept once (Upload
+says it is already here). Over plain http at home nothing of this is offered, and every page works as before.
 
 ## Photo frames and TVs
 
@@ -259,6 +299,8 @@ keyboard) shows the next photo at once, to look through them all before you shar
   once, with a QR code a tablet's camera can open; in Home Assistant, put it in a **Webpage** card. A link opens its
   frame and the photos on it, nothing else of the site, and never shows a photo hidden from family members. **Turn
   off** stops it at once; the list says when each was last used and from where.
+
+  ![A new photo frame link, shown once, with its QR code](https://raw.githubusercontent.com/mutilator/LineageBox/main/docs/screenshots/photo-frame-link.png)
 
 ---
 

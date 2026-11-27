@@ -35,12 +35,16 @@ press it again for the words. On a phone the menu is hidden: **☰** opens it ov
 shows. At the top are the search box, the bell (**New for you**), **?** for help, and the round button: who is signed
 in, with Sign out, and how the site looks (below). The LineageBox logo always goes to Home.
 
+![The menu at the side, with Add photos at its top and Show icons only at its foot; along the top, the search box, New for you, help and the round button](https://raw.githubusercontent.com/mutilator/LineageBox/main/docs/screenshots/menu.webp)
+
 ## Light or dark
 
 **Colors**, under the round button at the top right: **Automatic** follows the computer or phone (light, or dark when it is set to dark),
 **Light** and **Dark** keep that one. The choice is kept in each browser, so a phone and a computer can differ, and the
 page never flashes the other colors first. The map's popups and boxes follow it too; a picture of the family tree is
 always drawn on white.
+
+![The round button at the top right opened: Colors (Automatic, Light, Dark) and Photo tiles (Squares or Whole photos; Small, Medium, Large)](https://raw.githubusercontent.com/mutilator/LineageBox/main/docs/screenshots/colors-and-tiles.png)
 
 **Photo tiles**, under Colors, sets how lists of photos look, Home's photos by the day too, in each browser the
 same way:

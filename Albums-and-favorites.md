@@ -10,6 +10,9 @@ it. They are listed on **Albums** (under Tours).
   and Esc puts it back. Press ★ on the one to be its cover, type a caption under a photo and press Enter, and press ×
   to take a photo out (it stays in your photos; **Undo** puts it back). **Rename** also takes a few words about the
   album.
+
+  ![An album: a photo dragged to the front, made the cover with the star, and given a caption, then Enter](https://raw.githubusercontent.com/mutilator/LineageBox/main/docs/screenshots/album-arrange.webp)
+
 - An album's caption for a photo is the album's own ("Grandma, who flew in from Ohio"). Where it has none, the photo's
   own caption shows, in gray, so nothing has to be written twice.
 - **Put in date order**, in your own album, puts its photos in the order they were taken, the earliest first — the

@@ -5,6 +5,8 @@ To fix a wrong date (a scan dated by its folder, a camera with its clock wrong),
 page, as exactly as you know it:
 
 - `1987-08-14`, `June 1987`, `summer 1987`;
+- `Christmas 1987`, `Easter 1987`, `Thanksgiving 1987` (and Christmas Eve, New Year's Eve and Day,
+  Halloween, Valentine's Day, the Fourth of July);
 - `the 1980s`, `about 1987`;
 - `between summer 1987 and summer 1988`.
 
@@ -32,6 +34,8 @@ time, with the time its clock gave each; ⚠ marks a photo with someone named in
    between the two move in step, a little more or less each, and those after the last one dated move as much as it.
    A clock that was right at first and drifted later: date its first photo as it is (leave its day and time as they
    are) and a later one as it really was.
+
+![A camera whose clock was wrong: its first photo dated wrong, every photo after it, then one dated as it really was, and all of them move](https://raw.githubusercontent.com/mutilator/LineageBox/main/docs/screenshots/camera-clock.webp)
 
 The panel of a photo put right also starts or ends the wrong dates at it, forgets a date you gave, or puts them all
 back. Photos of that camera read later are moved the same way, dates set by hand stay, and **Recent changes** can undo
@@ -66,6 +70,8 @@ of its folder or file (ScannedPhotos, CamScanner, Scan_0001). Under each, what c
 
 **Date it** gives it that date, as if you had typed it on its page; or type the date as you know it. Either can be
 undone on Recent changes, and the scan leaves the list. **Its date is right** leaves it as it is and takes it off.
+
+![A scan on Suggested dates: 1 the likeliest date, from the scans beside it, 2 what who is in it allows, 3 a box for the date as you know it, 4 Its date is right](https://raw.githubusercontent.com/mutilator/LineageBox/main/docs/screenshots/suggested-dates.webp)
 
 ---
 
