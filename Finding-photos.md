@@ -210,4 +210,4 @@ only when an admin asks on its page; a folder's, only for its photos the camera 
 
 ---
 
-[← People and the family tree](People-and-the-family-tree) · [User guide](User-guide) · [Historical papers →](Historical-papers)
+[← People and the family tree](People-and-the-family-tree) · [User guide](User-guide) · [Other photo programs →](Other-photo-programs)

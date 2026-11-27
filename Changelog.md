@@ -4,23 +4,7 @@ copies it there when the version is tagged ([releases](Development#releases)).
 A **catalog update** adds to the catalog's tables. LineageBox copies the catalog before it updates it, and earlier
 versions can't open the updated one.
 
-**On this page:** [1.13.0 (2026-11-26)](#1130-2026-11-26) · [1.12.2 (2026-11-26)](#1122-2026-11-26) · [1.12.1 (2026-11-25)](#1121-2026-11-25) · [1.12.0 (2026-11-24)](#1120-2026-11-24) · [1.11.2 (2026-11-24)](#1112-2026-11-24) · [1.11.1 (2026-11-23)](#1111-2026-11-23) · [1.11.0 (2026-11-23)](#1110-2026-11-23) · [1.10.3 (2026-11-17)](#1103-2026-11-17) · [1.10.2 (2026-11-17)](#1102-2026-11-17) · [1.10.1 (2026-11-17)](#1101-2026-11-17) · [1.10.0 (2026-11-17)](#1100-2026-11-17) · [1.9.0 (2026-11-17)](#190-2026-11-17) · [1.8.0 (2026-11-16)](#180-2026-11-16) · [1.7.2 (2026-11-14)](#172-2026-11-14) · [1.7.1 (2026-11-12)](#171-2026-11-12) · [1.7.0 (2026-11-12)](#170-2026-11-12) · [1.6.1 (2026-11-11)](#161-2026-11-11) · [1.6.0 (2026-11-11)](#160-2026-11-11) · [1.5.1 (2026-11-09)](#151-2026-11-09) · [1.5.0 (2026-11-08)](#150-2026-11-08) · [1.4.0 (2026-11-08)](#140-2026-11-08) · [1.3.0 (2026-11-06)](#130-2026-11-06) · [1.2.0 (2026-11-05)](#120-2026-11-05) · [1.1.0 (2026-11-04)](#110-2026-11-04) · [1.0.0 (2026-11-04)](#100-2026-11-04)
-
-## 1.13.0 (2026-11-26)
-
-**Catalog update** (migration 042).
-
-### New
-
-- **Historical: the family's papers.** Letters, cards, certificates, awards, deeds, clippings and notes, scanned or
-  photographed, or as PDF, Word, OpenDocument, RTF, text and email files, are listed in **Historical** by the folder
-  they came from, by kind and by the decade they were written, and kept out of Home, memories, the Timeline, the map,
-  tours and photo frames. The AI finds them among the photos and copies out every page's words, marking the lines it
-  wasn't sure it read right; anyone who can see a paper can correct them. It also says what each paper is, who wrote
-  it and to whom, and whom it names, matched to the family tree. Pages scanned one at a time are put together as one
-  document. Search finds papers by their words, with the lines that matched, and each person's page lists their
-  papers. The Historical page introduces each person to one paper of their own family's history at a time, their
-  ancestors' first, until they have opened them all. ([User guide](Historical-papers))
+**On this page:** [1.12.2 (2026-11-26)](#1122-2026-11-26) · [1.12.1 (2026-11-25)](#1121-2026-11-25) · [1.12.0 (2026-11-24)](#1120-2026-11-24) · [1.11.2 (2026-11-24)](#1112-2026-11-24) · [1.11.1 (2026-11-23)](#1111-2026-11-23) · [1.11.0 (2026-11-23)](#1110-2026-11-23) · [1.10.3 (2026-11-17)](#1103-2026-11-17) · [1.10.2 (2026-11-17)](#1102-2026-11-17) · [1.10.1 (2026-11-17)](#1101-2026-11-17) · [1.10.0 (2026-11-17)](#1100-2026-11-17) · [1.9.0 (2026-11-17)](#190-2026-11-17) · [1.8.0 (2026-11-16)](#180-2026-11-16) · [1.7.2 (2026-11-14)](#172-2026-11-14) · [1.7.1 (2026-11-12)](#171-2026-11-12) · [1.7.0 (2026-11-12)](#170-2026-11-12) · [1.6.1 (2026-11-11)](#161-2026-11-11) · [1.6.0 (2026-11-11)](#160-2026-11-11) · [1.5.1 (2026-11-09)](#151-2026-11-09) · [1.5.0 (2026-11-08)](#150-2026-11-08) · [1.4.0 (2026-11-08)](#140-2026-11-08) · [1.3.0 (2026-11-06)](#130-2026-11-06) · [1.2.0 (2026-11-05)](#120-2026-11-05) · [1.1.0 (2026-11-04)](#110-2026-11-04) · [1.0.0 (2026-11-04)](#100-2026-11-04)
 
 ## 1.12.2 (2026-11-26)
 
@@ -32,9 +16,9 @@ versions can't open the updated one.
   ([User guide](People-and-the-family-tree#the-family-tree))
 - **Picking a suggested name uses it at once.** A click or a tap names the face or adds the person, with no Enter
   after it; Enter alone, or **Or someone new**, adds the name as typed. ([User guide](People-and-the-family-tree#naming-faces))
-- **Everyone connected, and Bloodline, in the classic family tree.** Beside **One line**, one chart of every family linked
-  by parents, children and partners, each person once, a row for each generation; **Bloodline** shows only one
-  person's blood relatives, with their partners. ([User guide](People-and-the-family-tree#the-family-tree))
+- **Everyone connected, and Roots, in the classic family tree.** Beside **One line**, one chart of every family linked
+  by parents, children and partners, each person once, a row for each generation; **Roots** trims it to one person's
+  history, without the families of those who married in below them. ([User guide](People-and-the-family-tree#the-family-tree))
 - **Holidays as dates:** type `Christmas 1987`, `Easter 1962` or `Thanksgiving 1987` under **Taken**.
   ([User guide](Dates))
 - **Pictures in the guides**, with short clips where a page moves.

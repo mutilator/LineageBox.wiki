@@ -31,4 +31,4 @@ on or not.
 
 ---
 
-[← Historical papers](Historical-papers) · [User guide](User-guide) · [Dates →](Dates)
+[← Finding photos](Finding-photos) · [User guide](User-guide) · [Dates →](Dates)

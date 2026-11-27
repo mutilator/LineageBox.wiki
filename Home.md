@@ -299,7 +299,7 @@ Every AI feature can be switched off, and the rest keeps working.
 ### Using LineageBox
 
 - [User guide](User-guide): the first steps, the menu, light or dark and printing; search (by words and by
-  meaning), people, the family tree and its book, historical papers (letters, certificates, deeds), New for you,
+  meaning), people, the family tree and its book, New for you,
   the app on a phone, photo frames, the map and putting photos on it, other photo programs (their names brought in,
   XMP sidecars), dates, tags, tours, albums and favorites, journeys, cleanup, Status and Settings.
 
