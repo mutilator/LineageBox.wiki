@@ -4,7 +4,76 @@ copies it there when the version is tagged ([releases](Development#releases)).
 A **catalog update** adds to the catalog's tables. LineageBox copies the catalog before it updates it, and earlier
 versions can't open the updated one.
 
-**On this page:** [1.12.2 (2026-11-26)](#1122-2026-11-26) · [1.12.1 (2026-11-25)](#1121-2026-11-25) · [1.12.0 (2026-11-24)](#1120-2026-11-24) · [1.11.2 (2026-11-24)](#1112-2026-11-24) · [1.11.1 (2026-11-23)](#1111-2026-11-23) · [1.11.0 (2026-11-23)](#1110-2026-11-23) · [1.10.3 (2026-11-17)](#1103-2026-11-17) · [1.10.2 (2026-11-17)](#1102-2026-11-17) · [1.10.1 (2026-11-17)](#1101-2026-11-17) · [1.10.0 (2026-11-17)](#1100-2026-11-17) · [1.9.0 (2026-11-17)](#190-2026-11-17) · [1.8.0 (2026-11-16)](#180-2026-11-16) · [1.7.2 (2026-11-14)](#172-2026-11-14) · [1.7.1 (2026-11-12)](#171-2026-11-12) · [1.7.0 (2026-11-12)](#170-2026-11-12) · [1.6.1 (2026-11-11)](#161-2026-11-11) · [1.6.0 (2026-11-11)](#160-2026-11-11) · [1.5.1 (2026-11-09)](#151-2026-11-09) · [1.5.0 (2026-11-08)](#150-2026-11-08) · [1.4.0 (2026-11-08)](#140-2026-11-08) · [1.3.0 (2026-11-06)](#130-2026-11-06) · [1.2.0 (2026-11-05)](#120-2026-11-05) · [1.1.0 (2026-11-04)](#110-2026-11-04) · [1.0.0 (2026-11-04)](#100-2026-11-04)
+**On this page:** [1.14.0 (2026-11-28)](#1140-2026-11-28) · [1.13.0 (2026-11-26)](#1130-2026-11-26) · [1.12.2 (2026-11-26)](#1122-2026-11-26) · [1.12.1 (2026-11-25)](#1121-2026-11-25) · [1.12.0 (2026-11-24)](#1120-2026-11-24) · [1.11.2 (2026-11-24)](#1112-2026-11-24) · [1.11.1 (2026-11-23)](#1111-2026-11-23) · [1.11.0 (2026-11-23)](#1110-2026-11-23) · [1.10.3 (2026-11-17)](#1103-2026-11-17) · [1.10.2 (2026-11-17)](#1102-2026-11-17) · [1.10.1 (2026-11-17)](#1101-2026-11-17) · [1.10.0 (2026-11-17)](#1100-2026-11-17) · [1.9.0 (2026-11-17)](#190-2026-11-17) · [1.8.0 (2026-11-16)](#180-2026-11-16) · [1.7.2 (2026-11-14)](#172-2026-11-14) · [1.7.1 (2026-11-12)](#171-2026-11-12) · [1.7.0 (2026-11-12)](#170-2026-11-12) · [1.6.1 (2026-11-11)](#161-2026-11-11) · [1.6.0 (2026-11-11)](#160-2026-11-11) · [1.5.1 (2026-11-09)](#151-2026-11-09) · [1.5.0 (2026-11-08)](#150-2026-11-08) · [1.4.0 (2026-11-08)](#140-2026-11-08) · [1.3.0 (2026-11-06)](#130-2026-11-06) · [1.2.0 (2026-11-05)](#120-2026-11-05) · [1.1.0 (2026-11-04)](#110-2026-11-04) · [1.0.0 (2026-11-04)](#100-2026-11-04)
+
+## 1.14.0 (2026-11-28)
+
+**Catalog update** (migrations 043 to 045).
+
+### New
+
+- **AI assistants and the API.** Claude, ChatGPT, Cursor and other AI assistants can now work with LineageBox, and so
+  can scripts of your own, through its MCP endpoint (`/mcp`) and its API (`/api/v1/`). Add LineageBox as a connector
+  in the assistant: it opens LineageBox for you to sign in and choose whether it may only look, or also make changes.
+  It works as you, and never does more than you can: a family member's assistant sees only their part of the family.
+  It can look people up and add them, with their life events, names and family; read and make papers from scans, with
+  each page's words; link people to the pages they are on; bring in a family tree file and settle its matches; and
+  put right what came in wrong, such as merging two people who are one. Each change is on Cleanup → Recent changes,
+  with Undo. **Connected apps**, in the round button's menu, lists the apps you let in, to take back, and makes
+  tokens for scripts. ([The API and MCP](API-and-MCP))
+- **Music behind slideshows.** Tours, albums, favorites and Through the years play music while they show, a track at a
+  time in a random order, and quieter while a video plays its own sound. The ♪ button (or m) turns it off in your
+  browser. LineageBox comes with a few tracks, and anyone can add their own on the **♪ Music** page, beside Play;
+  admins can have theirs play for everyone. A slideshow saved as a video has the music under it, on a loop.
+  ([User guide](Tours))
+
+### Updated
+
+- **Historical: moments and a timeline.** The Historical page starts with a few moments of each kind from the family
+  history (immigration, military service, weddings, public office, land, honors), each leading to the paper that
+  tells it. **Timeline** shows them by century and decade, for your own family, your husband's or wife's, either
+  parent's side, or everyone. Searching the papers finds moments too ("immigration", "the Civil War"). **People**
+  lists everyone in the papers, and each person's papers hang in galleries, as a museum would.
+  ([User guide](Historical-papers#moments-and-people))
+- **Cleanup → Family tree** no longer lists namesakes as maybe one person entered twice: two of a name born years
+  apart, one who died before the other was born, two with different parents, a wife known only by her first name and
+  someone of another family, "Anna Mary" and "Anna Sofia", or anyone whose given name is unknown ("(unknown)
+  Gossler"). A family history that names cousins after one
+  grandparent made hundreds of such pairs; those left are worth a look.
+- **Historical: the pages people are on.** When the AI links someone to a paper of several pages, such as a chapter
+  of a family history, it notes the pages that name them. Their papers then open at their page and show it in its
+  frame ("on pages 12-13 of 30"), and on the paper's own page each name says which pages it is on and each page lists
+  the people on it. The pages follow along when pages are moved, taken out or put together.
+  ([User guide](Historical-papers#moments-and-people))
+
+### Fixed
+
+- **Merging two people** dropped the historical papers the one merged away was linked to, and the UID another family
+  tree program knew them by. Both now go to the one kept, with the pages of each, and Undo puts them back.
+- **Importing a family tree file** kept only the type of a life event that had both a type and what it was (an
+  "Office" event, without "Constable of York Township"): what it was is now kept as the event's note.
+- **Importing a family tree file** that named someone already in the tree by less of their name, such as a wife by
+  her first name alone, cleared their surname for family tree programs and added the shorter name as another name.
+  Their name now stays as it is; a fuller name in the file still fills it in.
+- **Importing a family tree file** added a birth year, or "(imported)" when it had none, to the name of someone new
+  whose name another person already had ("John Smith (1950)"). They now come in under their own name: the boxes names
+  are typed in tell namesakes apart by their years, relationship and face.
+
+## 1.13.0 (2026-11-26)
+
+**Catalog update** (migration 042).
+
+### New
+
+- **Historical: the family's papers.** Letters, cards, certificates, awards, deeds, clippings and notes, scanned or
+  photographed, or as PDF, Word, OpenDocument, RTF, text and email files, are listed in **Historical** by the folder
+  they came from, by kind and by the decade they were written, and kept out of Home, memories, the Timeline, the map,
+  tours and photo frames. The AI finds them among the photos and copies out every page's words, marking the lines it
+  wasn't sure it read right; anyone who can see a paper can correct them. It also says what each paper is, who wrote
+  it and to whom, and whom it names, matched to the family tree. Pages scanned one at a time are put together as one
+  document. Search finds papers by their words, with the lines that matched, and each person's page lists their
+  papers. The Historical page introduces each person to one paper of their own family's history at a time, their
+  ancestors' first, until they have opened them all. ([User guide](Historical-papers))
 
 ## 1.12.2 (2026-11-26)
 
@@ -16,9 +85,9 @@ versions can't open the updated one.
   ([User guide](People-and-the-family-tree#the-family-tree))
 - **Picking a suggested name uses it at once.** A click or a tap names the face or adds the person, with no Enter
   after it; Enter alone, or **Or someone new**, adds the name as typed. ([User guide](People-and-the-family-tree#naming-faces))
-- **Everyone connected, and Roots, in the classic family tree.** Beside **One line**, one chart of every family linked
-  by parents, children and partners, each person once, a row for each generation; **Roots** trims it to one person's
-  history, without the families of those who married in below them. ([User guide](People-and-the-family-tree#the-family-tree))
+- **Everyone connected, and Bloodline, in the classic family tree.** Beside **One line**, one chart of every family linked
+  by parents, children and partners, each person once, a row for each generation; **Bloodline** shows only one
+  person's blood relatives, with their partners. ([User guide](People-and-the-family-tree#the-family-tree))
 - **Holidays as dates:** type `Christmas 1987`, `Easter 1962` or `Thanksgiving 1987` under **Taken**.
   ([User guide](Dates))
 - **Pictures in the guides**, with short clips where a page moves.

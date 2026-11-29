@@ -83,4 +83,4 @@ photos of every group at once, are admins' only.
 
 ---
 
-[← Journeys](Journeys) · [User guide](User-guide) · [Status page →](Status-page)
+[← Journeys](Journeys) · [User guide](User-guide) · [AI assistants →](AI-assistants)

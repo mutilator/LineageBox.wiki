@@ -1,0 +1,14 @@
+An AI assistant, such as Claude or ChatGPT, can work with LineageBox for you: answer questions about the family ("who
+were my great-grandparents on my mother's side?"), or do the typing, such as reading a pile of scanned letters into
+papers with who they mention, or putting a family history book into the tree. Add LineageBox as a connector (an MCP
+server) in the assistant, with the address shown on **Connected apps** in the round button's menu. The assistant
+opens LineageBox for you to sign in, and you choose whether it may only look, or also make changes.
+
+It works as you, and does no more than you can: a family member's assistant sees only their part of the family. Each
+change it makes is on **Cleanup → Recent changes**, where it can be undone. **Connected apps** lists the assistants
+you let in, when each was last used, and **Take it back** stops one at once. It also makes a token for a script of
+your own. [The API and MCP](API-and-MCP) says how to connect each assistant, and lists everything they can do.
+
+---
+
+[← Cleanup](Cleanup) · [User guide](User-guide) · [Status page →](Status-page)

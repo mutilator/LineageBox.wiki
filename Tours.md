@@ -13,7 +13,14 @@
 - **Play** starts with a title card (the tour's name and the time its photos span), then shows each photo with its
   caption, who is in it and when it was taken, as exactly as that is known: "Summer 1987" for a date typed as a
   season, "1990" for a photo dated by its folder. A video plays to its end, with its sound.
-- **Save as a video** makes the slideshow into one video file (an MP4, 1280 × 720) to send to someone or play on a TV.
+- **Music** plays behind the slideshow, a track at a time in a random order, and quieter while a video plays its own
+  sound. The **♪** button in the slideshow (or **m**) turns it off in that browser, for every slideshow after, until
+  it is turned on again. The same music plays behind albums, favorites and Through the years.
+- **♪ Music**, beside Play, lists the music: LineageBox comes with a few tracks, and **Add** puts in your own (MP3,
+  M4A, Ogg, WAV or FLAC). Your own tracks play behind your own slideshows, with LineageBox's unless you choose
+  **Don't play them**. An admin can have a track play behind everyone's slideshows (**For everyone**).
+- **Save as a video** makes the slideshow into one video file (an MP4, 1280 × 720) to send to someone or play on a TV,
+  with the music under it, round again as often as it takes (untick **with music** for none).
   The worker makes it in a few minutes; the page says how far it has got and offers **Download the video** when it
   is ready. It holds what you see of the tour, and is kept 30 days (**Make it again** makes a new one). A slideshow
   of more than 300 photos, or longer than 40 minutes, is too long for one.

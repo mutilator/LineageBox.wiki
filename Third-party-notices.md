@@ -26,6 +26,7 @@ license can't be combined with the AGPL on its own terms. This permission allows
 |---|---|---|
 | [Leaflet](https://leafletjs.com) 1.9.4, the map | `lineagebox/web/static/vendor/leaflet-1.9.4/` | BSD-2-Clause. © 2010-2023 Volodymyr Agafonkin, © 2010-2011 CloudMade. The text is in `LICENSE` next to it. |
 | [GeoNames](https://www.geonames.org/) towns and cities, for naming photos with GPS after the nearest town | `lineagebox/data/towns.tsv.gz` | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), © GeoNames. Changed: `cities5000.txt` (populated places of over 5,000 people, downloaded 2026-11-07) trimmed to each town's name, position (rounded to 3 decimals), country and region (names from `countryInfo.txt` and `admin1CodesASCII.txt`) and population in thousands. The Map page credits it. |
+| The music behind slideshows: four instrumental tracks | `lineagebox/web/static/audio/slideshow/` | Generated with AI for LineageBox, free for any use, commercial or not. |
 
 Translators' tool, not in the repository or the images: [Babel](https://babel.pocoo.org)'s `pybabel` (BSD-3-Clause),
 a development dependency (`pip install -e ".[dev]"`) that extracts the text to translate and compiles catalogs
@@ -66,7 +67,7 @@ lists the exact set. Each package's license files are in its `*.dist-info` folde
 | BSD-2-Clause | ImageHash, imageio, pyasn1, pyasn1-modules |
 | Apache-2.0 | flatbuffers, ml_dtypes, onnx, opencv-python-headless, opentelemetry-api, pyOpenSSL, requests |
 | Apache-2.0 or BSD-2-Clause | packaging |
-| Apache-2.0 or BSD-3-Clause | cryptography |
+| Apache-2.0 or BSD-3-Clause | cryptography, pypdfium2 (its own code; PDFium, in its wheel, is listed below) |
 | MPL-2.0 | certifi; tqdm (MPL-2.0 and MIT) |
 | PSF-2.0 | typing_extensions |
 | MIT-CMU | Pillow |
@@ -91,6 +92,11 @@ or inside the package:
 - **numpy and scipy:** OpenBLAS with LAPACK (BSD-3-Clause), the GCC Fortran runtime (GPL-3.0-or-later with the GCC
   Runtime Library Exception) and libquadmath (**LGPL-2.1-or-later**). Their texts are in each one's `LICENSE.txt`.
 - **scikit-learn:** GCC's OpenMP runtime (GPL-3.0-or-later with the GCC Runtime Library Exception).
+- **pypdfium2** (PDFs among the historical papers): PDFium (BSD-3-Clause), Google's PDF library from Chromium,
+  with the libraries it is built with: FreeType, HarfBuzz, libjpeg-turbo, OpenJPEG, Little CMS, libpng, libtiff,
+  zlib, ICU (Unicode License), Abseil, Highway, fast_float, simdutf, Dragonbox, AGG 2.3 and LLVM's libc (Apache-2.0
+  with LLVM exception). Their texts are in `pypdfium2-*.dist-info/licenses/BUILD_LICENSES/`, pypdfium2's own in
+  `licenses/LICENSES/`.
 - **cryptography** (for passkeys): OpenSSL 4 (Apache-2.0) compiled in, and the Rust crates it is built from (most MIT
   or Apache-2.0). Their texts are in `cryptography-*.dist-info/licenses/`.
 - **onnxruntime and ml_dtypes:** code compiled in from other projects, among them Eigen (MPL-2.0), listed with their

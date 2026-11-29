@@ -24,4 +24,4 @@ format), and pointing at a line says what it counts. **Check now** starts a work
 
 ---
 
-[← Cleanup](Cleanup) · [User guide](User-guide) · [Settings page →](Settings-page)
+[← AI assistants](AI-assistants) · [User guide](User-guide) · [Settings page →](Settings-page)

@@ -299,7 +299,7 @@ Every AI feature can be switched off, and the rest keeps working.
 ### Using LineageBox
 
 - [User guide](User-guide): the first steps, the menu, light or dark and printing; search (by words and by
-  meaning), people, the family tree and its book, New for you,
+  meaning), people, the family tree and its book, historical papers (letters, certificates, deeds), New for you,
   the app on a phone, photo frames, the map and putting photos on it, other photo programs (their names brought in,
   XMP sidecars), dates, tags, tours, albums and favorites, journeys, cleanup, Status and Settings.
 
@@ -307,6 +307,8 @@ Every AI feature can be switched off, and the rest keeps working.
 
 - [Configuration](Configuration-reference): every setting, config file and environment variable.
 - [Command line](Command-line): every `python -m lineagebox` command.
+- [The API and MCP](API-and-MCP): AI assistants (Claude and others) and scripts working with LineageBox as you: connecting
+  them, what they may do, tokens, and every tool.
 - [The export format](Export-format): the zip that Settings → Backup → Download everything makes, file by file. The
   nightly copies of the catalog, and putting one back, are in the [installation guide](Installation-guide#updating-and-backups).
 

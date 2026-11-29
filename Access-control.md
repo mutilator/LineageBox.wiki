@@ -102,9 +102,12 @@ Siblings entered without parents share a stand-in parent (a negative id), so the
 friends and other relationships are outside the tree unless the member added them.
 
 The photos are those with a face of a visible person (named by hand or by recognition, not merely suggested), or a
-visible person added to the photo by hand, plus the member's own uploads, minus photos and folders an admin hid. Then
-come the photos other accounts shared with them (below). Everything else follows from these two sets: tags, places,
-events, documents, tours, search and counts.
+visible person added to the photo by hand, plus the member's own uploads, minus photos and folders an admin hid. A
+historical paper (`historical.py`) is one more photo: seen also when it names a visible person, as its card linked
+them (`paper_person` 'auto', as recognition does) or someone confirmed; its later pages (`image.page_of`) come with
+it, as a Live Photo's clip comes with its still. Then come the photos other accounts shared with them (below).
+Everything else follows from these two sets: tags, places, events, documents and their pages and words, tours,
+search and counts.
 
 ### Shared photos
 
@@ -195,6 +198,24 @@ on), kept 10 minutes and anew after any change. An album link shows nothing once
 newer album is given the same number (SQLite gives the highest one again): an album made after the link is not its.
 Its connection is scoped to those photos, with no people, accounts, tours, shares or events. A new route is closed to device links unless it is added to `frames.ROUTES`;
 `tests/test_access_web.py` sweeps every GET route with every id, and every POST, through a device link.
+
+### Apps' tokens
+
+The API and the MCP endpoint (`/api/v1/...`, `/mcp`; [The API and MCP](API-and-MCP)) take an app's token only, never a
+browser's session: the gate (`app.py`) looks up `Authorization: Bearer` there (`apps.token_account`) and sets the
+account it acts as, and turns away a request without a good one (`401`, with where to read how to sign in). So no
+other site's page can use them through a signed-in browser, which is what `from_app` is for on the site's own
+changes; `tests/test_access_web.py` takes a token (`api.bearer`) in its place there. With the account set, everything
+else is as for its pages: the same `viewer`, `con` and `writer`, the same route classes (`admin` tools are `404` to a
+member's app and left out of `tools/list`), the same id checks, and `changes.tracking` for every change.
+
+A token is `read` or `write`, as the person chose when they let the app in; a `read` token's change is refused
+(`api_tools.run`) before anything is done. Letting an app in or making a token is a lasting way in, so it needs a recent
+sign-in, as adding a passkey does (`common.recently_signed_in`). Without family accounts a token belongs to the house,
+works only from the home network like the site, and stops once accounts are turned on. Only SHA-256 hashes of codes
+and tokens are kept (`api_code`, `api_grant`), and a token is looked up on every request, so one taken back on
+Connected apps stops at once. A demo closes all of it (`demo.CLOSED_UNDER`). `tests/test_access_web.py` sweeps every
+API address and MCP tool that looks, with every id, through each member's token, and every change outside their part.
 
 ### Scoped connections
 

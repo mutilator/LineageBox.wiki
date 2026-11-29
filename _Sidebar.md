@@ -24,6 +24,7 @@
 - [Getting around](Getting-around)
 - [People and the family tree](People-and-the-family-tree)
 - [Finding photos](Finding-photos)
+- [Historical papers](Historical-papers)
 - [Other photo programs](Other-photo-programs)
 - [Dates](Dates)
 - [Working on many photos at once](Working-on-many-photos-at-once)
@@ -31,6 +32,7 @@
 - [Albums and favorites](Albums-and-favorites)
 - [Journeys](Journeys)
 - [Cleanup](Cleanup)
+- [AI assistants](AI-assistants)
 - [Status page](Status-page)
 - [Settings page](Settings-page)
 - [Keyboard shortcuts](Keyboard-shortcuts)
@@ -39,6 +41,7 @@
 
 - [Configuration reference](Configuration-reference)
 - [Command line](Command-line)
+- [The API and MCP](API-and-MCP)
 - [Export format](Export-format)
 
 **Development**
