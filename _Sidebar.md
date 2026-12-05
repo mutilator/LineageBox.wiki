@@ -12,6 +12,7 @@
 
 - [Installation guide](Installation-guide)
 - [AI descriptions with Ollama](AI-descriptions-with-Ollama)
+- [Choosing an AI model](Choosing-an-AI-model)
 - [Transcripts with Whisper](Transcripts-with-Whisper)
 - [Remote access and HTTPS](Remote-access-and-HTTPS)
 - [Family accounts](Family-accounts)

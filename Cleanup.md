@@ -67,6 +67,8 @@ choose.
   [Dates](Dates)).
 - **Suggested dates:** scanned documents and photos dated by the day they were scanned, and photos where someone looks
   too young for the date, each with what can tell its real date (see [Dates](Dates)).
+- **Backs of prints:** the backs of prints scanned front and back, with the date the AI read on each, to check and
+  remove (see [Dates](Dates)). Only when Settings → Folders → Backs of prints is on.
 - **No faces found:** photos where the AI sees people and no face was found, to look at again or set aside.
 - **Keep** takes photos off the lists for good. Tick them and press **Keep**, press **Keep all** on a group of similar
   shots, or **Keep both** on a pair of folders. **Kept** lists them all and can put any back.

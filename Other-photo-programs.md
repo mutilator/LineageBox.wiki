@@ -14,9 +14,8 @@ and what is found comes in below anything set in LineageBox, which it never chan
 - **Google Takeout's** files beside the photos (IMG_1234.JPG.json or IMG_1234.JPG.supplemental-metadata.json): when a
   photo was taken, where, its description and the people Google Photos named in it.
 
-It is on for a new catalog. A catalog that already had photos when LineageBox was updated keeps it off until an admin
-turns it on, so a library named here doesn't suddenly gain every name an old program left behind. **Settings → Other
-photo programs** counts what came in.
+**Settings → Other photo programs** turns it on or off (**Bring in the names, tags, captions, dates and places other
+apps left with the photos**) and counts what came in.
 
 **Giving it to other programs.** With **Write what the family gives each photo into a small file beside it** on, each
 photo the family has given something gets an XMP sidecar beside it, named after the photo (IMG_1234.JPG.xmp beside

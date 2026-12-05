@@ -4,7 +4,46 @@ copies it there when the version is tagged ([releases](Development#releases)).
 A **catalog update** adds to the catalog's tables. LineageBox copies the catalog before it updates it, and earlier
 versions can't open the updated one.
 
-**On this page:** [1.14.0 (2026-11-28)](#1140-2026-11-28) · [1.13.0 (2026-11-26)](#1130-2026-11-26) · [1.12.2 (2026-11-26)](#1122-2026-11-26) · [1.12.1 (2026-11-25)](#1121-2026-11-25) · [1.12.0 (2026-11-24)](#1120-2026-11-24) · [1.11.2 (2026-11-24)](#1112-2026-11-24) · [1.11.1 (2026-11-23)](#1111-2026-11-23) · [1.11.0 (2026-11-23)](#1110-2026-11-23) · [1.10.3 (2026-11-17)](#1103-2026-11-17) · [1.10.2 (2026-11-17)](#1102-2026-11-17) · [1.10.1 (2026-11-17)](#1101-2026-11-17) · [1.10.0 (2026-11-17)](#1100-2026-11-17) · [1.9.0 (2026-11-17)](#190-2026-11-17) · [1.8.0 (2026-11-16)](#180-2026-11-16) · [1.7.2 (2026-11-14)](#172-2026-11-14) · [1.7.1 (2026-11-12)](#171-2026-11-12) · [1.7.0 (2026-11-12)](#170-2026-11-12) · [1.6.1 (2026-11-11)](#161-2026-11-11) · [1.6.0 (2026-11-11)](#160-2026-11-11) · [1.5.1 (2026-11-09)](#151-2026-11-09) · [1.5.0 (2026-11-08)](#150-2026-11-08) · [1.4.0 (2026-11-08)](#140-2026-11-08) · [1.3.0 (2026-11-06)](#130-2026-11-06) · [1.2.0 (2026-11-05)](#120-2026-11-05) · [1.1.0 (2026-11-04)](#110-2026-11-04) · [1.0.0 (2026-11-04)](#100-2026-11-04)
+**On this page:** [1.15.0 (2026-12-04)](#1150-2026-12-04) · [1.14.1 (2026-12-03)](#1141-2026-12-03) · [1.14.0 (2026-11-28)](#1140-2026-11-28) · [1.13.0 (2026-11-26)](#1130-2026-11-26) · [1.12.2 (2026-11-26)](#1122-2026-11-26) · [1.12.1 (2026-11-25)](#1121-2026-11-25) · [1.12.0 (2026-11-24)](#1120-2026-11-24) · [1.11.2 (2026-11-24)](#1112-2026-11-24) · [1.11.1 (2026-11-23)](#1111-2026-11-23) · [1.11.0 (2026-11-23)](#1110-2026-11-23) · [1.10.3 (2026-11-17)](#1103-2026-11-17) · [1.10.2 (2026-11-17)](#1102-2026-11-17) · [1.10.1 (2026-11-17)](#1101-2026-11-17) · [1.10.0 (2026-11-17)](#1100-2026-11-17) · [1.9.0 (2026-11-17)](#190-2026-11-17) · [1.8.0 (2026-11-16)](#180-2026-11-16) · [1.7.2 (2026-11-14)](#172-2026-11-14) · [1.7.1 (2026-11-12)](#171-2026-11-12) · [1.7.0 (2026-11-12)](#170-2026-11-12) · [1.6.1 (2026-11-11)](#161-2026-11-11) · [1.6.0 (2026-11-11)](#160-2026-11-11) · [1.5.1 (2026-11-09)](#151-2026-11-09) · [1.5.0 (2026-11-08)](#150-2026-11-08) · [1.4.0 (2026-11-08)](#140-2026-11-08) · [1.3.0 (2026-11-06)](#130-2026-11-06) · [1.2.0 (2026-11-05)](#120-2026-11-05) · [1.1.0 (2026-11-04)](#110-2026-11-04) · [1.0.0 (2026-11-04)](#100-2026-11-04)
+
+## 1.15.0 (2026-12-04)
+
+**Catalog update** (migrations 046 and 047).
+
+### New
+
+- **Backs of prints.** A scanner that scans both sides of each print, like an Epson FastFoto, saves the back beside
+  the front (`Photo_0001_b.jpg` beside `Photo_0001_a.jpg`). Switch on **Settings → Folders → Backs of prints**, and
+  the AI reads what is written on each back, whichever way up it is, and gives the date written there to its photo,
+  in the catalog and in its file. It reads dates as people write them (`2-19-77`, `11-89`, `summer 87`) and the date a
+  lab printed on an APS print. A date set by hand stays. **Cleanup → Backs of prints** shows what was read: tick the
+  backs whose date is right to remove them, or put a date right and the photo gets it. Backs with more written on them,
+  such as a name, are kept, and what a back says shows on its photo's page.
+- **Choosing an AI model:** a [new page in the docs](Choosing-an-AI-model) compares the models tried on real family photos,
+  backs of prints and family notices, side by side: the memory each needs, how often each was right and how fast.
+
+### Updated
+
+- **The default AI model is `qwen3.5:4b`**, in place of `ministral-3`.
+- **Read into the family tree** has instructions tuned for `qwen3.5`.
+
+## 1.14.1 (2026-12-03)
+
+### New
+
+- **Whisper for Home Assistant's voice assistant.** The Whisper service can also turn Home Assistant's spoken
+  commands into text, over the Wyoming protocol, so one Whisper on the PC with the graphics card does both jobs. It is
+  off until the service is started with `--wyoming-port 10300` (`start.ps1` and `autostart.ps1` pass it on). Then let
+  TCP port 10300 through the PC's firewall, and add the **Wyoming Protocol** integration in Home Assistant with the
+  PC's address and that port. It answers the home network only, and while a video is being transcribed, a command
+  waits for it up to 15 seconds.
+
+### Updated
+
+- **Connected apps:** **Take it back** is now **Revoke**.
+- **The README is shorter:** the demo, what LineageBox does, what it needs and how to install it. The rest is in the
+  [docs](Home), the [wiki](https://github.com/mutilator/LineageBox/wiki) and on
+  [lineagebox.com](https://lineagebox.com).
 
 ## 1.14.0 (2026-11-28)
 
