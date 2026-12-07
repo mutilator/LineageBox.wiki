@@ -4,7 +4,31 @@ copies it there when the version is tagged ([releases](Development#releases)).
 A **catalog update** adds to the catalog's tables. LineageBox copies the catalog before it updates it, and earlier
 versions can't open the updated one.
 
-**On this page:** [1.15.3 (2026-12-07)](#1153-2026-12-07) · [1.15.2 (2026-12-07)](#1152-2026-12-07) · [1.15.1 (2026-12-06)](#1151-2026-12-06) · [1.15.0 (2026-12-04)](#1150-2026-12-04) · [1.14.1 (2026-12-03)](#1141-2026-12-03) · [1.14.0 (2026-11-28)](#1140-2026-11-28) · [1.13.0 (2026-11-26)](#1130-2026-11-26) · [1.12.2 (2026-11-26)](#1122-2026-11-26) · [1.12.1 (2026-11-25)](#1121-2026-11-25) · [1.12.0 (2026-11-24)](#1120-2026-11-24) · [1.11.2 (2026-11-24)](#1112-2026-11-24) · [1.11.1 (2026-11-23)](#1111-2026-11-23) · [1.11.0 (2026-11-23)](#1110-2026-11-23) · [1.10.3 (2026-11-17)](#1103-2026-11-17) · [1.10.2 (2026-11-17)](#1102-2026-11-17) · [1.10.1 (2026-11-17)](#1101-2026-11-17) · [1.10.0 (2026-11-17)](#1100-2026-11-17) · [1.9.0 (2026-11-17)](#190-2026-11-17) · [1.8.0 (2026-11-16)](#180-2026-11-16) · [1.7.2 (2026-11-14)](#172-2026-11-14) · [1.7.1 (2026-11-12)](#171-2026-11-12) · [1.7.0 (2026-11-12)](#170-2026-11-12) · [1.6.1 (2026-11-11)](#161-2026-11-11) · [1.6.0 (2026-11-11)](#160-2026-11-11) · [1.5.1 (2026-11-09)](#151-2026-11-09) · [1.5.0 (2026-11-08)](#150-2026-11-08) · [1.4.0 (2026-11-08)](#140-2026-11-08) · [1.3.0 (2026-11-06)](#130-2026-11-06) · [1.2.0 (2026-11-05)](#120-2026-11-05) · [1.1.0 (2026-11-04)](#110-2026-11-04) · [1.0.0 (2026-11-04)](#100-2026-11-04)
+**On this page:** [1.15.4 (2026-12-07)](#1154-2026-12-07) · [1.15.3 (2026-12-07)](#1153-2026-12-07) · [1.15.2 (2026-12-07)](#1152-2026-12-07) · [1.15.1 (2026-12-06)](#1151-2026-12-06) · [1.15.0 (2026-12-04)](#1150-2026-12-04) · [1.14.1 (2026-12-03)](#1141-2026-12-03) · [1.14.0 (2026-11-28)](#1140-2026-11-28) · [1.13.0 (2026-11-26)](#1130-2026-11-26) · [1.12.2 (2026-11-26)](#1122-2026-11-26) · [1.12.1 (2026-11-25)](#1121-2026-11-25) · [1.12.0 (2026-11-24)](#1120-2026-11-24) · [1.11.2 (2026-11-24)](#1112-2026-11-24) · [1.11.1 (2026-11-23)](#1111-2026-11-23) · [1.11.0 (2026-11-23)](#1110-2026-11-23) · [1.10.3 (2026-11-17)](#1103-2026-11-17) · [1.10.2 (2026-11-17)](#1102-2026-11-17) · [1.10.1 (2026-11-17)](#1101-2026-11-17) · [1.10.0 (2026-11-17)](#1100-2026-11-17) · [1.9.0 (2026-11-17)](#190-2026-11-17) · [1.8.0 (2026-11-16)](#180-2026-11-16) · [1.7.2 (2026-11-14)](#172-2026-11-14) · [1.7.1 (2026-11-12)](#171-2026-11-12) · [1.7.0 (2026-11-12)](#170-2026-11-12) · [1.6.1 (2026-11-11)](#161-2026-11-11) · [1.6.0 (2026-11-11)](#160-2026-11-11) · [1.5.1 (2026-11-09)](#151-2026-11-09) · [1.5.0 (2026-11-08)](#150-2026-11-08) · [1.4.0 (2026-11-08)](#140-2026-11-08) · [1.3.0 (2026-11-06)](#130-2026-11-06) · [1.2.0 (2026-11-05)](#120-2026-11-05) · [1.1.0 (2026-11-04)](#110-2026-11-04) · [1.0.0 (2026-11-04)](#100-2026-11-04)
+
+## 1.15.4 (2026-12-07)
+
+### New
+
+- **A video's faces of one person come together on Name faces.** The same person turned away, in other light or small
+  is kept as a face of their own, so a video left several faces of one person to name one by one. Now the faces of
+  the same video that look like the card's face are shown under it, ticked, and every answer (a name, **Yes**, **Not
+  them**, **Don't know**, **Not a face**) goes to the ticked ones too; tap one to leave it out. Recognition learns
+  only from the clearest face of each person in a video, so the blurry ones named along with it don't teach it.
+- **Ignore every unnamed face in a video, in one click**: on the video's page, on its card in **Name faces**, and on
+  its row in **Cleanup → Confirm faces → Photos to finish**. Named and recognized faces stay as they are, and **Undo**
+  puts the faces back.
+
+### Updated
+
+- **Cleanup → Similar shots** shows each photo's date and where it came from: the camera, set by hand (as it was set,
+  such as "summer 1987"), a copy's camera date, another app, a folder or file name, or the file's time. It said "no
+  camera date" under a photo dated by hand.
+- **Cleanup → Similar shots leaves a copy unticked when it holds something the photos staying don't**, and says what:
+  a date set by hand, the camera's date, GPS, people named, tags given by hand, an album, its place on the map, a
+  caption, comments, a favorite or the back of the print. Moving the ticked photos from every group at once leaves it
+  too. **Give this date to the suggested keep** dates the photo to keep as that copy is, so the copy can go. Of two
+  copies the same size, the one dated by hand is the one suggested to keep.
 
 ## 1.15.3 (2026-12-07)
 

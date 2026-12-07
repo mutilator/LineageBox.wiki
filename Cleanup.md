@@ -36,8 +36,15 @@ with them, to hide or keep as they choose.
   - **Burst shots**, and groups of **4 or more photos**.
 
   Copy kinds have a button to move the ticked photos from every group at once, as one step you can restore. The
-  suggested keeper is the largest, then the one with the camera date, then the sharpest. Each photo shows its folder,
-  because the small copy is often the one in a named album.
+  suggested keeper is the largest, then the one with the best date (one set by hand, then the camera's), then the
+  sharpest. Each photo shows its date and where it came from, and its folder, because the small copy is often the one
+  in a named album.
+
+  A photo that holds something none of the photos staying has is left unticked, and says what: a date set by hand,
+  the camera's date or another app's, GPS, people named, tags given by hand, an album, its place on the map, a
+  caption, comments, a favorite or the back of the print. Moving every group at once leaves it too. When it's the
+  date, **Give this date to the suggested keep** dates the photo to keep as that copy is, and the copy is ticked once
+  nothing else is only on it. Tick it yourself if it can go anyway.
 - **Damaged files:** files a disk spoilt: cut short, with a blank stretch where a block couldn't be read, or with
   different bytes than when they were cataloged. The worker reads every file whole once, a while each pass. Move them
   to Removed, or copy a good one from a backup over the damaged file.
