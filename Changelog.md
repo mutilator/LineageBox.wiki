@@ -4,7 +4,28 @@ copies it there when the version is tagged ([releases](Development#releases)).
 A **catalog update** adds to the catalog's tables. LineageBox copies the catalog before it updates it, and earlier
 versions can't open the updated one.
 
-**On this page:** [1.15.1 (2026-12-06)](#1151-2026-12-06) · [1.15.0 (2026-12-04)](#1150-2026-12-04) · [1.14.1 (2026-12-03)](#1141-2026-12-03) · [1.14.0 (2026-11-28)](#1140-2026-11-28) · [1.13.0 (2026-11-26)](#1130-2026-11-26) · [1.12.2 (2026-11-26)](#1122-2026-11-26) · [1.12.1 (2026-11-25)](#1121-2026-11-25) · [1.12.0 (2026-11-24)](#1120-2026-11-24) · [1.11.2 (2026-11-24)](#1112-2026-11-24) · [1.11.1 (2026-11-23)](#1111-2026-11-23) · [1.11.0 (2026-11-23)](#1110-2026-11-23) · [1.10.3 (2026-11-17)](#1103-2026-11-17) · [1.10.2 (2026-11-17)](#1102-2026-11-17) · [1.10.1 (2026-11-17)](#1101-2026-11-17) · [1.10.0 (2026-11-17)](#1100-2026-11-17) · [1.9.0 (2026-11-17)](#190-2026-11-17) · [1.8.0 (2026-11-16)](#180-2026-11-16) · [1.7.2 (2026-11-14)](#172-2026-11-14) · [1.7.1 (2026-11-12)](#171-2026-11-12) · [1.7.0 (2026-11-12)](#170-2026-11-12) · [1.6.1 (2026-11-11)](#161-2026-11-11) · [1.6.0 (2026-11-11)](#160-2026-11-11) · [1.5.1 (2026-11-09)](#151-2026-11-09) · [1.5.0 (2026-11-08)](#150-2026-11-08) · [1.4.0 (2026-11-08)](#140-2026-11-08) · [1.3.0 (2026-11-06)](#130-2026-11-06) · [1.2.0 (2026-11-05)](#120-2026-11-05) · [1.1.0 (2026-11-04)](#110-2026-11-04) · [1.0.0 (2026-11-04)](#100-2026-11-04)
+**On this page:** [1.15.2 (2026-12-07)](#1152-2026-12-07) · [1.15.1 (2026-12-06)](#1151-2026-12-06) · [1.15.0 (2026-12-04)](#1150-2026-12-04) · [1.14.1 (2026-12-03)](#1141-2026-12-03) · [1.14.0 (2026-11-28)](#1140-2026-11-28) · [1.13.0 (2026-11-26)](#1130-2026-11-26) · [1.12.2 (2026-11-26)](#1122-2026-11-26) · [1.12.1 (2026-11-25)](#1121-2026-11-25) · [1.12.0 (2026-11-24)](#1120-2026-11-24) · [1.11.2 (2026-11-24)](#1112-2026-11-24) · [1.11.1 (2026-11-23)](#1111-2026-11-23) · [1.11.0 (2026-11-23)](#1110-2026-11-23) · [1.10.3 (2026-11-17)](#1103-2026-11-17) · [1.10.2 (2026-11-17)](#1102-2026-11-17) · [1.10.1 (2026-11-17)](#1101-2026-11-17) · [1.10.0 (2026-11-17)](#1100-2026-11-17) · [1.9.0 (2026-11-17)](#190-2026-11-17) · [1.8.0 (2026-11-16)](#180-2026-11-16) · [1.7.2 (2026-11-14)](#172-2026-11-14) · [1.7.1 (2026-11-12)](#171-2026-11-12) · [1.7.0 (2026-11-12)](#170-2026-11-12) · [1.6.1 (2026-11-11)](#161-2026-11-11) · [1.6.0 (2026-11-11)](#160-2026-11-11) · [1.5.1 (2026-11-09)](#151-2026-11-09) · [1.5.0 (2026-11-08)](#150-2026-11-08) · [1.4.0 (2026-11-08)](#140-2026-11-08) · [1.3.0 (2026-11-06)](#130-2026-11-06) · [1.2.0 (2026-11-05)](#120-2026-11-05) · [1.1.0 (2026-11-04)](#110-2026-11-04) · [1.0.0 (2026-11-04)](#100-2026-11-04)
+
+## 1.15.2 (2026-12-07)
+
+### Updated
+
+- **Cleanup → Private papers** has **Move to Removed**, to send the ticked photos to the Removed folder all at once,
+  as on the other Cleanup lists. A family member removes the photos they uploaded, as they hide them.
+- **PNG photos can be turned**, on **Cleanup → Turned photos** and on a photo's page. Many programs ignore the
+  orientation tag that turns a JPEG, TIFF or NEF, so a PNG's picture itself is turned and saved again, which loses
+  nothing; its color profile, text and EXIF stay as they were. A PNG with 16 bits a color, or a moving one, still
+  can't be turned here.
+
+### Fixed
+
+- **Cleanup → Turned photos:** a photo that can't be turned here, such as a HEIC, can be ticked and marked fine as it
+  is. It had no tick box, so it stayed on the list.
+- **Cleanup:** a card clicked while the page was still counting opened only once every count was done, which took
+  up to half a minute on a big library. The counts now load one at a time and stop when you leave the page, and the
+  slowest (Private papers, Family tree, Turned photos, Confirm faces) take half the time or less, so the page fills
+  in about a quarter of the time it took. The other parts that load after a page, such as a person's stories and
+  papers, load one at a time too.
 
 ## 1.15.1 (2026-12-06)
 
