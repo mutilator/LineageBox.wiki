@@ -9,8 +9,8 @@ passport, a Social Security card), bank and credit cards, checks, tax forms, ins
 birth and marriage certificates of people still living. Family members shouldn't see these, but a family member sees
 any photo with someone they see named in it, so a driver's license whose face is recognized is seen by that person's
 whole family. The card turns red while there are some, and admins are told on **New for you** when new ones are found.
-An admin sees the whole library's; a family member sees the photos they uploaded themselves, to hide or keep as they
-choose.
+An admin sees the whole library's; a family member sees those among the photos they uploaded and the photos shared
+with them, to hide or keep as they choose.
 
 - Tick them and press **Hide from family members**: no family member sees them again, whoever is in them, on any page,
   share or photo frame. Whoever uploaded one still sees it, and admins do. **Fine to show** stops listing those that
@@ -18,7 +18,7 @@ choose.
   again**.
 - **Move to Removed** takes the ticked photos out of the library, to the Removed folder, as on the other Cleanup
   lists: those you don't want to keep at all. An admin can put them back from **Removed** until it is emptied. A
-  family member's are the photos they uploaded, so they remove those too.
+  family member moves the photos they uploaded there too, and suggests removing the others.
 - They are found in the AI's descriptions: a phrase such as "driver's license" or "tax form" in a description of a
   document or an object (not one of people, where "identification" is a badge at the zoo), or something in the text
   it read off the photo that looks like a Social Security number or a card number. That text is never shown on the
@@ -75,6 +75,9 @@ choose.
 - **Backs of prints:** the backs of prints scanned front and back, with the date the AI read on each, to check and
   remove (see [Dates](Dates)). Only when Settings → Folders → Backs of prints is on.
 - **No faces found:** photos where the AI sees people and no face was found, to look at again or set aside.
+- **Suggested for removal:** photos family members suggested removing, each with who suggested it and from where
+  (Blank and blurry, its own page...). Move the ticked ones to Removed, or press **Keep** for those to stay: either
+  takes them off the list. Only when someone has suggested one.
 - **Keep** takes photos off the lists for good. Tick them and press **Keep**, press **Keep all** on a group of similar
   shots, or **Keep both** on a pair of folders. **Kept** lists them all and can put any back.
 - **Recent changes:** what was changed on the site (names given, people merged or removed, tags, dates, the family
@@ -83,10 +86,16 @@ choose.
 
 Any search result has **Select photos to remove**.
 
-A family member's Cleanup page has **Confirm faces** and **Family tree** for their part of the family, and **Blank and
-blurry** and **Similar shots** for the photos they uploaded themselves (those with no copy anywhere else). They tick
-and move those to Removed as they can their uploads anywhere; an admin can put them back. Keep, and moving the ticked
-photos of every group at once, are admins' only.
+A family member's Cleanup page has the lists of the photos they see: **Confirm faces**, **No faces found** and
+**Family tree** for their part of the family, **Suggested dates**, **Blank and blurry**, **Similar shots**, and
+**Papers, screens, wiring and repairs**. They mark faces, dates and problems right, look for faces again and date
+photos, as an admin does; each change has its Undo. Where an admin moves photos to Removed, a family member presses
+**Suggest for removal** (or **Suggest removing it** on a photo's page): an admin then finds them under **Suggested
+for removal**, and the photos leave the family member's own lists. The photos they uploaded they still move to Removed
+themselves, from their folders. **Private papers** and **Turned photos** list only the photos they uploaded and those
+shared with them (a folder, a photo, or their partner's uploads): those they hide and turn as an admin does, since
+turning changes the file. Keep, moving every group of similar shots at once, Duplicate copies, Damaged files, Camera
+clocks, Backs of prints, Same person?, Kept, Removed and Recent changes are admins' only.
 
 ---
 

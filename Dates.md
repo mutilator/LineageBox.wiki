@@ -42,7 +42,7 @@ back. Photos of that camera read later are moved the same way, dates set by hand
 each change (photos of the camera read since go back too).
 
 **Scans:** a scanner, or a phone's scanning app, dates what it scans by the day it was scanned, so a letter from 1952
-scanned this year is dated this year. **Cleanup → Suggested dates** (for admins) lists them in three tabs:
+scanned this year is dated this year. **Cleanup → Suggested dates** lists them in three tabs:
 
 - **Documents:** photos marked as a document on their page, or that the AI describes as one, that were scanned, plus
   documents with no date at all but their file's time. A document dated by its folder is left alone: someone named
@@ -71,7 +71,7 @@ of its folder or file (ScannedPhotos, CamScanner, Scan_0001). Under each, what c
 **Date it** gives it that date, as if you had typed it on its page. The box below starts with the date it has now:
 change it to the date as you know it, or keep it, and press **Date it** there. Either can be undone on Recent changes,
 and the scan leaves the list. **Its date is right** leaves it as it is and takes it off. **Remove it** moves it to the
-Removed folder, as on its own page.
+Removed folder, as on its own page; a family member has **Suggest removing it** instead (see [Cleanup](Cleanup)).
 
 ![A scan on Suggested dates: 1 the likeliest date, from the scans beside it, 2 what who is in it allows, 3 a box for the date as you know it, 4 Its date is right](https://raw.githubusercontent.com/mutilator/LineageBox/main/docs/screenshots/suggested-dates.webp)
 

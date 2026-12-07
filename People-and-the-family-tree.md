@@ -49,12 +49,12 @@ from every face you name, so each answer helps it find the rest.
   - **Ages to check:** faces named as someone who can't be them by their age: the photo is dated before they were
     born, or the face looks like a young child's while they were grown up then and the photo's date was set by hand
     or said to be right (otherwise it is under **Suggested dates → Looks too young**). Usually the name is right and
-    the photo's date is wrong (see [Dates](Dates)); **Not them** takes the name off, and an admin's **Right as it
-    is** stops listing one.
+    the photo's date is wrong (see [Dates](Dates)); **Not them** takes the name off, and **Right as it is** stops
+    listing one.
   - **Faces missed:** group photos where some faces were found and the AI is sure it sees more people, family photos
-    first. **Look for faces again** looks more closely; the photo then leaves the list (**All found**, for an admin,
-    takes it off as it is).
-- **Cleanup → No faces found** (admins) lists the photos where the AI is sure it sees someone but no face was found at
+    first. **Look for faces again** looks more closely; the photo then leaves the list (**All found** takes it off as
+    it is).
+- **Cleanup → No faces found** lists the photos where the AI is sure it sees someone but no face was found at
   all, the newest first (hover over one for the description). Tick those with faces to find and press **Look
   again**: the worker looks at them more closely in the background, a few a minute, and recognizes the faces it
   finds. Tick those whose people face away or are too far off and press **No faces to find**: they aren't listed
