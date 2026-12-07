@@ -4,7 +4,29 @@ copies it there when the version is tagged ([releases](Development#releases)).
 A **catalog update** adds to the catalog's tables. LineageBox copies the catalog before it updates it, and earlier
 versions can't open the updated one.
 
-**On this page:** [1.15.0 (2026-12-04)](#1150-2026-12-04) · [1.14.1 (2026-12-03)](#1141-2026-12-03) · [1.14.0 (2026-11-28)](#1140-2026-11-28) · [1.13.0 (2026-11-26)](#1130-2026-11-26) · [1.12.2 (2026-11-26)](#1122-2026-11-26) · [1.12.1 (2026-11-25)](#1121-2026-11-25) · [1.12.0 (2026-11-24)](#1120-2026-11-24) · [1.11.2 (2026-11-24)](#1112-2026-11-24) · [1.11.1 (2026-11-23)](#1111-2026-11-23) · [1.11.0 (2026-11-23)](#1110-2026-11-23) · [1.10.3 (2026-11-17)](#1103-2026-11-17) · [1.10.2 (2026-11-17)](#1102-2026-11-17) · [1.10.1 (2026-11-17)](#1101-2026-11-17) · [1.10.0 (2026-11-17)](#1100-2026-11-17) · [1.9.0 (2026-11-17)](#190-2026-11-17) · [1.8.0 (2026-11-16)](#180-2026-11-16) · [1.7.2 (2026-11-14)](#172-2026-11-14) · [1.7.1 (2026-11-12)](#171-2026-11-12) · [1.7.0 (2026-11-12)](#170-2026-11-12) · [1.6.1 (2026-11-11)](#161-2026-11-11) · [1.6.0 (2026-11-11)](#160-2026-11-11) · [1.5.1 (2026-11-09)](#151-2026-11-09) · [1.5.0 (2026-11-08)](#150-2026-11-08) · [1.4.0 (2026-11-08)](#140-2026-11-08) · [1.3.0 (2026-11-06)](#130-2026-11-06) · [1.2.0 (2026-11-05)](#120-2026-11-05) · [1.1.0 (2026-11-04)](#110-2026-11-04) · [1.0.0 (2026-11-04)](#100-2026-11-04)
+**On this page:** [1.15.1 (2026-12-06)](#1151-2026-12-06) · [1.15.0 (2026-12-04)](#1150-2026-12-04) · [1.14.1 (2026-12-03)](#1141-2026-12-03) · [1.14.0 (2026-11-28)](#1140-2026-11-28) · [1.13.0 (2026-11-26)](#1130-2026-11-26) · [1.12.2 (2026-11-26)](#1122-2026-11-26) · [1.12.1 (2026-11-25)](#1121-2026-11-25) · [1.12.0 (2026-11-24)](#1120-2026-11-24) · [1.11.2 (2026-11-24)](#1112-2026-11-24) · [1.11.1 (2026-11-23)](#1111-2026-11-23) · [1.11.0 (2026-11-23)](#1110-2026-11-23) · [1.10.3 (2026-11-17)](#1103-2026-11-17) · [1.10.2 (2026-11-17)](#1102-2026-11-17) · [1.10.1 (2026-11-17)](#1101-2026-11-17) · [1.10.0 (2026-11-17)](#1100-2026-11-17) · [1.9.0 (2026-11-17)](#190-2026-11-17) · [1.8.0 (2026-11-16)](#180-2026-11-16) · [1.7.2 (2026-11-14)](#172-2026-11-14) · [1.7.1 (2026-11-12)](#171-2026-11-12) · [1.7.0 (2026-11-12)](#170-2026-11-12) · [1.6.1 (2026-11-11)](#161-2026-11-11) · [1.6.0 (2026-11-11)](#160-2026-11-11) · [1.5.1 (2026-11-09)](#151-2026-11-09) · [1.5.0 (2026-11-08)](#150-2026-11-08) · [1.4.0 (2026-11-08)](#140-2026-11-08) · [1.3.0 (2026-11-06)](#130-2026-11-06) · [1.2.0 (2026-11-05)](#120-2026-11-05) · [1.1.0 (2026-11-04)](#110-2026-11-04) · [1.0.0 (2026-11-04)](#100-2026-11-04)
+
+## 1.15.1 (2026-12-06)
+
+### Updated
+
+- **Cleanup → Backs of prints** is checked one back at a time. Each back's box holds the date read on it, or the
+  photo's own date when none was read, to keep or put right; **Apply date and remove back** gives the photo that date
+  and sends the back to the Removed folder. Untick **Remove the back** to keep it, and the button says **Apply date**.
+  A date left as it was changes nothing on the photo. When the date read on a back is wrong and the photo's own date
+  is right, **Ignore date read** leaves the photo its own date. The ticks, **Dates right: remove**, **Keep the back**
+  and **Read it again** are gone.
+- **Cleanup → Suggested dates:** the date box starts with the date the photo has now, to change or keep and press
+  **Date it**. The suggested dates' buttons are still there, and **Remove it** moves a scan to the Removed folder.
+
+### Fixed
+
+- **Backs of prints:** after a back was dated and removed, the page could come back with the next back's tick and date
+  box filled in with what was typed for the last one.
+- **The kinds of documents the AI gives** were often wrong: a receipt as a recipe, an employment letter as an email,
+  a bowling scorecard as a book. The AI was held to the list of kinds, so it had to finish the word it began as one of
+  them. It now answers in its own words, which are matched to a kind, and it sums up again every document it summed up
+  before (not those whose details you set, nor those summed up through the API).
 
 ## 1.15.0 (2026-12-04)
 
