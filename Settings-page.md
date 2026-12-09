@@ -44,7 +44,9 @@ The menu at the side shows one part at a time (on a phone, it is above the setti
   place names (and nothing else) to nominatim.openstreetmap.org. It looks up a few a minute and each name only once, as
   Nominatim's [usage policy](https://operations.osmfoundation.org/policies/nominatim/) asks. That policy allows light
   use only: turning it on is your decision, and an install with thousands of place names, or many installs sharing one
-  service, should use another Nominatim (`[places] url`, [configuration](Configuration-reference)).
+  service, should use another Nominatim (`[places] url`, [configuration](Configuration-reference)). **Look up addresses**
+  (on) is the button under the box that [puts photos on the map](Finding-photos#putting-photos-on-the-map): it sends an address
+  only when someone presses it.
 - **Other photo programs:** XMP sidecars beside the photos (off until you turn them on), and bringing in the names,
   tags, captions and dates other apps left with the photos, with what came in so far ([other photo
   programs](Other-photo-programs)).
@@ -54,6 +56,12 @@ The menu at the side shows one part at a time (on a phone, it is above the setti
 - **Address and HTTPS:** host names, the reverse proxy and the HTTPS certificate ([remote access](Remote-access-and-HTTPS)),
   and whether passkeys can be set up.
 - **Updates:** whether to look for a newer version once a day.
+- **Usage reports:** what LineageBox may tell its project about itself once a day, a box for each part: how it is set
+  up, how big the library is (as ranges), what is used, the AI models, the computer, problems and updates, and the
+  country (unticked to begin with). Never anything about your family. Nothing is sent until an admin presses
+  **Save** there once; until then the menu shows **Usage reports** to admins. **See exactly what the next report
+  holds** shows it word for word, and **Delete what was sent** asks the service to delete every report from this
+  LineageBox ([usage reports](Telemetry)).
 - **Backup:** the nightly copy of the catalog, on unless you turn it off: where it goes (a folder in the data folder
   unless you name another, such as a second disk or a folder Dropbox or Google Drive keeps in sync), how many to keep,
   and **Back up now**. **Download everything** gives one zip of the family's work (the tree, names on faces, dates,

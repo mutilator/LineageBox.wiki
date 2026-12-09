@@ -1,8 +1,8 @@
-**Select photos**, on a folder, a year, a tag, a search, a tour, a person's page (above their life by age) or a Status
-list, ticks photos: click a photo, or Tab to it and press Space. Hold **Shift** and click another photo to tick every
-photo between the two. Ticks stay as more of the list loads and on its other pages, until the photos are moved away
-or you press **Clear**; the bar says how many are ticked, and how many of them aren't on the screen. **Select all**
-ticks the whole list, also the photos further down. Then, all at once:
+**Select photos**, on a folder, a year, a tag, a search, a tour (also one from Home's memories, not kept yet), a
+person's page (above their life by age) or a Status list, ticks photos: click a photo, or Tab to it and press Space.
+Hold **Shift** and click another photo to tick every photo between the two. Ticks stay as more of the list loads and on
+its other pages, until the photos are moved away or you press **Clear**; the bar says how many are ticked, and how many
+of them aren't on the screen. **Select all** ticks the whole list, also the photos further down. Then, all at once:
 
 - tag them, or take a tag off;
 - add someone to them;

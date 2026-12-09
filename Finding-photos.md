@@ -182,12 +182,25 @@ opens the photo, and ↗ still opens it in a new tab. On a phone or tablet, hold
 ## Putting photos on the map
 
 A photo with no place (or the wrong one) is put on the map from its page: **Details → Put it on the map** opens the
-map with a box above it. Click where it was taken, or type a town's name in **Find a town** and pick it, then drag the
-pin to the very spot and press **Save this place**. **Undo** in the message that shows takes it back, and Cleanup →
+map with a box above it. Click where it was taken, or find it in **Find a place**, then drag the pin to the very spot
+and press **Save this place**. **Undo** in the message that shows takes it back, and Cleanup →
 Recent changes keeps it. Anyone who can see a photo can place it; admins can also place a whole folder, from **Put it
 on the map** at the top of the folder's page: its photos, and those of the folders in it, without a place of their
 own, are then shown there. From the keyboard, move the map with the arrow keys (+ and − zoom) and press **Pin the
 middle of the map**.
+
+**Find a place** takes:
+- **A town**, from the list that comes with LineageBox (towns of over 5,000 people): type the start of its name and
+  pick it, or add the state or country after a comma to tell towns of one name apart (`Springfield, IL`,
+  `Paris, France`).
+- **Coordinates**, as a map app shows them: `40.7128, -74.006`, `40.7128 N 74.006 W` or `40°42′46″N 74°0′22″W`.
+- **A map's link**, pasted in from Google Maps, OpenStreetMap, Apple Maps or Bing: the pin goes where the link points.
+  A short share link (`maps.app.goo.gl/...`) doesn't hold the spot: open it, then copy the long link from the address
+  bar.
+- **An exact address**, or a village too small for the list: press **Look it up on OpenStreetMap** under the box (or
+  Enter, when no town in the list has that name). This sends what you typed, and nothing else, to OpenStreetMap's
+  Nominatim, only when you press it. If OpenStreetMap knows the street but not the house number, the pin goes on the
+  street: drag it to the house. An admin can turn this off in Settings → Map; the rest needs nothing from the internet.
 
 ![Putting a photo on the map: finding a town, dragging the pin to the spot, and Save this place](https://raw.githubusercontent.com/mutilator/LineageBox/main/docs/screenshots/put-on-map.webp)
 

@@ -17,6 +17,7 @@
 - [Remote access and HTTPS](Remote-access-and-HTTPS)
 - [Family accounts](Family-accounts)
 - [A public demo](Public-demo)
+- [Usage reports (telemetry)](Telemetry)
 - [Troubleshooting](Troubleshooting)
 
 **User guide**
