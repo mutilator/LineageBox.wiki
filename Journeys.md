@@ -25,7 +25,29 @@ its photos in another order, or on the map, changes it at once.
    folder's page, which covers every photo in it without a place of its own. The journey says how many of the album's
    photos still have none.
 4. **Press 🗺 See the journey.** It comes up on the album's page as soon as its photos were taken in two or
-   more places, and **Albums** marks such an album *a journey of N stops*.
+   more places (or in one, once you say where the trip started and ended: below), and **Albums** marks such an album
+   *a journey of N stops*.
+
+## Where it started and ended
+
+Most trips start and end at home, and nobody takes photos of the morning they leave or the evening they get back. On
+your own album's journey, the line above the map says where it starts and ends: at its first and last photos, until
+you say otherwise.
+
+- **Say where it started** opens the map to put the start on it, as you put a photo there: find a town, an address or
+  coordinates, or click the map, then drag the pin to the spot. **Call it** gives it a name, such as *Home* or
+  *Grandma's*; left empty, it goes by its town. **It ended here too** is ticked for a trip there and back, so one
+  **Save** sets both. **Say where it ended**, beside it, puts an end of its own somewhere else (a move, say).
+- Home was one place in some years and another in others, so each album keeps its own. The places your other
+  journeys started or ended at are offered as buttons, those of the years nearest this album's first, so the home
+  of that time is a click away.
+- The start and the end are stops of their own, with no photos needed. Photos at that end of the album that were
+  taken near it are put with it, so the photos you took at home before leaving belong to *Home*.
+- An album whose photos were all taken in one place (a week at the lake) draws a journey once it has a start: out
+  from home, the lake, and home again.
+- **Change** puts it somewhere else; on the map, **Start at its first photos instead** (or **End at its last photos
+  instead**) takes it away. **Undo** in the message puts it back as it was. Those you share the album with see the
+  start and the end on its journey too.
 
 ## Reading it
 
@@ -50,8 +72,10 @@ its photos in another order, or on the map, changes it at once.
   place came from its folder rather than from itself. Open it and **Put it on the map** to say where it really was.
 - **A stop that should be two** (or two that should be one): try another **Places this close are one stop**.
 - **Stops in the wrong order**: the album's order is the journey's order. Press **Put in date order** on the album's
-  page, or drag the photos into place.
-- **Photos with no place yet** are counted under the map and left off the line. They stay in the album.
+  page, or drag the photos into place. **Show places and dates** on the album marks with ⚠ each photo dated before the
+  one ahead of it.
+- **Photos with no place yet** are counted under the map and left off the line. They stay in the album. **Show places
+  and dates** on the album shows which they are, and while you select photos, **Tick them** ticks them all.
 
 ---
 

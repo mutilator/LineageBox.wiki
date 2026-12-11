@@ -1,13 +1,17 @@
-**Select photos**, on a folder, a year, a tag, a search, a tour (also one from Home's memories, not kept yet), a
-person's page (above their life by age) or a Status list, ticks photos: click a photo, or Tab to it and press Space.
-Hold **Shift** and click another photo to tick every photo between the two. Ticks stay as more of the list loads and on
-its other pages, until the photos are moved away or you press **Clear**; the bar says how many are ticked, and how many
-of them aren't on the screen. **Select all** ticks the whole list, also the photos further down. Then, all at once:
+**Select photos**, on a folder, a year, a tag, a search, a tour (also one from Home's memories, not kept yet), an
+album, a person's page (above their life by age) or a Status list, ticks photos: click a photo, or Tab to it and press
+Space. Hold **Shift** and click another photo to tick every photo between the two. Ticks stay as more of the list
+loads and on its other pages, until the photos are moved away or you press **Clear**; the bar says how many are
+ticked, and how many of them aren't on the screen. **Select all** ticks the whole list, also the photos further down.
+Then, all at once:
 
 - tag them, or take a tag off;
 - add someone to them;
 - date them;
-- add them to an album (type its name; a new name makes a new album);
+- put them all on the map, at one place (**Put N on the map**: see
+  [putting photos on the map](Finding-photos#putting-photos-on-the-map));
+- add them to an album (type its name; a new name makes a new album), or, on an album of your own, take them out of
+  it;
 - have the AI describe them again (an admin may name the model in the box beside it);
 - move them to Removed. On a folder's page that takes only their files in that folder; copies elsewhere stay;
 - download their originals as one zip (**Download**).

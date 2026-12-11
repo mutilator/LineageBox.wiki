@@ -7,12 +7,14 @@ watched): the steps that make it worth opening, each a link to where it is done.
    changes them.
 2. **Check the AI**: Settings → AI, speech and faces says whether the computer with Ollama answers; the step is done
    once a photo has been described, or when the AI is turned off on purpose.
-3. **Name yourself and press This is me** (with family accounts: pick yourself as your account's person), so that
+3. **Choose what usage reports send** (Settings → Usage reports): nothing is sent until you press **Save** there,
+   with the parts you want ticked, or none ([usage reports](Telemetry)). The step is done once you have.
+4. **Name yourself and press This is me** (with family accounts: pick yourself as your account's person), so that
    relationships and Home are worked out from you.
-4. **Name the largest groups of faces** (Name faces, the groups): done once five people are named and no unnamed
+5. **Name the largest groups of faces** (Name faces, the groups): done once five people are named and no unnamed
    group is larger than the fifth one's faces.
-5. **Start the family tree** on your own page, or bring one in from another program.
-6. **Invite someone in the family** (with family accounts on). With them off, this is **Turn on family accounts when
+6. **Start the family tree** on your own page, or bring one in from another program.
+7. **Invite someone in the family** (with family accounts on). With them off, this is **Turn on family accounts when
    you're ready**: optional, so the list doesn't wait for it.
 
 Each step ticks itself off from what is in the catalog, however it was done (the config file, a tree brought in), and

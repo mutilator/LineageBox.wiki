@@ -4,7 +4,45 @@ copies it there when the version is tagged ([releases](Development#releases)).
 A **catalog update** adds to the catalog's tables. LineageBox copies the catalog before it updates it, and earlier
 versions can't open the updated one.
 
-**On this page:** [1.16.0 (2026-12-09)](#1160-2026-12-09) · [1.15.4 (2026-12-07)](#1154-2026-12-07) · [1.15.3 (2026-12-07)](#1153-2026-12-07) · [1.15.2 (2026-12-07)](#1152-2026-12-07) · [1.15.1 (2026-12-06)](#1151-2026-12-06) · [1.15.0 (2026-12-04)](#1150-2026-12-04) · [1.14.1 (2026-12-03)](#1141-2026-12-03) · [1.14.0 (2026-11-28)](#1140-2026-11-28) · [1.13.0 (2026-11-26)](#1130-2026-11-26) · [1.12.2 (2026-11-26)](#1122-2026-11-26) · [1.12.1 (2026-11-25)](#1121-2026-11-25) · [1.12.0 (2026-11-24)](#1120-2026-11-24) · [1.11.2 (2026-11-24)](#1112-2026-11-24) · [1.11.1 (2026-11-23)](#1111-2026-11-23) · [1.11.0 (2026-11-23)](#1110-2026-11-23) · [1.10.3 (2026-11-17)](#1103-2026-11-17) · [1.10.2 (2026-11-17)](#1102-2026-11-17) · [1.10.1 (2026-11-17)](#1101-2026-11-17) · [1.10.0 (2026-11-17)](#1100-2026-11-17) · [1.9.0 (2026-11-17)](#190-2026-11-17) · [1.8.0 (2026-11-16)](#180-2026-11-16) · [1.7.2 (2026-11-14)](#172-2026-11-14) · [1.7.1 (2026-11-12)](#171-2026-11-12) · [1.7.0 (2026-11-12)](#170-2026-11-12) · [1.6.1 (2026-11-11)](#161-2026-11-11) · [1.6.0 (2026-11-11)](#160-2026-11-11) · [1.5.1 (2026-11-09)](#151-2026-11-09) · [1.5.0 (2026-11-08)](#150-2026-11-08) · [1.4.0 (2026-11-08)](#140-2026-11-08) · [1.3.0 (2026-11-06)](#130-2026-11-06) · [1.2.0 (2026-11-05)](#120-2026-11-05) · [1.1.0 (2026-11-04)](#110-2026-11-04) · [1.0.0 (2026-11-04)](#100-2026-11-04)
+**On this page:** [1.16.1 (2026-12-10)](#1161-2026-12-10) · [1.16.0 (2026-12-09)](#1160-2026-12-09) · [1.15.4 (2026-12-07)](#1154-2026-12-07) · [1.15.3 (2026-12-07)](#1153-2026-12-07) · [1.15.2 (2026-12-07)](#1152-2026-12-07) · [1.15.1 (2026-12-06)](#1151-2026-12-06) · [1.15.0 (2026-12-04)](#1150-2026-12-04) · [1.14.1 (2026-12-03)](#1141-2026-12-03) · [1.14.0 (2026-11-28)](#1140-2026-11-28) · [1.13.0 (2026-11-26)](#1130-2026-11-26) · [1.12.2 (2026-11-26)](#1122-2026-11-26) · [1.12.1 (2026-11-25)](#1121-2026-11-25) · [1.12.0 (2026-11-24)](#1120-2026-11-24) · [1.11.2 (2026-11-24)](#1112-2026-11-24) · [1.11.1 (2026-11-23)](#1111-2026-11-23) · [1.11.0 (2026-11-23)](#1110-2026-11-23) · [1.10.3 (2026-11-17)](#1103-2026-11-17) · [1.10.2 (2026-11-17)](#1102-2026-11-17) · [1.10.1 (2026-11-17)](#1101-2026-11-17) · [1.10.0 (2026-11-17)](#1100-2026-11-17) · [1.9.0 (2026-11-17)](#190-2026-11-17) · [1.8.0 (2026-11-16)](#180-2026-11-16) · [1.7.2 (2026-11-14)](#172-2026-11-14) · [1.7.1 (2026-11-12)](#171-2026-11-12) · [1.7.0 (2026-11-12)](#170-2026-11-12) · [1.6.1 (2026-11-11)](#161-2026-11-11) · [1.6.0 (2026-11-11)](#160-2026-11-11) · [1.5.1 (2026-11-09)](#151-2026-11-09) · [1.5.0 (2026-11-08)](#150-2026-11-08) · [1.4.0 (2026-11-08)](#140-2026-11-08) · [1.3.0 (2026-11-06)](#130-2026-11-06) · [1.2.0 (2026-11-05)](#120-2026-11-05) · [1.1.0 (2026-11-04)](#110-2026-11-04) · [1.0.0 (2026-11-04)](#100-2026-11-04)
+
+## 1.16.1 (2026-12-10)
+
+**Catalog update** (migrations 049 and 050).
+
+### Updated
+
+- **A journey can start and end at home.** A trip there and back seldom has photos of the morning it left or the
+  evening it came back, so the journey began at the first photos and stopped at the last. Now the line above your own
+  album's journey says where it starts and ends, and **say where it started** puts that on the map as a photo is put
+  there (a town, an address, coordinates or a click), with a name such as *Home*; **It ended here too** sets the end
+  as well. No photos are needed there, and photos taken near it at that end of the album join it. Home moves over the
+  years, so each album keeps its own, and the places your other journeys started or ended at are offered, those of
+  the nearest years first. An album whose photos were all taken in one place draws a journey once it has a start: out
+  from home and back. The export keeps them with the album
+  ([journeys](Journeys#where-it-started-and-ended)).
+- **The map shows a span of years.** The slider under the Map page's bars has two ends, so it shows the photos,
+  family events and journeys of the years from one end to the other, not only one year or all of them. A year's bar
+  still picks that year alone, and shift-clicking another takes in the years between; **All years** shows every one
+  again.
+- **An album shows where and when its photos were taken.** **Show places and dates**, at the top of an album, writes
+  the town and the date on each photo, and marks in amber those with no place or no date, and those dated before
+  the photo ahead of them (out of order, or a wrong date), with a count of each above the photos. While photos are
+  selected, **Tick them** ticks just those, to put them on the map or date them together; in your own album the
+  marks follow the photos as you drag them. Your browser keeps showing them until **Hide places and dates**
+  ([albums](Albums-and-favorites)).
+- **Albums have categories, and an order.** **Rename** on an album takes its **Category** (Vacations, Holidays,
+  School: your own words), and the Albums page has a button for each, to see only the albums of one category, or
+  those with none. **By name** lists the albums in order of their names, beside **Latest changed** as before; your
+  browser keeps the one you pick. The export keeps each album's category.
+- **Albums have Select photos.** An album's photos can be ticked, in its order, to work on some of them together with
+  the bar at the foot, as on any page of photos: date the ones from one day, put those from one place on the map, tag
+  them, add someone to them, put them in another album, or take them out of this one (your own album; **Undo** puts
+  them back). Videos are marked ▶ with their length while photos are ticked, on every page.
+- **Getting started asks about usage reports.** A new LineageBox's first steps on Home list **Choose what usage
+  reports send**, which links to Settings → Usage reports and is ticked off once an admin saves that page, whatever
+  is ticked there. Nothing is sent before; the menu's **Usage reports** link still asks on a LineageBox past its first
+  steps.
 
 ## 1.16.0 (2026-12-09)
 

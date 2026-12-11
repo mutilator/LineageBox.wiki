@@ -79,9 +79,10 @@ else, finds only the photos they can see, and suggests only the people, places a
   point at another, or press **Events** beside it, to see its events, and click one to see its photos. Its bars show January to December, so busy
   and quiet months stand out.
 - **Map** shows where photos were taken, from their GPS or from a place in their folder's name, along with family
-  events that have a place. A slider picks the year. Photos with GPS are named after the nearest town (Springfield,
-  near Springfield, or 60 km from it), from a list of towns that comes with LineageBox, so nothing is looked up online
-  for them. See [Putting photos on the map](#putting-photos-on-the-map) for photos with no place.
+  events that have a place. A slider with two ends picks the years shown, from one to the other; a year's bar picks
+  that year alone, and shift-clicking another takes in the years between. Photos with GPS are named after the nearest
+  town (Springfield, near Springfield, or 60 km from it), from a list of towns that comes with LineageBox, so nothing
+  is looked up online for them. See [Putting photos on the map](#putting-photos-on-the-map) for photos with no place.
 - **Tags** lists every keyword the AI or you have given, with photo counts and a filter box. A tag's page shows its
   photos and the tags most often given with it. For admins, **Rename, merge or remove this tag** on a tag's page
   changes it across the whole library:
@@ -207,13 +208,13 @@ middle of the map**.
 A trip from place to place is a **journey**: put its photos in an album, in the order you traveled, and the album
 draws the way you went on a map of its own, stop by stop ([journeys](Journeys)). **Journeys**, in the box at the
 map's top right, draws them on this map as well, each leg with an arrow showing which way it went; click a line for
-its stops and a way into it. Picking a year leaves the journeys with a photo from that year.
+its stops and a way into it. Picking years leaves the journeys with a photo from those years.
 
 **Many photos at once.** Most photos have no GPS, so places are usually given by hand. Tick photos on any page of
 photos — a folder, a year, a search, a tag, a person — and press **Put N on the map** in the bar at the foot:
 the map opens and asks for one place for all of them. **Select all** first places a whole folder's or a whole
 search's photos in one go. An album of your own has **Put them on the map** at the top, which does the same for every
-photo in it. One **Undo** in the message takes the lot back. A place given this way wins over the photos' own GPS and
+photo in it; its **Select photos** places some of them. One **Undo** in the message takes the lot back. A place given this way wins over the photos' own GPS and
 over a place one of them was given before, so it is also the way to put a batch right.
 
 Which place a photo shows: one put there by hand wins (a phone's GPS can be wrong), then the camera's GPS, then the
