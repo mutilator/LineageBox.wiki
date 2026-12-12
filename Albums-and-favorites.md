@@ -8,8 +8,8 @@ it. They are listed on **Albums** (under Tours).
 - In your own album, drag the photos into order (on a phone or tablet, rest a finger on a photo a moment, then drag
   it; or use ↑ and ↓, also with the keyboard). Held near the top or bottom of the window, a photo scrolls the page,
   and Esc puts it back. Press ★ on the one to be its cover, type a caption under a photo and press Enter, and press ×
-  to take a photo out (it stays in your photos; **Undo** puts it back). **Rename** also takes a few words about the
-  album, and its **Category**.
+  to take a photo out (it stays in your photos; **Undo** puts it back). **✎**, beside the album's name at the top,
+  renames it and takes a few words about the album, and its **Category**.
 
   ![An album: a photo dragged to the front, made the cover with the star, and given a caption, then Enter](https://raw.githubusercontent.com/mutilator/LineageBox/main/docs/screenshots/album-arrange.webp)
 
@@ -30,7 +30,8 @@ it. They are listed on **Albums** (under Tours).
   select photos, **Tick them** beside each count ticks just those, ready for **Put N on the map** or a date in the
   bar at the foot. In your own album the ⚠ marks follow the photos as you drag them into place. Your browser keeps
   showing places and dates on every album until **Hide places and dates**.
-- **Categories.** Give an album a **Category** under **Rename** (Vacations, Holidays, School: your own words), and
+- **Categories.** Give an album a **Category** under **✎** beside its name (Vacations, Holidays, School: your own
+  words), and
   **Albums** gets a button for each category: press one to see only its albums, **No category** for those not given
   one yet, and **All** for every album again. Typing a category another album has offers it, so they stay one. A new
   album made while one category is showing is in it, and those you share an album with see its category too.

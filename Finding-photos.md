@@ -74,15 +74,19 @@ else, finds only the photos they can see, and suggests only the people, places a
 
   ![What this folder means, open on a folder's page: its place, occasion, date and names as its name was read, each a box to put right](https://raw.githubusercontent.com/mutilator/LineageBox/main/docs/screenshots/folder-meaning.png)
 
-- **Timeline** shows every year with photos, each with its events: its biggest days of photos, named by what they
-  were (a wedding, a birthday, the event a folder is named for) or by their dates. The two latest years show theirs;
-  point at another, or press **Events** beside it, to see its events, and click one to see its photos. Its bars show January to December, so busy
-  and quiet months stand out.
+- **Timeline** shows every year with photos, the latest first, by decade: the buttons at the top jump to a decade,
+  and the months' names stay in view above the bars as you scroll. Each year's bars show January to December, so busy
+  and quiet months stand out. Click a year to see its photos. Point at it, or press **Events** beside it, to see its
+  events: its biggest days of photos, named by what they were (a wedding, a birthday, the event a folder is named for)
+  or by their dates. Click one to see its photos.
 - **Map** shows where photos were taken, from their GPS or from a place in their folder's name, along with family
   events that have a place. A slider with two ends picks the years shown, from one to the other; a year's bar picks
   that year alone, and shift-clicking another takes in the years between. Photos with GPS are named after the nearest
   town (Springfield, near Springfield, or 60 km from it), from a list of towns that comes with LineageBox, so nothing
   is looked up online for them. See [Putting photos on the map](#putting-photos-on-the-map) for photos with no place.
+  **How the map works**, beside its name, says how to read it. The box at the map's top right says what each color
+  is and turns each on or off (photos by where their place came from, family events, journeys); on a phone it is
+  folded into **Layers**, to leave the map room.
 - **Tags** lists every keyword the AI or you have given, with photo counts and a filter box. A tag's page shows its
   photos and the tags most often given with it. For admins, **Rename, merge or remove this tag** on a tag's page
   changes it across the whole library:
@@ -127,8 +131,14 @@ opens the photo, and ↗ still opens it in a new tab. On a phone or tablet, hold
   the wheel; **⛶** (or **v**) shows only the photo.
 - The faces found on the photo are outlined on it, with their names; click or tap one to name it, or to fix its name.
   **☺ Faces** (or **f**) hides the outlines.
+- **The side panel** starts with when and where it was taken (**Change the date** under them), then its caption, the
+  people in it, the AI's description, and comments and stories; similar photos, albums, details, the files and tools
+  come after. **People** says how many faces are still unnamed, and shows each one, ready to name. In a crowd, more
+  than six unnamed faces, the three largest are shown and the rest are folded under **N more unnamed faces**; a click
+  on one of them on the photo opens it.
 - **The caption** is the family's own words for the photo: who, where, the occasion. Anyone who can see the photo can
-  write it or change it, and it shows above the AI's description, in search and on the photo's slide in a tour.
+  write it (**+ Add a caption**) or change it, and it shows above the AI's description, in search and on the photo's
+  slide in a tour.
   **Comments** go under it ("I remember this day"); whoever wrote one, or an admin, can change it or take it away.
 - **♡** at the top (or **h**) makes the photo one of your favorites: tours pick it before others like it, and
   memories show it. **Albums**, near the foot, lists the albums it is in and adds it to one.
@@ -147,7 +157,7 @@ opens the photo, and ↗ still opens it in a new tab. On a phone or tablet, hold
   shows puts it back). **+ tag** adds one.
 - **Someone else here?** adds a person whose face wasn't found.
 - **Look for faces again** looks more closely, for small faces in group photos.
-- **Describe again**, under the AI's description, has the AI look at the photo again and write a new description. The
+- **Describe again…**, under the AI's description, has the AI look at the photo again and write a new description. The
   worker does it soon, or in the hours the AI may work (**Settings → Schedule**); Status shows how many are waiting.
   The caption, and the tags people gave or took off, stay as they are. Admins may name another AI model in the box
   beside it, from those Ollama has, to try a better one on a photo the usual one got wrong ([Ollama](AI-descriptions-with-Ollama#describing-again)).
@@ -203,6 +213,12 @@ middle of the map**.
   Nominatim, only when you press it. If OpenStreetMap knows the street but not the house number, the pin goes on the
   street: drag it to the house. An admin can turn this off in Settings → Map; the rest needs nothing from the internet.
 
+A place found by its name keeps that name: photos put at a village too small for the list are called by it, not by
+the nearest bigger town, and those put at an address by its town (not its street). Dragging the pin to the very spot
+keeps the name; a click somewhere else is a spot of its own, called by its nearest town. Photos placed by a click, or
+by their GPS, within 2 km of a place someone named, and nearer to it than to any town in the list, are called by that
+name too, so a trip's photos clicked onto the map follow the one put there by name.
+
 ![Putting a photo on the map: finding a town, dragging the pin to the spot, and Save this place](https://raw.githubusercontent.com/mutilator/LineageBox/main/docs/screenshots/put-on-map.webp)
 
 A trip from place to place is a **journey**: put its photos in an album, in the order you traveled, and the album
@@ -213,8 +229,8 @@ its stops and a way into it. Picking years leaves the journeys with a photo from
 **Many photos at once.** Most photos have no GPS, so places are usually given by hand. Tick photos on any page of
 photos — a folder, a year, a search, a tag, a person — and press **Put N on the map** in the bar at the foot:
 the map opens and asks for one place for all of them. **Select all** first places a whole folder's or a whole
-search's photos in one go. An album of your own has **Put them on the map** at the top, which does the same for every
-photo in it; its **Select photos** places some of them. One **Undo** in the message takes the lot back. A place given this way wins over the photos' own GPS and
+search's photos in one go; on an album, **Select photos** and then **Select all** places every photo in it. One
+**Undo** in the message takes the lot back. A place given this way wins over the photos' own GPS and
 over a place one of them was given before, so it is also the way to put a batch right.
 
 Which place a photo shows: one put there by hand wins (a phone's GPS can be wrong), then the camera's GPS, then the

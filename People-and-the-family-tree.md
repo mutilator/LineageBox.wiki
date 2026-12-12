@@ -2,9 +2,11 @@
 
 ## Naming faces
 
-The **People** page lists everyone named, most photos first. **No photos**, beside the groups, picks out those no
-photo here shows: people in the family tree whose photos aren't in the library, people a reading or an import added,
-and names typed by mistake. They can be opened and edited like anyone else. **Name faces** at its top asks about the
+The **People** page lists everyone named, most photos first, with a box to find someone by name, group or
+relationship (**×** in it clears it). **No photos**, beside the box, picks out those no photo here shows: people in
+the family tree whose photos aren't in the library, people a reading or an import added, and names typed by mistake.
+They can be opened and edited like anyone else. **With photos** picks out the rest, and **All** shows everyone
+again. **Name faces** at its top asks about the
 faces still to name, one at a time: the face large, with the whole photo beside it (above it on a phone) and the face outlined. Recognition learns
 from the faces you name, so each answer helps it find the rest. (Of a video's faces of one person, it learns only
 from the clearest, since a video leaves several looks at the same person, some of them blurry.)
@@ -111,9 +113,12 @@ former** beside a partner says they no longer are. Children belong to both of a 
 step-family) relative to the person marked **This is me**. Those words work in search, too.
 
 - The **Family** page shows the family around one person, starting with you; click anyone to put them in the middle.
-  Below it, folded away, are everyone by relationship (point at a group to see who is in it, or click it to keep it
-  open), friends and pets, groups, and the people not placed yet. Each person's page lists their whole family from
-  their own point of view.
+  **View in classic family tree style** and **A book of this family** are at the top, beside who is in the middle.
+  Below the tree, folded away, are everyone by relationship (point at a group to see who is in it, or click it to keep it
+  open), friends and pets, groups, and the people not placed yet. Each person's page lists their family from their
+  own point of view: their grandparents and grandchildren below the parents and children entered, two generations
+  each way, and **The rest of the family** under them opens everyone else, each kind under its own heading
+  (great-grandparents, aunts and uncles, cousins, in-laws and so on).
 
   ![The Family page: 1 Read into the family tree, 2 click anyone to put them in the middle, 3 the classic tree, 4 a book of this family, 5 everyone by relationship, 6 family tree programs, to export or bring in a tree](https://raw.githubusercontent.com/mutilator/LineageBox/main/docs/screenshots/family-page.webp)
 
@@ -138,9 +143,10 @@ step-family) relative to the person marked **This is me**. Those words work in s
   ![The classic tree: a click on a grandfather who married in brings his own family's tree, and a click on a grandson brings him to the middle](https://raw.githubusercontent.com/mutilator/LineageBox/main/docs/screenshots/family-tree-clicks.webp)
 - **Life events** (births, weddings, moves, graduations, adoption, bar and bat mitzvahs, censuses, probate and more,
   as GEDCOM 7 has them) are on each person's page, with dates as exact as you know them ("about 1950"). For a job, a
-  religion, a title and the like, **What** says which.
+  religion, a title and the like, **What** says which. The kinds to add start with **Born**, **Died** and **Married**
+  (with a partner), then list every kind from A to Z.
 - **Adopted or fostered:** add someone as an adopted son, a foster daughter, an adoptive mother and so on, or change
-  **by birth** beside a parent or child on their page. Relationships say so ("adoptive mother", "birth mother",
+  **by birth** under **⋯** on a parent's or child's card on their page. Relationships say so ("adoptive mother", "birth mother",
   "adopted son", "foster brother"), and search finds those words. Adoption makes family as birth does (an adoptive
   mother's mother is a grandmother, an adopted son is among the sons); a foster family is family through the foster
   link only ("foster grandmother"). A child can have two birth parents and two adoptive ones, and foster parents
@@ -197,7 +203,8 @@ step-family) relative to the person marked **This is me**. Those words work in s
   put them on the map. Its photos are looked for in your photo folders by file name: one found has the person added
   to it (or, for a record, cites them); one not found is listed on the person's page, under **Files another family
   tree names**, so you can copy it in.
-- **Read into the family tree** (at the top of the Family page, or a document photo's page) takes an obituary, a
+- **Read into the family tree** (near the foot of the Family page, above family tree programs, or on a document
+  photo's page) takes an obituary, a
   wedding or birth announcement, a letter or notes, pasted in or as photos, and the AI lists what it would add: new
   people, other names, life events, parents, partners. Each change is a box to tick. People already in the tree are
   found through their relatives ("his wife Kathy" is the wife the tree has, whatever her first name there), and you
@@ -210,7 +217,7 @@ step-family) relative to the person marked **This is me**. Those words work in s
 
   ![An obituary read into the tree: 1 who each person named is in the tree, 2 the changes for them, ticked, to untick any that are wrong, 3 Make the ticked changes](https://raw.githubusercontent.com/mutilator/LineageBox/main/docs/screenshots/read-into-tree.png)
 
-- **Remove** (at the bottom of a person's page, for admins) takes someone out of the catalog: added by mistake, or a
+- **Remove** (under **Edit** at the top of a person's page, for admins) takes someone out of the catalog: added by mistake, or a
   name you don't want any more. Every face named as them loses the name and goes back to the unnamed faces
   (Cleanup → Confirm faces), where it can be grouped, recognized or named as whoever it is; their family links, life
   events and other names go with them. Someone with an account stays until the account is removed. For a few faces
@@ -218,12 +225,23 @@ step-family) relative to the person marked **This is me**. Those words work in s
 
 ## A person's page
 
-Each person's page tells their life:
+Each person's page tells their life, and asks for what it lacks:
 
-- **Their portrait**, at the top: click it (or **Choose the portrait**) to pick, from the faces named as them, the one
+- **+ Add to …'s page**, beside their name, lists every way to add to it: their life story, a life event, birth and
+  death, another name, a group, the portrait, a relative or friend, a recorded story, a source, and for admins the
+  notes. Those already there are ticked. Each opens its form in its place on the page; **Cancel** puts it away.
+- **Questions** under their details ask for the few things the page lacks most, most useful first: when they were
+  born, who their parents were, where they were born, when they died, their life story, when an event with no date
+  was, a recorded story, a source, their portrait. **more ways to add…** opens the list above.
+- **Who they are**, at the top: their years beside their name, then when and where they were born and died, their
+  name as family tree programs get it, their other names, groups and sex, in words, with how many photos they're in.
+  **✎ Edit**, under them, shows the boxes to change all of that in their place, and to rename them; for admins, to
+  merge them into someone else or remove them too. Their keys (`b` birth date, `n` rename and so on) open it.
+  **Done** closes it.
+- **Their portrait**, beside it: click it (or **Choose the portrait**) to pick, from the faces named as them, the one
   People, the Family page, the tree and exports show: their clearest faces, or a year's. On any photo of them, **☆
   portrait** beside their name makes that face it. Until you choose one, it is their clearest named face.
-- **Through the years**, beside the portrait: their face a year at a time, each photo lined up on the eyes and fading
+- **Through the years**, beside **Edit**: their face a year at a time, each photo lined up on the eyes and fading
   into the next. Press **Play** (or `p`), step with ‹ › or the arrow keys (or swipe the face on a phone), or pick a
   year in the strip under it; **Speed** sets how long each year shows, and with a birth date each year says how old
   they were. **Every photo** takes their clearest face each year from any photo (large, facing the camera, sharp,
@@ -231,14 +249,21 @@ Each person's page tells their life:
   tagged portrait, selfie or headshot, with nobody else as near the camera: fewer years, but one follows on from the
   next more smoothly. **Another from this year** shows that year's next clearest face, and the browser remembers it.
   Photos with no date of their own, or dated across more than two years, are left out.
-- **Life story**: what the family knows of their life, in your own words. Anyone in the family who can see them can
-  write or change it, and an admin can undo it on Cleanup → Recent changes. **Notes**, under it, hold where things
-  came from: what reading an obituary added, notes from another family tree.
-- **Family and relationships**, **Life events**, **Sources** and **Documents**, as above.
+- **Life story**: what the family knows of their life, in your own words, shown once there is one. Anyone in the
+  family who can see them can write or change it, and an admin can undo it on Cleanup → Recent changes. **Notes**,
+  under it, hold where things came from: what reading an obituary added, notes from another family tree.
+- **Family**: their parents, then them with their partners and their brothers and sisters, then their children, as
+  cards with their faces; click one to open their page. **⋯** on a card changes how they're linked: by birth, adopted
+  or foster, a former partner or the one now, the other parent of a child, or not related this way. A parent not
+  entered yet is an empty box: click it to add them. Beside them on a wide screen, **Also in the family** has the
+  grandparents and grandchildren worked out from these, and the rest of the family when asked.
 - **Life, by age**: their life events (with the documents and sources that bear each out) and their photos, grouped
   by how old they were, from their first year on, with photos from before they were born or after they died, and
-  those with no date, apart. Open a group to see its photos; someone with only a few photos has them all open.
-  Without a birth date, the groups are years.
+  those with no date, apart. They come ten years at a time (ages 20 to 29, or the 1940s), the years side by side, each
+  as wide as its photos need. Open a group to see its photos; someone with only a few photos has them all open.
+  Without a birth date, the groups are years. **✎** beside an event changes or removes it there; events with no date
+  yet are listed at the end, under **No date yet**. **+ Add a life event** is beside the heading.
+- **Stories**, **Sources** and **Documents**, as above: stories and sources show once there is one.
 
 Keys on a person's page: `b` birth date, `e` add a life event, `1`–`9` change one, `r` add a relative, `l` write the
 life story, `u` add a source.

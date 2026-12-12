@@ -4,7 +4,12 @@ photo from its page. **Empty the Removed folder** is the only thing in LineageBo
 delete files from a Removed folder yourself, over the share: the worker notices on its next check and forgets them, so
 the storage on Status stops counting the room they took and they are no longer offered to be put back.
 
-**Private papers** comes first, on its own: photos that look like identity cards (a driver's license, a
+Its cards come under **Loading** while their numbers are worked out, a few seconds each on a big library, and each
+then moves to **Needs attention**, when it has something to look at, or to **No issues**, so the page doesn't shift
+under you as they come. **Recent changes**, **Kept** and **Removed** are lists of what was done, not work to do, so
+they are always under No issues.
+
+**Private papers** comes first: photos that look like identity cards (a driver's license, a
 passport, a Social Security card), bank and credit cards, checks, tax forms, insurance cards, health records, or the
 birth and marriage certificates of people still living. Family members shouldn't see these, but a family member sees
 any photo with someone they see named in it, so a driver's license whose face is recognized is seen by that person's

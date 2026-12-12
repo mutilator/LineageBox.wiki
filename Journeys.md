@@ -54,7 +54,10 @@ you say otherwise.
 - **The stops** are the places, in the album's order: photos taken near one another, one after another in the album,
   are one stop. Going back at the end to the place you set out from is a stop of its own, as it was a day of its own.
 - **Places this close are one stop** changes how near counts as the same place: **5 km** keeps neighboring towns
-  apart, **25 km** is the usual, **100 km** makes a day's drive one stop.
+  apart, **25 km** is the usual, **100 km** makes a day's drive one stop. An album whose photos were all taken within
+  25 km of one another (a week staying in one town, with days out in the next) is read at 5 km to begin with, so it
+  still draws a journey.
+- **A stop's name** is the place its photos were put at by name, else the nearest town.
 - **Follow the journey** runs a light along the line, waiting at each place and lighting it up in the list below;
   press it again to stop. A computer or phone set to show less movement leaves the line still until you press it.
 - **A numbered pin**, or a stop's name under the map, shows that stop's photos. Each stop says how far it is from the
@@ -71,6 +74,9 @@ you say otherwise.
 - **A place in the wrong spot**, or one photo off on its own in the middle of the trip, is usually a photo whose
   place came from its folder rather than from itself. Open it and **Put it on the map** to say where it really was.
 - **A stop that should be two** (or two that should be one): try another **Places this close are one stop**.
+- **A stop called after the wrong town**: the list of towns that comes with LineageBox has none under 5,000 people,
+  so a spot in a village is called after the nearest bigger town. Put one of its photos on the map by the village's
+  name (**Find a place**, then **Look it up on OpenStreetMap**), and the photos within 2 km of it take that name too.
 - **Stops in the wrong order**: the album's order is the journey's order. Press **Put in date order** on the album's
   page, or drag the photos into place. **Show places and dates** on the album marks with ⚠ each photo dated before the
   one ahead of it.

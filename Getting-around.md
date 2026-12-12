@@ -18,7 +18,9 @@ watched): the steps that make it worth opening, each a link to where it is done.
    you're ready**: optional, so the list doesn't wait for it.
 
 Each step ticks itself off from what is in the catalog, however it was done (the config file, a tree brought in), and
-the list goes once all of them are done. **Put this list away** hides it for good. Family members never see it.
+the list goes once all of them are done. For its first two days it is open in full; after that, while steps are
+left, it is one line at the top of Home (how many are done, a bar, and the next step), and **Show the list** opens it
+again. **Put this list away** hides it for good. Family members never see it.
 
 ## The menu
 
@@ -64,8 +66,8 @@ in this browser. Names, captions and what the family wrote stay as they were wri
 ## Printing
 
 A person's page and the Family page print as a page about the family: the top bar, buttons and boxes to type in are
-left out, filled-in details print as words, the folded panels (life story, family, life events, sources; everyone by
-relationship) print unfolded, and dark pages print light on white. For a book to keep, see the family book on a
+left out, filled-in details print as words, the folded panels (a person's files from another family tree; everyone
+by relationship) print unfolded, and dark pages print light on white. The ways to add to a person's page are left out. For a book to keep, see the family book on a
 person's page.
 
 ---
