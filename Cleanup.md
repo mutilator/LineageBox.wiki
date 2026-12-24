@@ -1,6 +1,7 @@
 The **Cleanup** page lists what could go. Nothing is removed until you pick it, and removed files go to a Removed folder
 next to their watched folder, keeping their folder path. **Removed** restores a whole cleanup step at once, or a single
-photo from its page. **Empty the Removed folder** is the only thing in LineageBox that deletes files. You can also
+photo from its page. **Empty the Removed folder** is the only thing in LineageBox that deletes your photos and
+videos (Reorganize folders, under [Settings](Settings-page), can also delete other programs' junk files). You can also
 delete files from a Removed folder yourself, over the share: the worker notices on its next check and forgets them, so
 the storage on Status stops counting the room they took and they are no longer offered to be put back.
 
@@ -21,9 +22,10 @@ with them, to hide or keep as they choose.
   share or photo frame. Whoever uploaded one still sees it, and admins do. **Fine to show** stops listing those that
   aren't private. **Undo**, or Recent changes, puts either back; a hidden photo's page has **Show to family members
   again**.
-- **Move to Removed** takes the ticked photos out of the library, to the Removed folder, as on the other Cleanup
-  lists: those you don't want to keep at all. An admin can put them back from **Removed** until it is emptied. A
-  family member moves the photos they uploaded there too, and suggests removing the others.
+- **Move to Removed** (admins) takes the ticked photos out of the library, to the Removed folder, as on the other
+  Cleanup lists: those you don't want to keep at all. An admin can put them back from **Removed** until it is emptied.
+  A family member presses **Suggest for removal** instead; photos they uploaded they can also move to Removed
+  themselves, from their folders or the photo's page.
 - They are found in the AI's descriptions: a phrase such as "driver's license" or "tax form" in a description of a
   document or an object (not one of people, where "identification" is a badge at the zoo), or something in the text
   it read off the photo that looks like a Social Security number or a card number. That text is never shown on the
@@ -32,7 +34,10 @@ with them, to hide or keep as they choose.
   listed.
 
 - **Duplicate copies:** folders holding byte-identical copies of the same photos. You remove the copies on one side,
-  and the photo stays on the other. A photo's last copy is never removed this way.
+  and the photo stays on the other. A photo's last good copy is never removed this way: another has to be on the disk
+  at that moment, and not be damaged. Nor is a copy that was changed in another program and not read again yet: it may
+  be another picture now. For the similar shots below, too, one that stays has to be there, and it is looked at once
+  more when the Removed folder is emptied: what is all there is of a photo stays there, for you to restore.
 - **Similar shots:** burst shots and copies of the same picture, with a filter for each kind:
   - **Smaller copies:** the same picture at a lower resolution.
   - **Same-size copies:** saved twice, re-saved or renamed.
@@ -50,9 +55,9 @@ with them, to hide or keep as they choose.
   caption, comments, a favorite or the back of the print. Moving every group at once leaves it too. When it's the
   date, **Give this date to the suggested keep** dates the photo to keep as that copy is, and the copy is ticked once
   nothing else is only on it. Tick it yourself if it can go anyway.
-- **Damaged files:** files a disk spoilt: cut short, with a blank stretch where a block couldn't be read, or with
+- **Damaged files:** files a disk damaged: cut short, with a blank stretch where a block couldn't be read, or with
   different bytes than when they were cataloged. The worker reads every file whole once, a while each pass. Move them
-  to Removed, or copy a good one from a backup over the damaged file.
+  to Removed, or copy a good one from a backup over the damaged file, which keeps the photo's names, date and albums.
 - **Blank and blurry:** ranked by a sharpness score measured from the pixels, worst first. Black frames and lens caps
   come first, and soft keepers further down. The cut-off is under **Settings → Cleanup**.
 - **Papers, screens, wiring and repairs:** photos without people whose description mentions things like "receipt",
@@ -64,16 +69,18 @@ with them, to hide or keep as they choose.
   is turned and saved again, which loses nothing, as PNG keeps every pixel. A PNG with 16 bits a color, or a moving
   one, can't be turned here; mark it fine if it is right as it is.
 - **Family tree:** checks, with nothing to remove:
-  - someone with only one parent entered;
+  - someone with only one parent entered, or with more than two by birth;
   - siblings with no parents;
-  - dates that can't be right (born before a parent, or after a parent died);
+  - dates that can't be right (born before a parent, or after a parent died). A date known only as before, after or
+    about a year counts as wrong only when nothing it may mean is right;
   - photos that don't fit the dates: someone named in photos taken before they were born, or more than a year after
     they died, or in a photo from before a parent was born. The name may be wrong, or the photo's date (a scan of an
     old photo often has the day it was scanned); **see the photos** opens them. Marked fine, one comes back if more
     such photos are named;
   - two names that may be one person ("Jenny" and "Jenny Smith");
   - parents with no sex set;
-  - a child's parents not entered as partners.
+  - a child's parents not entered as partners;
+  - someone with two current partners, both living.
 
   **Fine as it is** stops listing one that is right.
 - **Same person?:** people who may be in the catalog twice: added by a family member under a name already here, or
@@ -93,10 +100,12 @@ with them, to hide or keep as they choose.
 - **Keep** takes photos off the lists for good. Tick them and press **Keep**, press **Keep all** on a group of similar
   shots, or **Keep both** on a pair of folders. **Kept** lists them all and can put any back.
 - **Recent changes:** what was changed on the site (names given, people merged or removed, tags, dates, the family
-  tree, folders' meanings), newest first, with **Undo** for each, whether or not family accounts are on. An undo never
-  overwrites a change made over it since; it says so instead. Changes are kept for 90 days, then forgotten.
+  tree, folders' meanings, photos and folders hidden from family members), newest first, with **Undo** for each,
+  whether or not family accounts are on. An undo never overwrites a change made over it since; it says so instead.
+  Changes are kept for 90 days, then forgotten.
 
-Any search result has **Select photos to remove**.
+Any search result has **Select photos**, to tick some and move them to Removed (a family member suggests them for
+removal instead).
 
 A family member's Cleanup page has the lists of the photos they see: **Confirm faces**, **No faces found** and
 **Family tree** for their part of the family, **Suggested dates**, **Blank and blurry**, **Similar shots**, and

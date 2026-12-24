@@ -7,30 +7,32 @@ The menu at the side shows one part at a time (on a phone, it is above the setti
 
 - **Folders:**
   - **Watched folders:** browse the photos and press **Watch**, or paste a network path. **Stop watching** hides a
-    folder's photos but keeps their descriptions and names in case it comes back.
+    folder's photos but keeps their descriptions and names in case it comes back. A folder that had photos and
+    lists none is taken for one whose disk is away, with a red note, and its photos stay on the pages: **I emptied it**
+    says that they are gone.
   - **Scanning:** how many photos are read at once, and folder names to skip. A slow disk or share does better with
     fewer.
   - **On the network:** the network paths for **Copy network path**.
   - **Set in the config file:** the photo folders, the catalog folder and the network allow list. They are set only in
     the config, so a mistake on the page can't lock anyone out.
 - **Reorganize folders:** moves every photo, video and recording in the watched folders into a folder for its year and
-  month (`2016/2016-07`), by the date LineageBox has for it, keeping its name (a second of that name in the same
-  month gets ` (2)`). Ticked, **Folders by kind** puts `Photos`, `Scans` (scanned prints), `Videos` and `Recordings`
-  at the top, each with its years and months; a photo whose date gives only the year goes in the year's folder, one
-  with none in `Undated`. **See where everything goes** shows the new layout, how many files move and a few examples,
-  and moves nothing. A photo's own files go with it (its sidecars, Google Takeout's `.json`, a video's 720p copy, a
-  Live Photo's clip); every other file goes to `Other files`, under the path it had, and the emptied folders go. The
-  family's uploads, the Removed folders, ignored folders, a disk mounted inside, and folders with photos the worker
-  hasn't read yet stay as they are. Two more, ticked to begin with: **Take away empty folders** removes every folder
-  with nothing in it, also those that were empty before; **Delete junk** deletes what other programs leave in photo
-  folders that holds nothing of yours (`Thumbs.db`, `desktop.ini`, macOS's `.DS_Store` and `._` files, Dropbox's
+  month (`2016/2016-07`), by the date LineageBox has for it, keeping its name (a second of that name in the same month
+  gets ` (2)`). Ticked, **Folders by kind** puts `Photos`, `Scans` (scanned prints), `Videos` and `Recordings` at the
+  top, each with its years and months; a photo whose date gives only the year goes in the year's folder, one with none
+  in `Undated`. **See where everything goes** shows the new layout, how many files move and a few examples, and moves
+  nothing. A photo's own files go with it (its sidecars, Google Takeout's `.json`, a video's 720p copy, a Live Photo's
+  clip); every other file goes to `Other files`, under the path it had, and the emptied folders go. The family's
+  uploads, historical papers, the Removed folders, ignored folders, a disk mounted inside, and folders with photos the
+  worker hasn't read yet stay as they are. Two more, ticked to begin with: **Take away empty folders** removes every
+  folder with nothing in it, also those that were empty before; **Delete junk** deletes what other programs leave in
+  photo folders that holds nothing of yours (`Thumbs.db`, `desktop.ini`, macOS's `.DS_Store` and `._` files, Dropbox's
   marks, thumbnail caches such as `.thumbnails` and `@eaDir`) rather than keep it in `Other files`, for good. With
-  nothing to move, **Tidy now** does only those. LineageBox moves the files itself, so nothing is read again and nothing is lost:
-  names, tags, dates and captions stay, what the old folder names said (a date, an event, a place, who is in it) and
-  hiding or sharing a folder still go for its photos, and search finds them by those names. It takes minutes; the
-  page shows how far it is, and the worker doesn't look through the folders meanwhile. **Put back** undoes the latest
-  one that moved files, but for files moved or removed since (junk deleted stays deleted). Other programs and backups that know the photos by where they
-  are will find them moved.
+  nothing to move, **Tidy now** does only those. LineageBox moves the files itself, so nothing is read again and nothing
+  is lost: names, tags, dates and captions stay, what the old folder names said (a date, an event, a place, who is in
+  it) and hiding or sharing a folder still go for its photos, and search finds them by those names. It takes minutes;
+  the page shows how far it is, and the worker doesn't look through the folders meanwhile. **Put back** undoes the
+  latest one that moved files, but for files moved or removed since (junk deleted stays deleted). Other programs and
+  backups that know the photos by where they are will find them moved.
 
   ![Reorganize folders: 1 See where everything goes, 2 the new layout, with how many files move and a few examples, 3 Reorganize now](https://raw.githubusercontent.com/mutilator/LineageBox/main/docs/screenshots/reorganize-folders.png)
 
@@ -65,11 +67,10 @@ The menu at the side shows one part at a time (on a phone, it is above the setti
 - **Backup:** the nightly copy of the catalog, on unless you turn it off: where it goes (a folder in the data folder
   unless you name another, such as a second disk or a folder Dropbox or Google Drive keeps in sync), how many to keep,
   and **Back up now**. **Download everything** gives one zip of the family's work (the tree, names on faces, dates,
-  tags, captions and comments) that any other program can read ([export](Export-format)); restoring a copy is in
-  [installation](Installation-guide#updating-and-backups).
+  tags, captions and comments, the words of documents) that any other program can read ([export](Export-format)); restoring
+  a copy is in [installation](Installation-guide#updating-and-backups).
 - **Photo frames:** links for a tablet, a TV or a Home Assistant dashboard that show memories, a tour or an album
-  without
-  anyone signing in, each with **Turn off** ([photo frames](People-and-the-family-tree#photo-frames-and-tvs)).
+  without anyone signing in, each with **Turn off** ([photo frames](People-and-the-family-tree#photo-frames-and-tvs)).
 - **Family accounts:** **Accounts and sign-in** (with each account's passkeys and passkey links), and **Codes for
   signing in at home**, when accounts are used ([family accounts](Family-accounts)).
 

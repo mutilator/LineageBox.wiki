@@ -1,4 +1,5 @@
-LineageBox dates each photo from its camera date, else its folder's name, else its file name, else the file's time.
+LineageBox dates each photo from its camera date, else its file name, else its folder's name, else the file's time
+(a folder's date replaces only a file's time).
 **Status → Where dates come from** lists the photos dated by file time, which may be in the wrong year.
 
 To fix a wrong date (a scan dated by its folder, a camera with its clock wrong), set it under **Taken** on the photo's
@@ -14,9 +15,10 @@ The photo is placed in the middle of that span, and searches find it under every
 automatic date** goes back. To date many photos at once (a roll of film), use **Select photos**.
 
 A photo dated only by its file's time or its folder may show **Probably …** under Taken: `June 2012` when the photos
-beside it in its folder were all taken that month, `about 2012` when within a couple of years, or the years who is in
-it allows (nobody is in a photo from before they were born, or after they died). **Why?** says how it was worked out, and **Use it** dates
-the photo that way, as if you had typed it. Otherwise it may say **Not before 2014**, from who is in it.
+beside it in its folder were all taken that month, `about 2012` when within a couple of years, or the years who is in it
+allows (nobody is in a photo from before they were born, or after they died). **Why?** says how it was worked out, and
+**Use it** dates the photo that way, as if you had typed it. Otherwise it may say **Not before 2014**, from who is in
+it.
 
 An edited, resized or scanned copy that lost its camera date takes the date of the photo it is a copy of (its
 near-duplicate), shown as "camera date of a copy". A date set by hand always stays.
@@ -39,14 +41,17 @@ time, with the time its clock gave each; ⚠ marks a photo with someone named in
 
 The panel of a photo put right also starts or ends the wrong dates at it, forgets a date you gave, or puts them all
 back. Photos of that camera read later are moved the same way, dates set by hand stay, and **Recent changes** can undo
-each change (photos of the camera read since go back too).
+each change (photos of the camera read since go back too). With **every photo after it**, a photo read later that would
+end up in the future shows that the clock was set right again: the photos from that one on keep the camera's dates, and
+the page says so, with a button to end the wrong dates there.
 
 **Scans:** a scanner, or a phone's scanning app, dates what it scans by the day it was scanned, so a letter from 1952
 scanned this year is dated this year. **Cleanup → Suggested dates** lists them in three tabs:
 
-- **Documents:** photos marked as a document on their page, or that the AI describes as one, that were scanned, plus
-  documents with no date at all but their file's time. A document dated by its folder is left alone: someone named
-  that folder.
+- **Documents:** every photo marked as a document on its page, whatever date the camera or the folder gave it, and
+  those the AI describes as one that were scanned or have no date but their file's time. One the AI found that is dated
+  by its folder, and isn't a scan, is left alone: someone named that folder. A date set by hand takes a document off
+  the list.
 - **Scanned photos:** old prints scanned the same way.
 - **Looks too young:** other photos where someone named looks as they did as a child while the photo's date makes
   them 18 or older: an old print photographed with a phone, a copy dated the day it was made. A face looks like their
@@ -58,7 +63,8 @@ A scan is known by its scanner (its camera name, such as an HP ScanJet or Epson 
 of its folder or file (ScannedPhotos, CamScanner, Scan_0001). Under each, what can tell its real date, best first:
 
 - a date written on it: the AI reads each scan on the list once, in the hours it describes photos (documents first),
-  and **Read the date on it** asks now;
+  and **Read the date on it** asks now. A year may have two digits: "JUL 63" on a print's border is July 1963. Words
+  it read that give no date with a year are shown too;
 - a date the AI's description saw on it;
 - the family tree: a document cited for someone's life event takes its date, and a marriage certificate, birth or
   death certificate, obituary or diploma of someone takes the date of that event;
@@ -79,26 +85,28 @@ Removed folder, as on its own page; a family member has **Suggest removing it** 
 front, as JPEG or TIFF: `Photo_0001_b.jpg` beside `Photo_0001_a.jpg` (touched up) and `Photo_0001.jpg` (as scanned,
 when the originals are kept). With **Settings → Folders → Backs of prints** on, the AI reads what is written on each
 back, in the hours it describes photos, with the model for reading documents. A date written there is given to its
-photo, as if you had typed it on the photo's page, and written into its file (EXIF and XMP). A date someone set by hand
-stays, unless you give the photo another on Cleanup. It reads dates as people write them on prints: `2-19-77`, `11-89`, `1987`, `1989-90`, `summer 87`,
-`4th of July wk 1989`, and the date a photo lab printed on an APS print (`01/APR/1 03:21`). The writing is often
-upside down or sideways, so the AI looks at it each way up. **Cleanup → Backs of prints** lists what it read, one back
-at a time. Each has a box with the date read on the back, or the photo's own date when none was read. Put it right if
-it is wrong, and press **Apply date and remove back**: the photo gets the date, in its file too (a date left as it was
-changes nothing), and the back goes to the Removed folder. Untick **Remove the back** to keep it: the button then says
-**Apply date**. When the date read on the back is wrong and the photo's own date is right, press **Ignore date read**
-(**Ignore date read and remove back** while the tick is on): a date set by hand stays, and a date the back gave the
-photo goes back to its own. Either way the back leaves the list, and Recent changes can undo the date. The backs are in
-three tabs:
+photo, as if you had typed it on the photo's page, and written into its file (EXIF and XMP). A date someone set by
+hand stays, unless you give the photo another on Cleanup. It reads dates as people write them on prints: `2-19-77`,
+`11-89`, `1987`, `1989-90`, `summer 87`, `4th of July wk 1989`, `about 1950`, and the date a photo lab printed
+(`01/APR/1 03:21`, `2004/07/12`). A day and month with no year (`June 12`, `5-24`) dates nothing: `'12` with an
+apostrophe is a year. The writing is often upside down or sideways, so the AI looks at it each way up. **Cleanup →
+Backs of prints** lists what it read, one back at a time. Each has a box with the date read on the back, or the
+photo's own date when none was read. Put it right if it is wrong, and press **Apply date and remove back**: the photo
+gets the date, in its file too (a date left as it was changes nothing), and the back goes to the Removed folder.
+Untick **Remove the back** to keep it: the button then says **Apply date**. When the date read on the back is wrong
+and the photo's own date is right, press **Ignore date read** (**Ignore date read and remove back** while the tick is
+on): a date set by hand stays, and a date the back gave the photo goes back to its own, in its file too. Either way
+the back leaves the list, and Recent changes can undo the date. The backs are in three tabs:
 
 - **Only a date:** backs with nothing on them but the date.
-- **More written:** backs with a name, a place or other words besides the date. They are always kept, so these have
-  only **Apply date**.
+- **More written:** backs with a name, a place or other words besides the date, or writing that no date with its year
+  could be read from. They are always kept, so these have only **Apply date**.
 - **Nothing written:** backs with nothing written by hand, or only a photo lab's numbers.
 
-What a back says shows under **On its back** on its photo's page, also after the back is removed. Leave the setting off
-when photos named `_a` and `_b` in your folders aren't fronts and backs. Of the models tried on real backs,
-`qwen3.5` read the most dates right: 69 of 71, where `ministral-3` read 58 ([Choosing an AI model](Choosing-an-AI-model)).
+What a back says shows under **On its back** on its photo's page, also after the back is removed; a back you hide from
+family members says nothing to them there. Leave the setting off when photos named `_a` and `_b` in your folders
+aren't fronts and backs. Of the models tried on real backs, `qwen3.5` read the most dates right: 69 of 71, where
+`ministral-3` read 58 ([Choosing an AI model](Choosing-an-AI-model)).
 
 ---
 

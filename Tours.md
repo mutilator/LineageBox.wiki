@@ -18,7 +18,8 @@
   it is turned on again. The same music plays behind albums, favorites and Through the years.
 - **♪ Music**, beside Play, lists the music: LineageBox comes with a few tracks, and **Add** puts in your own (MP3,
   M4A, Ogg, WAV or FLAC). Your own tracks play behind your own slideshows, with LineageBox's unless you choose
-  **Don't play them**. An admin can have a track play behind everyone's slideshows (**For everyone**).
+  **Don't play them**. An admin can have a track play behind everyone's slideshows (**For everyone**); it stays when
+  their account is removed, while anyone's own tracks go with their account.
 - **Save as a video** makes the slideshow into one video file (an MP4, 1280 × 720) to send to someone or play on a TV,
   with the music under it, round again as often as it takes (untick **with music** for none).
   The worker makes it in a few minutes; the page says how far it has got and offers **Download the video** when it

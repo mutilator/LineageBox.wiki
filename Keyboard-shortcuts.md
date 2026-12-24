@@ -15,7 +15,9 @@
 - On a long page of photos, Tab reaches the years and months at the side; one picked moves the keyboard to its first
   photo.
 - On the map, Tab reaches each circle; Enter or Space opens it, and `Esc` closes it again.
-- On Upload, Tab reaches **Pick photos** and **Pick a folder**; Space or Enter opens the browser's picker.
+- On Upload, Tab reaches **Pick photos or documents** and **Pick a folder**; Space or Enter opens the browser's picker.
+- After a change made from the keyboard you stay at what you pressed, or go on to what follows it where that is gone,
+  also when the page loads again.
 - On a phone or tablet (a screen with no mouse to point with), the help and the pages leave the keys out: there is no
   keyboard to press them on.
 

@@ -28,7 +28,8 @@ Every page is in the menu at the side, in sections:
 
 - **Add photos** (with a family account), the button at the top: photos and videos from this computer or phone.
 - **Home**.
-- **Library:** **Folders**, **Timeline**, **Map** and **Tags**, the ways to look through the photos.
+- **Library:** **Folders**, **Timeline**, **Map**, **Tags** and **Historical** (for family members, once there are
+  papers they can see), the ways to look through the photos and papers.
 - **Collections:** **Favorites**, **Albums** and **Tours**.
 - **People:** **People** and **Family**.
 - **Tidy up:** **Name faces** and **Cleanup**.
@@ -43,17 +44,17 @@ in, with Sign out, and how the site looks (below). The LineageBox logo always go
 
 ## Light or dark
 
-**Colors**, under the round button at the top right: **Automatic** follows the computer or phone (light, or dark when it is set to dark),
-**Light** and **Dark** keep that one. The choice is kept in each browser, so a phone and a computer can differ, and the
-page never flashes the other colors first. The map's popups and boxes follow it too; a picture of the family tree is
-always drawn on white.
+**Colors**, under the round button at the top right: **Automatic** follows the computer or phone (light, or dark when it
+is set to dark), **Light** and **Dark** keep that one. The choice is kept in each browser, so a phone and a computer can
+differ, and the page never flashes the other colors first. The map's popups and boxes follow it too; a picture of the
+family tree is always drawn on white.
 
 ![The round button at the top right opened: Colors (Automatic, Light, Dark) and Photo tiles (Squares or Whole photos; Small, Medium, Large)](https://raw.githubusercontent.com/mutilator/LineageBox/main/docs/screenshots/colors-and-tiles.png)
 
 **Photo tiles**, under Colors, sets how lists of photos look, Home's photos by the day too, in each browser the
 same way:
 
-- **Squares** (as it was): every photo in a square, cropped around the faces in it, so heads in a tall photo and the
+- **Squares** (the default): every photo in a square, cropped around the faces in it, so heads in a tall photo and the
   people at the ends of a wide one stay in sight.
 - **Whole photos**: every photo in its own shape, in rows.
 - **Small**, **Medium** and **Large**: how big the tiles are. On a phone or tablet, pinch two fingers apart over the
@@ -65,10 +66,10 @@ in this browser. Names, captions and what the family wrote stay as they were wri
 
 ## Printing
 
-A person's page and the Family page print as a page about the family: the top bar, buttons and boxes to type in are
-left out, filled-in details print as words, the folded panels (a person's files from another family tree; everyone
-by relationship) print unfolded, and dark pages print light on white. The ways to add to a person's page are left out. For a book to keep, see the family book on a
-person's page.
+A person's page and the Family page print as a page about the family: the top bar, buttons and boxes to type in are left
+out, filled-in details print as words, the folded panels (a person's files from another family tree; everyone by
+relationship) print unfolded, and dark pages print light on white. The ways to add to a person's page are left out. For
+a book to keep, see the family book on a person's page.
 
 ---
 

@@ -2,14 +2,14 @@
 
 ## Naming faces
 
-The **People** page lists everyone named, most photos first, with a box to find someone by name, group or
-relationship (**×** in it clears it). **No photos**, beside the box, picks out those no photo here shows: people in
-the family tree whose photos aren't in the library, people a reading or an import added, and names typed by mistake.
-They can be opened and edited like anyone else. **With photos** picks out the rest, and **All** shows everyone
-again. **Name faces** at its top asks about the
-faces still to name, one at a time: the face large, with the whole photo beside it (above it on a phone) and the face outlined. Recognition learns
-from the faces you name, so each answer helps it find the rest. (Of a video's faces of one person, it learns only
-from the clearest, since a video leaves several looks at the same person, some of them blurry.)
+The **People** page lists everyone named, most photos first, with a box to find someone by name, group or relationship
+(**×** in it clears it). **No photos**, beside the box, picks out those no photo here shows: people in the family tree
+whose photos aren't in the library, people a reading or an import added, and names typed by mistake. They can be opened
+and edited like anyone else. **With photos** picks out the rest, and **All** shows everyone again. **Name faces** at its
+top asks about the faces still to name, one at a time: the face large, with the whole photo beside it (above it on a
+phone) and the face outlined. Recognition learns from the faces you name, so each answer helps it find the rest. (Of a
+video's faces of one person, it learns only from the clearest, since a video leaves several looks at the same person,
+some of them blurry.)
 
 ![Name faces: a face recognized as someone, asking whether it is them, with Yes, Not them and Skip, and the face outlined on its photo](https://raw.githubusercontent.com/mutilator/LineageBox/main/docs/screenshots/name-faces.webp)
 
@@ -51,7 +51,7 @@ from the clearest, since a video leaves several looks at the same person, some o
   **Looks like someone** and **Recognized, to check** can say yes to every face at least 98%, 95% or 90% sure at once:
   each then counts as named by you, and recognition learns from it, so pick a bar you trust. **Undo**, in the message
   after, puts them all back.
-- A video keeps faces from a frame every 10 seconds, so strangers and crowds pile up. On its page, **Ignore the unnamed
+- A video keeps faces from many frames, so strangers and crowds pile up. On its page, **Ignore the unnamed
   faces** sets aside, for everyone, every face in it that nobody has named or set aside; named and recognized faces
   stay as they are, and **Undo** puts them back.
 - **Cleanup → Confirm faces** has the same faces as lists, for going through many at once: **Seen together** (untick
@@ -89,8 +89,8 @@ from the clearest, since a video leaves several looks at the same person, some o
   faces found**. New photos get it a little after they arrive, and **Settings → Faces** says how many are left and
   when to look at every photo again: every 6 months, every year, or only when you ask (**Look again at every photo
   now**). Looking again finds faces in photos turned since, or after an update that looks better.
-
-  Admins' **Find more photos of these people**, on People, names the faces elsewhere that clearly match.
+- Admins' **Find more photos of these people**, on People, names the faces elsewhere that clearly match. The worker
+  does it in the background, a minute or so, and the page shows what it found when it is ready.
 - A face's look can't tell anyone's age (it takes children for adults), so ages are never used to recognize anyone.
   On the page of someone with no birth date, **Born** may say between which years the photos say they were born, when
   their face looks like a young child's in some of them.
@@ -105,12 +105,17 @@ Names you give by hand always win: recognition never overwrites them.
 
 ## The family tree
 
-Enter only facts on each person's page: parents, children, siblings, partners, sex, and other
-relationships such as friends, teachers or pets. A couple can be a husband and wife, partners who share a life
-without marrying, or a boyfriend and girlfriend, and each of those can be current or former ("ex-wife",
-"ex-girlfriend"): say which when you add them, and the page shows it. Only one of them is current at a time; **mark
-former** beside a partner says they no longer are. Children belong to both of a couple whether they married or not. LineageBox works out the rest (grandparents, nieces, in-laws,
-step-family) relative to the person marked **This is me**. Those words work in search, too.
+Enter only facts on each person's page: parents, children, siblings, partners, sex, and other relationships such as
+friends, teachers or pets. Everyday words do ("mom", "kid"), and a family word that looks misspelled is asked about,
+because any other word is kept as a label, outside the tree. A couple can be a husband and wife, partners who share a
+life without marrying, or a boyfriend and girlfriend, and each of those can be current or former ("ex-wife",
+"ex-girlfriend"): say which when you add them, and the page shows it. Only one of them is current at a time; **Mark as a
+former partner**, under **⋯** on the partner's card, says they no longer are. Children belong to both of a couple
+whether they married or not. Brothers and sisters entered as such share their parents by birth: a parent entered for one
+is everyone's, unless they have others entered. A brother with a father of his own is a half-brother, and the mother
+stays everyone's. An adoptive or a foster parent is only the child's they are entered for. LineageBox works out the rest
+(grandparents, nieces, in-laws, step-family) relative to the person marked **This is me**. Those words work in search,
+too.
 
 - The **Family** page shows the family around one person, starting with you; click anyone to put them in the middle.
   **View in classic family tree style** and **A book of this family** are at the top, beside who is in the middle.
@@ -146,10 +151,10 @@ step-family) relative to the person marked **This is me**. Those words work in s
   religion, a title and the like, **What** says which. The kinds to add start with **Born**, **Died** and **Married**
   (with a partner), then list every kind from A to Z.
 - **Adopted or fostered:** add someone as an adopted son, a foster daughter, an adoptive mother and so on, or change
-  **by birth** under **⋯** on a parent's or child's card on their page. Relationships say so ("adoptive mother", "birth mother",
-  "adopted son", "foster brother"), and search finds those words. Adoption makes family as birth does (an adoptive
-  mother's mother is a grandmother, an adopted son is among the sons); a foster family is family through the foster
-  link only ("foster grandmother"). A child can have two birth parents and two adoptive ones, and foster parents
+  **by birth** under **⋯** on a parent's or child's card on their page. Relationships say so ("adoptive mother", "birth
+  mother", "adopted son", "foster brother"), and search finds those words. Adoption makes family as birth does (an
+  adoptive mother's mother is a grandmother, an adopted son is among the sons); a foster family is family through the
+  foster link only ("foster grandmother"). A child can have two birth parents and two adoptive ones, and foster parents
   besides; the tree marks adopted and foster children.
 - **Groups** hold people who aren't family: the kids' friends, family friends, a band from a concert. Groups are
   filters on the People page, and searchable. Putting someone in a group asks first whether their own family goes in
@@ -162,7 +167,7 @@ step-family) relative to the person marked **This is me**. Those words work in s
   the person or one of their life events, with where in it ("page 12, line 4", or the record's web address). One
   typed again by the same title is the same source. Family tree programs get documents and sources alike.
 - **Stories** on a person's page are recordings of the family telling about them: how they met, the farm, the war.
-  **Record a story** records with the microphone, or (on a phone) opens its recorder; pick **About** to make it a
+  **Record a story** records with the microphone, or takes a recording you pick; choose **About** to make it a
   story of one of their life events (a wedding's story shows on both partners' pages). Anyone who can see the person
   can record one, up to 30 minutes. Whisper, when it is set up, writes down what is said; whoever recorded a story,
   or an admin, can **correct** its words and title or **take it away** (Undo brings it back for a month). Someone
@@ -173,14 +178,17 @@ step-family) relative to the person marked **This is me**. Those words work in s
   (favorites first) with the family's captions; a family's book has everyone descended from that person, a few pages
   each, with a list of contents. **Print or save as a PDF** opens the browser's print window: choose **Save as PDF**
   as the printer. It is made from what you see, as the tree and photos are now.
-- **Export** (folded away at the bottom of the Family page, under **Family tree programs**) writes the tree as GEDCOM, for Ancestry, FamilySearch, MyHeritage,
-  Gramps and the like: GEDCOM 7.0, or 5.5.1 for older programs. You can include each person's portrait, cropped to
-  their face (a GEDZIP), and leave out living people's details for sharing. Life stories go as notes, adoptions as
-  adopted, sources with where in them, and the places you put on the map with their coordinates.
-- **Import** brings in a family tree: it reads a GEDCOM file and matches its people with yours, by ID, names, birth
-  years and relatives, with the AI's opinion on the unsure ones. You check every match before anything is added, and
-  nothing you entered is overwritten unless you choose the file's.
-  **To check**, at the top of the import page, lists what may be wrong, with what you can do about each:
+- **Export** (folded away at the bottom of the Family page, under **Family tree programs**) writes the tree as GEDCOM,
+  for Ancestry, FamilySearch, MyHeritage, Gramps and the like: GEDCOM 7.0, or 5.5.1 for older programs. You can include
+  each person's portrait (a GEDZIP: the whole photo, with where their face is in it), and leave out living people's
+  details and photos for sharing. Life stories go as notes, adoptions as adopted, sources with where in them, and the
+  places you put on the map with their coordinates. The documents linked to someone, or to a life event of theirs, go
+  along by their title (with portraits, their pictures too). Papers linked to nobody stay out, and so do documents and
+  photos only admins see.
+- **Import** (admins) brings in a family tree: it reads a GEDCOM file and matches its people with yours, by ID, names,
+  birth years and relatives, with the AI's opinion on the unsure ones. You check every match before anything is added,
+  and nothing you entered is overwritten unless you choose the file's. **To check**, at the top of the import page,
+  lists what may be wrong, with what you can do about each:
 
   ![To check on the import page: a match to confirm or add as new, one found through the family, and a parent the file and the catalog disagree on](https://raw.githubusercontent.com/mutilator/LineageBox/main/docs/screenshots/import-checks.png)
 
@@ -197,31 +205,36 @@ step-family) relative to the person marked **This is me**. Those words work in s
   - Where the file and the catalog disagree about someone matched: a birth, death, burial or cremation, a wedding or
     divorce, their sex or their name. Keep what is here, or use the file's (a name changed this way keeps the old one
     as another name). A child who would get another mother or father: keep the one here, put the file's in their
-    place, say the two are the same person, or add the file's as an adoptive or foster parent. A file saved as UTF-8 or as Unicode (UTF-16) reads as it was written; one in
-  the old ANSEL characters of some 5.5 programs loses its accents, so save it again as UTF-8 if you can. A date in a
-  year no calendar has (0000, or 9999 for "not known") is kept as the file wrote it, but gives no ages. Its sources come in cited where the tree cited them, and its places' coordinates
-  put them on the map. Its photos are looked for in your photo folders by file name: one found has the person added
-  to it (or, for a record, cites them); one not found is listed on the person's page, under **Files another family
-  tree names**, so you can copy it in.
-- **Read into the family tree** (near the foot of the Family page, above family tree programs, or on a document
-  photo's page) takes an obituary, a
+    place, say the two are the same person, or add the file's as an adoptive or foster parent.
+
+  A file saved as UTF-8 or as Unicode (UTF-16) reads as it was written; one in the old ANSEL characters of some 5.5
+  programs loses its accents, so save it again as UTF-8 if you can. A date in a year no calendar has (0000, or 9999 for
+  "not known") is kept as the file wrote it, but gives no ages. Its sources come in cited where the tree cited them, and
+  its places' coordinates put them on the map. Its photos are looked for in your photo folders by file name: one found
+  has the person added to it (or, for a record, cites them); one not found is listed on the person's page, under **Files
+  another family tree names**, so you can copy it in. A fact LineageBox has no kind for (a description, a custom fact)
+  becomes another life event, and a note joins the notes here. When it is done, the page lists where the two disagreed
+  and what of the file has no place here.
+- **Read into the family tree** (admins; near the foot of the Family page, above family tree programs, or on a
+  document photo's page) takes an obituary, a
   wedding or birth announcement, a letter or notes, pasted in or as photos, and the AI lists what it would add: new
   people, other names, life events, parents, partners. Each change is a box to tick. People already in the tree are
   found through their relatives ("his wife Kathy" is the wife the tree has, whatever her first name there), and you
   can pick someone else, add them as new or leave them out. Where the text and the tree disagree, the change is
   offered unticked, with what the tree has. Relatives the text doesn't place (grandchildren whose parents it doesn't
-  name) are listed, not added. Your ticks are kept as you click them. Once you make the ticked changes, the page shows
-  only what changed, and someone added by mistake can be removed from the tree right there; reading it again lists
-  what you left unticked once more. It needs the AI (Ollama) on; it takes a minute or two (the page shows an
-  hourglass meanwhile), and a long obituary is read in two halves.
+  name), and friends and pallbearers it names, are listed, not added. Your ticks are kept as you click them. Once you
+  make the ticked changes, the page shows only what changed, and someone added by mistake can be removed from the tree
+  right there; reading it again lists what you left unticked once more. It needs the AI (Ollama) on; it takes a minute
+  or two (the page shows an hourglass meanwhile), and a long obituary is read in two halves. If the AI stops answering,
+  photos it hasn't copied the text from yet are kept, and **Read it again** goes on with them.
 
   ![An obituary read into the tree: 1 who each person named is in the tree, 2 the changes for them, ticked, to untick any that are wrong, 3 Make the ticked changes](https://raw.githubusercontent.com/mutilator/LineageBox/main/docs/screenshots/read-into-tree.png)
 
-- **Remove** (under **Edit** at the top of a person's page, for admins) takes someone out of the catalog: added by mistake, or a
-  name you don't want any more. Every face named as them loses the name and goes back to the unnamed faces
+- **Remove** (under **Edit** at the top of a person's page, for admins) takes someone out of the catalog: added by
+  mistake, or a name you don't want any more. Every face named as them loses the name and goes back to the unnamed faces
   (Cleanup → Confirm faces), where it can be grouped, recognized or named as whoever it is; their family links, life
-  events and other names go with them. Someone with an account stays until the account is removed. For a few faces
-  named wrongly, use **Check faces**; for someone here twice under two names, **Merge**.
+  events and other names go with them. Someone with an account stays until the account is removed. For a few faces named
+  wrongly, use **Check faces**; for someone here twice under two names, **Merge**.
 
 ## A person's page
 
@@ -237,7 +250,9 @@ Each person's page tells their life, and asks for what it lacks:
   name as family tree programs get it, their other names, groups and sex, in words, with how many photos they're in.
   **✎ Edit**, under them, shows the boxes to change all of that in their place, and to rename them; for admins, to
   merge them into someone else or remove them too. Their keys (`b` birth date, `n` rename and so on) open it.
-  **Done** closes it.
+  Each row has its own **Save**. **Close** puts the boxes away, and says first if something typed isn't saved. A birth
+  name added under **Other names** makes the name they go by their married name, or one they are also known as, unless
+  you have said what kind it is.
 - **Their portrait**, beside it: click it (or **Choose the portrait**) to pick, from the faces named as them, the one
   People, the Family page, the tree and exports show: their clearest faces, or a year's. On any photo of them, **☆
   portrait** beside their name makes that face it. Until you choose one, it is their clearest named face.
@@ -294,9 +309,11 @@ The bell at the top of every page counts what happened since you last looked, an
   or you said you don't know them);
 - new photos of your family, once the worker has looked for the faces in them (with a few of them; the line opens
   all of them). A member is told only of photos they can see; their own uploads aren't news to them;
+- new documents of your family's history in **Historical**, once they have been read (not ones you uploaded);
 - words someone wrote under a photo you uploaded, are in, or wrote on before.
 
-Admins also see **alerts**, which are on the Status page too: files the check found damaged, a disk nearly full
+Admins also see **alerts**, which are on the Status page too: photos that look like private papers, files the check
+found damaged, a disk nearly full
 (again each week while it stays so), a service with a problem (the AI's model missing, describing or transcribing
 failing, videos that can't be converted, a backup that failed), Ollama not answering for three days, and a newer
 version of LineageBox.
@@ -314,9 +331,10 @@ store: in Chrome on Android, the menu → **Install app** (or **Add to Home scre
 and icons are kept on the phone. Pages and photos are always fetched from LineageBox, so signing out, or an account
 switched off, works as it always has; with no connection, a page says LineageBox can't be reached.
 
-On Android, once installed, LineageBox is in the gallery's **Share** menu: pick photos or videos, share them to
-LineageBox, and Upload opens and sends them into your uploads folder. A photo shared again is kept once (Upload
-says it is already here). Over plain http at home nothing of this is offered, and every page works as before.
+On Android, once installed, and with family accounts, LineageBox is in the gallery's **Share** menu: pick photos or
+videos, share them to LineageBox, and Upload opens and sends them into your uploads folder. A photo shared again is kept
+once (Upload says it is already here). Over plain http at home nothing of this is offered, and every page works as
+before.
 
 ## Photo frames and TVs
 

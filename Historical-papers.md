@@ -52,16 +52,18 @@ Put them in the photo folders, or upload them on **Add photos**:
   collection, and Reorganize folders leaves them where they are. 300 dots an inch in grayscale or color lets the AI
   read faint ink and handwriting; black and white loses them. The AI finds the documents among the photos (it says
   which are letters or certificates rather than screenshots), and copies out each page's words.
-- **Files.** PDFs (scanned or typed, any number of pages), Word (.docx) and OpenDocument (.odt) files, RTF, plain
+- **Files.** PDFs (scanned or typed, up to the first 2,000 pages), Word (.docx) and OpenDocument (.odt) files, RTF, plain
   text and emails (.eml) are read for their own words; a saved web page too, from the photo folders. An old Word
-  file (.doc), WordPerfect, Works, Outlook's .msg and Apple Pages files are kept to download, but their words can't
-  be read here: save them as .docx or PDF to have them searched. A text file with too few words to be a paper (a
-  camera's readme) is left out.
+  file (.doc), WordPerfect, Works, Outlook's .msg and Apple Pages files, and files locked with a password, are kept to
+  download, but their words can't be read here: save them as .docx or PDF, without a password, to have them searched.
+  Files other than PDFs that are over 200 MB are kept but not read. A text file with too few words to be a paper
+  (a camera's readme) is left out.
 
 A letter scanned one page at a time is a document of several pages once its pages are put together: open its first
 page, and under **Add pages** tick the scans that follow it in its folder. On a page, ↑ and ↓ move it, and **Take
 this page out** makes it a document of its own again. A photo the AI took for a document that isn't one: open it
-(**Open as a photo**) and say **Not a document**; one it missed: **Is this a document?** on its photo page.
+(**Open as a photo**) and say **Not a document**; one it missed: **Is this a document?** on its photo page. Moving a
+document to Removed takes all its pages, and restoring it brings them all back.
 
 ## Reading a paper
 

@@ -9,10 +9,12 @@ and what is found comes in below anything set in LineageBox, which it never chan
 - **keywords** become tags (one taken off here stays off), and a keyword that is someone's name adds them to the photo;
 - **captions**, unless the photo has one here (cameras' own words, like "OLYMPUS DIGITAL CAMERA", are left out; a
   longer one than a caption here may be keeps its first 2,000 characters);
-- **dates**, for photos dated only by their file's time, a folder or a file name; and **places**, for photos without
+- **dates**, for photos dated only by their file's time, a folder or a file name (the day a file was made, which for an
+  old print is the day it was scanned, only for those dated by their file's time); and **places**, for photos without
   GPS;
 - **Google Takeout's** files beside the photos (IMG_1234.JPG.json or IMG_1234.JPG.supplemental-metadata.json): when a
-  photo was taken, where, its description and the people Google Photos named in it.
+  photo was taken, where, its description and the people Google Photos named in it. Its date is taken only for photos
+  dated by their file's time or a folder: a date in the file's name is kept.
 
 **Settings → Other photo programs** turns it on or off (**Bring in the names, tags, captions, dates and places other
 apps left with the photos**) and counts what came in.
@@ -23,10 +25,10 @@ IMG_1234.JPG): names on faces (as boxes, the way digiKam, Lightroom and Picasa m
 tags given by hand, a date set by hand and a place put on the map by hand. Names recognition guessed and nobody
 confirmed, and the AI's words, are left out. digiKam, darktable, ExifTool and Lightroom (for raw files) read them. The
 worker keeps them up to date as names and captions change, and takes LineageBox's away from a photo that has nothing
-left to say. A file of that name another program made is left alone, and so is one of LineageBox's that another
-program has written into since (darktable and digiKam add their own work to the sidecar they find). Cleanup moves a
-photo's sidecar with it to the Removed folder and back. Photos downloaded as a zip, and Download everything, carry the same sidecars whether this is
-on or not.
+left to say. A file of that name another program made is left alone, and so is one of LineageBox's that another program
+has written into since (darktable and digiKam add their own work to the sidecar they find). Cleanup moves a photo's
+sidecar with it to the Removed folder and back. Photos downloaded as a zip, and Download everything, carry the same
+sidecars whether this is on or not.
 
 ---
 

@@ -3,7 +3,8 @@ reunion, a trip. Tours pick their photos by rules and change as photos are added
 it. They are listed on **Albums** (under Tours).
 
 - **Make one** on Albums by its name, or tick photos on any page of photos (a folder, a year, a search, a person) and
-  type an album's name under **Add to an album** in the bar at the foot: a name you have no album of makes a new one.
+  type an album's name under **Add to an album** in the bar at the foot: a name you have no album of makes a new one
+  (an admin with none adds to a relative's album of that name if there is one, and the message says whose it is).
   A photo's page adds it too, under **Albums**, which also lists the albums it is in.
 - In your own album, drag the photos into order (on a phone or tablet, rest a finger on a photo a moment, then drag
   it; or use ↑ and ↓, also with the keyboard). Held near the top or bottom of the window, a photo scrolls the page,
